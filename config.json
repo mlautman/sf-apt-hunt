@@ -1,0 +1,35 @@
+{
+  "filters": {
+    "max_price": 7000,
+    "min_beds": 2,
+    "min_baths": 1,
+    "keep_unknown_location": false,
+    "max_detail_fetches": 40,
+    "photos_per_listing": 8
+  },
+  "neighborhoods": {
+    "preferred": ["inner richmond", "inner sunset"],
+    "core": ["richmond district", "central richmond", "outer richmond", "richmond",
+             "sunset district", "central sunset", "outer sunset", "sunset",
+             "noe valley", "cole valley", "nopa", "north of panhandle", "north panhandle"],
+    "similar": ["lower haight", "upper haight", "haight-ashbury", "haight ashbury", "ashbury heights",
+                "duboce triangle", "glen park", "bernal heights", "lone mountain", "laurel heights",
+                "jordan park", "parnassus", "castro", "parkside", "golden gate heights"]
+  },
+  "zips": {
+    "94118": "core", "94121": "core", "94122": "core", "94114": "core", "94117": "core",
+    "94116": "similar", "94131": "similar", "94115": "similar", "94110": "similar"
+  },
+  "sources": {
+    "craigslist": {
+      "enabled": true,
+      "urls": ["https://sfbay.craigslist.org/search/sfc/apa?min_bedrooms=2&min_bathrooms=1&max_price=7000"]
+    },
+    "zillow":          {"enabled": true, "urls": []},
+    "hotpads":         {"enabled": true, "urls": []},
+    "zumper":          {"enabled": true, "urls": []},
+    "apartments_com":  {"enabled": true, "urls": []},
+    "redfin":          {"enabled": true, "urls": []},
+    "furnishedfinder": {"enabled": true, "urls": []}
+  }
+}

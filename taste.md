@@ -18,6 +18,8 @@ Feedback beats the defaults.
 - No basement or garden-level units without real windows.
 - Avoid petty crime and break-ins "like what is normal in the mission / downtown".
   The page build counts property crime within 250 m (DataSF) and lowers the score.
+- Commute to work in Emeryville, arriving by 9:45am on weekdays. "I put a high premium on a
+  shorter commute." Commute minutes weigh heavily once the build computes them.
 
 ## Leanings (from reactions)
 - Bright, open, larger rooms over plain older flats. (1 round)

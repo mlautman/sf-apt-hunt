@@ -110,7 +110,8 @@ for s, c in rows:
         "scores": {k: s.get(k) for k in ("light", "condition", "character", "kitchen", "bath")},
         "red_flags": s.get("red_flags", []),
         "washer_dryer": s.get("washer_dryer"), "parking": s.get("parking"), "outdoor": s.get("outdoor"),
-        "staged": s.get("staged"), "furnished": bool(c.get("furnished")), "outside": bool(s.get("outside")),
+        "staged": s.get("staged"), "furniture_in_photos": s.get("furniture_in_photos"),
+        "email": (re.findall(r"[\w.+-]+@[\w-]+\.[\w.]+", e.get("description") or c.get("details", "")) or [None])[0], "furnished": bool(c.get("furnished")), "outside": bool(s.get("outside")),
         "description": e.get("description") or c.get("details", ""), "tags": e.get("tags", []),
         "photos": photos,
     })

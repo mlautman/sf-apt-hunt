@@ -21,6 +21,7 @@ Also read the listing's `details` text (amenities and description). Set:
 Then set:
 - red_flags: list, from wall-to-wall carpet, drop ceiling, basement or garden-level feel,
   awkward layout, fisheye or heavily edited photos, vinyl or laminate floors, busy street
+- furniture_in_photos: true if the rooms in the photos are furnished (real or virtual furniture), false if empty
 - staged: "none", "virtual" (furniture added to real photos) or "render" (AI or 3D, room not shown as is)
 - interior_photos: count of real interior photos
 - overall: holistic 1-10, not an average. Apply taste.md as it says: firm rules fully, leanings as small nudges.
@@ -32,5 +33,5 @@ Then set:
 
 Return only JSON:
 {"id": ..., "url": ..., "light": n, "condition": n, "character": n, "kitchen": n, "bath": n,
- "red_flags": [], "washer_dryer": "...", "parking": "...", "outdoor": "...", "staged": "...", "interior_photos": n, "overall": n, "hero_photo": n,
+ "red_flags": [], "washer_dryer": "...", "parking": "...", "outdoor": "...", "staged": "...", "furniture_in_photos": true, "interior_photos": n, "overall": n, "hero_photo": n,
  "summary": "...", "pros": "...", "cons": "..."}

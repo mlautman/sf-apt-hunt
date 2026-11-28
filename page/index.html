@@ -62,6 +62,9 @@ summary { cursor: pointer; font-weight: 500; color: var(--accent); }
 .tags { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
 .links { display: flex; gap: 8px 18px; flex-wrap: wrap; font-size: .9rem; }
 .links a { color: var(--accent); }
+.contact { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; align-items: flex-start; }
+.cbtn { font: inherit; font-weight: 600; border: 1px solid var(--line); background: var(--bg); color: var(--fg); border-radius: 8px; padding: 8px 14px; cursor: pointer; }
+.letter { width: 100%; max-width: 560px; font: inherit; font-size: .9rem; background: var(--bg); color: var(--fg); border: 1px solid var(--line); border-radius: 8px; padding: 8px; }
 .vote { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
 .vote button { font: inherit; font-size: 1.15rem; border: 1px solid var(--line); background: var(--bg); color: var(--fg); border-radius: 8px; padding: 6px 14px; cursor: pointer; }
 .vote button[aria-pressed="true"].up { border-color: var(--up); background: color-mix(in srgb, var(--up) 20%, transparent); }
@@ -114,6 +117,11 @@ summary { cursor: pointer; font-weight: 500; color: var(--accent); }
 </div>
 
 <script>
+const LETTER_TOP = "Hello,\n\nMy partner and I would love to rent this apartment. It looks beautiful.\n\nI have a great paying job at a tech company and my partner owns her own somatic therapy business.\n\nWe are avid climbers and skiers who love getting outdoors.\n\nAs tenants, we are quiet, clean, and responsible.\n\n";
+const LETTER_FURNISHED = "I'm happy to pay over asking if you are willing to rent the unit furnished like in the photos.\n\n";
+const LETTER_END = "Shoot me a text so we can coordinate a time to view the unit. 610 547 8642\n\nBest,\nMike";
+function letter(furnished) { return LETTER_TOP + (furnished ? LETTER_FURNISHED : "") + LETTER_END; }
+
 const $ = (id) => document.getElementById(id);
 let LISTINGS = [], db = null, lastDowns = "";
 const votes = {};
@@ -227,6 +235,30 @@ function card(l) {
   const links = el("div", "links");
   const a2 = el("a", "", "Open the listing on " + l.source); a2.href = safeUrl(l.url); a2.target = "_blank"; a2.rel = "noopener";
   links.append(a2);
+
+  const contact = el("div", "contact");
+  const fur = el("input"); fur.type = "checkbox"; fur.checked = l.furniture_in_photos === true;
+  const furLbl = el("label", "addr"); furLbl.append(fur, document.createTextNode(" Offer over asking to rent it furnished"));
+  const cbtn = el("button", "cbtn", l.email ? "✉️ Email the landlord" : "✉️ Contact: copy note, open listing");
+  const cmsg = el("span", "saved");
+  cbtn.onclick = async () => {
+    const text = letter(fur.checked);
+    if (l.email) {
+      window.open("https://mail.google.com/mail/?view=cm&fs=1&to=" + encodeURIComponent(l.email)
+        + "&su=" + encodeURIComponent("Interested in your rental: " + (l.title || l.where))
+        + "&body=" + encodeURIComponent(text), "_blank", "noopener");
+      return;
+    }
+    try { await navigator.clipboard.writeText(text); cmsg.textContent = "Note copied. Use the listing's Reply button and paste it."; }
+    catch { cmsg.textContent = "Could not copy. The note is in the box below."; }
+    window.open(safeUrl(l.url), "_blank", "noopener");
+  };
+  const pre = el("details"); pre.append(el("summary", "", "Show the note"));
+  const box = el("textarea", "letter"); box.readOnly = true; box.rows = 14; box.value = letter(fur.checked);
+  fur.onchange = () => { box.value = letter(fur.checked); };
+  pre.append(box);
+  contact.append(cbtn, furLbl, cmsg, pre);
+  links.append(contact);
 
   const vote = el("div", "vote");
   const up = el("button", "up", "👍"); up.setAttribute("aria-label", "Like");

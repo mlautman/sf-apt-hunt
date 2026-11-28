@@ -25,6 +25,7 @@ Feedback beats the defaults.
 - Dated or ugly interiors are a dealbreaker-level dislike (3 downvotes, round 2). Up to 2 points.
 - Single-family homes over condos/flats: likes a whole house with lots of light (2 upvotes, round 2).
 - Bright, open, larger rooms over plain older flats. (1 round)
+- Renovated, bright, newer-feeling units with garage/deck get upvotes even as flats/condos (round 3, 3 upvotes). Medium-crime areas get downvoted (round 3).
 - Not heavy traditional Victorian decor: dark wood, coffered ceilings. (1 round, one listing)
 
 ## Defaults
@@ -33,6 +34,13 @@ Feedback beats the defaults.
 - Furnished mid-term rentals: show only if they score high on the above, and say so.
 
 ## Feedback log
+### 2026-11-28, round 3 (review page votes)
+- Bernal Heights 148 Ellert $4,750 (its-now-available): up. "location is fine, everything else looks great"
+- Pacific Heights 2121 Webster $5,260: up.
+- Lower Pac Heights 851 Van Ness $6,000: up.
+- Mission 1101 Treat $5,995: no vote.
+- Haight Ashbury $5,095 (newly-renovated-bedroom): down. "medium crime in haight ashbury."
+- Glen Park $5,500 (beautiful-large-and): down, no note.
 ### 2026-11-27, round 2 (review page votes)
 - Inner Sunset 3bd house $6,000 (2-home-nestled-in-the): up. "Lots of light, Single family home not a condo. I like it."
 - Castro single-family $6,995 (beautiful-single-family): up.

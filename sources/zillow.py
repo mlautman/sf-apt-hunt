@@ -5,10 +5,21 @@ from .common import (fetch, embedded_json, walk, Listing, to_int, to_float, abso
 SOURCE = "zillow"
 
 
+def _photos(r):
+    comp = r.get("carouselPhotosComposable") or {}
+    base = comp.get("baseUrl")
+    if base:
+        keys = [p.get("photoKey") for p in comp.get("photoData") or [] if p.get("photoKey")]
+        return [base.replace("{photoKey}", k).replace("-p_e.jpg", "-cc_ft_960.jpg") for k in keys]
+    return collect_image_urls(r.get("carouselPhotos") or r.get("imgSrc"))
+
+
 def _from_result(r, base):
     url = absolute(base, r.get("detailUrl", ""))
     addr = r.get("address") or r.get("addressStreet") or ""
-    photos = collect_image_urls(r.get("carouselPhotosComposable") or r.get("carouselPhotos") or r.get("imgSrc"))
+    if r.get("addressZipcode") and r["addressZipcode"] not in addr:
+        addr = f"{addr} {r['addressZipcode']}"
+    photos = _photos(r)
     units = r.get("units") or []
     if units:  # apartment building: one row per qualifying unit type
         out = []

@@ -265,7 +265,9 @@ def detail_info(html, base_url):
                 loc_bits.append(address_of(d))
     attr_text = " ".join(el.get_text(" ", strip=True) for el in soup.select(".attrgroup, .housing")[:4])
     beds, baths = beds_baths_from_text(attr_text + " " + " ".join(loc_bits))
-    return photos, " | ".join(b for b in loc_bits if b)[:1500], beds, baths
+    body = soup.select_one("#postingbody, [data-testid*=description], .description")
+    details = (attr_text + " | " + (body.get_text(" ", strip=True) if body else ""))[:3000]
+    return photos, " | ".join(b for b in loc_bits if b)[:1500], beds, baths, details
 
 
 def download(url, path, min_bytes=8000):

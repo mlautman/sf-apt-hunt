@@ -4,7 +4,7 @@
     "min_beds": 2,
     "min_baths": 1,
     "keep_unknown_location": false,
-    "max_detail_fetches": 80,
+    "max_detail_fetches": 120,
     "photos_per_listing": 8
   },
   "neighborhoods": {
@@ -25,11 +25,27 @@
       "enabled": true,
       "urls": ["https://sfbay.craigslist.org/search/sfc/apa?min_bedrooms=2&min_bathrooms=1&max_price=7000"]
     },
-    "zillow":          {"enabled": true, "urls": []},
-    "hotpads":         {"enabled": true, "urls": []},
-    "zumper":          {"enabled": true, "urls": []},
-    "apartments_com":  {"enabled": true, "urls": []},
-    "redfin":          {"enabled": true, "urls": []},
-    "furnishedfinder": {"enabled": true, "urls": []}
+    "zillow": {
+      "enabled": true,
+      "urls": ["https://www.zillow.com/san-francisco-ca/rentals/2-_beds/1.0-_baths/?searchQueryState=%7B%22filterState%22%3A%7B%22fr%22%3A%7B%22value%22%3Atrue%7D%2C%22fsba%22%3A%7B%22value%22%3Afalse%7D%2C%22fsbo%22%3A%7B%22value%22%3Afalse%7D%2C%22nc%22%3A%7B%22value%22%3Afalse%7D%2C%22cmsn%22%3A%7B%22value%22%3Afalse%7D%2C%22auc%22%3A%7B%22value%22%3Afalse%7D%2C%22fore%22%3A%7B%22value%22%3Afalse%7D%2C%22mp%22%3A%7B%22max%22%3A7000%7D%2C%22beds%22%3A%7B%22min%22%3A2%7D%2C%22baths%22%3A%7B%22min%22%3A1%7D%7D%7D"]
+    },
+    "redfin": {
+      "enabled": true,
+      "urls": ["https://www.redfin.com/city/17151/CA/San-Francisco/apartments-for-rent/filter/min-beds=2,min-baths=1,max-price=7k"]
+    },
+    "trulia": {
+      "enabled": true,
+      "urls": ["https://www.trulia.com/for_rent/San_Francisco,CA/2p_beds/1p_baths/0-7000_price/"]
+    },
+    "rent_com": {
+      "enabled": true,
+      "urls": ["https://www.rent.com/california/san-francisco-apartments/2-bedroom?maxPrice=7000"]
+    },
+    "hotpads":         {"enabled": false, "urls": [], "note": "HTTP 403 PerimeterX captcha (2026-11-27)"},
+    "zumper":          {"enabled": false, "urls": [], "note": "JavaScript 'Client Challenge' page, no listing data (2026-11-27)"},
+    "padmapper":       {"enabled": false, "urls": [], "note": "Same Zumper JavaScript 'Client Challenge' page; no module (2026-11-27)"},
+    "apartments_com":  {"enabled": false, "urls": [], "note": "HTTP 403 Akamai access denied (2026-11-27)"},
+    "furnishedfinder": {"enabled": false, "urls": [], "note": "HTTP 403 captcha (2026-11-27)"},
+    "apartmentlist":   {"enabled": false, "urls": [], "note": "Listings stream in through Next.js RSC chunks; the plain JSON-LD has only building-wide minimum prices and no beds; no module (2026-11-27)"}
   }
 }

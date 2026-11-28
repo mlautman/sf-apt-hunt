@@ -1,0 +1,175 @@
+<title>SF Apartment Picks</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Fraunces:opsz,wght@9..144,600&display=swap">
+<style>
+/* One column of listing cards: photo strip on top, facts and vote row below. */
+:root {
+  --bg: #f3f5f4; --card: #ffffff; --fg: #1d2421; --muted: #5d6a64; --line: #dbe2de;
+  --accent: #2f6f5e; --up: #2e7d4f; --down: #b2463b; --chip: #e6eeea;
+  --display: "Fraunces", Georgia, serif; --body: "Inter", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #121715; --card: #1b2220; --fg: #e6ece9; --muted: #9aa8a2; --line: #2c3632;
+  --accent: #7cc4ad; --up: #6fcf97; --down: #f08a7e; --chip: #24302c; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #121715; --card: #1b2220; --fg: #e6ece9; --muted: #9aa8a2; --line: #2c3632;
+  --accent: #7cc4ad; --up: #6fcf97; --down: #f08a7e; --chip: #24302c; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; }
+main { max-width: 760px; margin: 0 auto; padding-block: 24px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 20px; }
+h1 { font-family: var(--display); font-size: 1.9rem; margin: 0; text-wrap: balance; }
+.sub { color: var(--muted); margin: 4px 0 0; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.strip { display: flex; gap: 4px; overflow-x: auto; scroll-snap-type: x mandatory; background: var(--line); }
+.strip img { flex: 0 0 88%; max-width: 88%; aspect-ratio: 4/3; object-fit: cover; scroll-snap-align: start; cursor: zoom-in; }
+.info { padding: 14px 16px 16px; display: grid; gap: 8px; min-width: 0; }
+.head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; flex-wrap: wrap; }
+.where { font-weight: 600; font-size: 1.05rem; }
+.price { font-variant-numeric: tabular-nums; font-weight: 600; }
+.score { font-family: var(--display); color: var(--accent); }
+.chips { display: flex; gap: 6px; flex-wrap: wrap; }
+.chip { background: var(--chip); border-radius: 999px; padding: 2px 10px; font-size: .82rem; }
+.chip.no { color: var(--down); }
+.chip.yes { color: var(--up); }
+.summary { margin: 0; line-height: 1.5; }
+.pc { margin: 0; color: var(--muted); font-size: .9rem; line-height: 1.45; }
+.vote { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.vote button { font: inherit; font-size: 1.15rem; border: 1px solid var(--line); background: var(--bg); color: var(--fg);
+  border-radius: 8px; padding: 6px 14px; cursor: pointer; }
+.vote button[aria-pressed="true"].up { border-color: var(--up); background: color-mix(in srgb, var(--up) 18%, transparent); }
+.vote button[aria-pressed="true"].down { border-color: var(--down); background: color-mix(in srgb, var(--down) 18%, transparent); }
+.vote button:focus-visible, .note:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.note { flex: 1 1 200px; min-width: 0; font: inherit; padding: 7px 10px; border: 1px solid var(--line); border-radius: 8px;
+  background: var(--bg); color: var(--fg); }
+.saved { color: var(--muted); font-size: .8rem; }
+a.link { color: var(--accent); font-size: .9rem; }
+.tag { color: var(--accent); font-size: .8rem; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+#status { color: var(--muted); font-size: .85rem; }
+dialog { padding: 0; border: 0; background: transparent; max-width: 96vw; }
+dialog img { max-height: 90vh; border-radius: 8px; }
+dialog::backdrop { background: rgb(0 0 0 / .85); }
+</style>
+
+<main>
+  <header>
+    <h1>SF Apartment Picks</h1>
+    <p class="sub" id="runline">Loading listings…</p>
+    <p id="status"></p>
+  </header>
+  <div id="list" style="display:grid;gap:20px"></div>
+</main>
+<dialog id="zoom"><img id="zoomimg" alt=""></dialog>
+
+<script>
+const list = document.getElementById("list");
+const statusEl = document.getElementById("status");
+let db = null;
+const votes = {};
+
+function chip(text, cls) {
+  const s = document.createElement("span");
+  s.className = "chip" + (cls ? " " + cls : "");
+  s.textContent = text;
+  return s;
+}
+
+function featureChips(l) {
+  const box = document.createElement("div");
+  box.className = "chips";
+  const wd = { in_unit: ["W/D in unit", "yes"], shared: ["Shared laundry", "no"], none: ["No laundry", "no"], unknown: ["Laundry unknown", ""] }[l.washer_dryer] || ["Laundry unknown", ""];
+  box.append(chip(wd[0], wd[1]));
+  if (l.parking === "garage") box.append(chip("Garage", "yes"));
+  if (l.outdoor === "private") box.append(chip("Private outdoor space", "yes"));
+  if (l.outdoor === "shared") box.append(chip("Shared outdoor space"));
+  if (l.furnished) box.append(chip("Furnished / mid-term"));
+  if (l.staged && l.staged !== "none") box.append(chip("Staged photos", "no"));
+  return box;
+}
+
+function render(listings) {
+  list.replaceChildren();
+  for (const l of listings) {
+    const card = document.createElement("article");
+    card.className = "card";
+    const strip = document.createElement("div");
+    strip.className = "strip";
+    for (const src of l.photos) {
+      const img = document.createElement("img");
+      img.src = src; img.loading = "lazy"; img.alt = l.where + " photo";
+      img.addEventListener("click", () => { document.getElementById("zoomimg").src = src; document.getElementById("zoom").showModal(); });
+      strip.append(img);
+    }
+    const info = document.createElement("div");
+    info.className = "info";
+    if (l.outside) { const t = document.createElement("div"); t.className = "tag"; t.textContent = "Outside your usual"; info.append(t); }
+    const head = document.createElement("div");
+    head.className = "head";
+    const where = document.createElement("span"); where.className = "where"; where.textContent = l.where;
+    const right = document.createElement("span");
+    const price = document.createElement("span"); price.className = "price"; price.textContent = "$" + l.price.toLocaleString() + " · " + l.beds + " bd / " + l.baths + " ba";
+    const score = document.createElement("span"); score.className = "score"; score.textContent = "  " + l.overall + "/10";
+    right.append(price, score);
+    head.append(where, right);
+    const summary = document.createElement("p"); summary.className = "summary"; summary.textContent = l.summary;
+    const pc = document.createElement("p"); pc.className = "pc"; pc.textContent = "+ " + l.pros + "\n− " + l.cons; pc.style.whiteSpace = "pre-line";
+    const link = document.createElement("a"); link.className = "link"; link.href = l.url; link.target = "_blank"; link.rel = "noopener";
+    link.textContent = "Open the listing on " + l.source;
+
+    const vote = document.createElement("div"); vote.className = "vote";
+    const up = document.createElement("button"); up.className = "up"; up.textContent = "👍"; up.setAttribute("aria-label", "Like");
+    const down = document.createElement("button"); down.className = "down"; down.textContent = "👎"; down.setAttribute("aria-label", "Dislike");
+    const note = document.createElement("input"); note.className = "note"; note.id = "note-" + l.id; note.placeholder = "Why? (optional)";
+    const saved = document.createElement("span"); saved.className = "saved";
+    vote.append(up, down, note, saved);
+
+    const paint = () => {
+      const v = votes[l.id] || {};
+      up.setAttribute("aria-pressed", v.vote === "up");
+      down.setAttribute("aria-pressed", v.vote === "down");
+      if (document.activeElement !== note) note.value = v.note || "";
+    };
+    const save = async (patch) => {
+      votes[l.id] = { ...(votes[l.id] || {}), ...patch };
+      paint();
+      if (!db) { saved.textContent = "Not saved: sign in to claude.ai"; return; }
+      saved.textContent = "Saving…";
+      try {
+        await db.doc("votes/" + l.id).set({ ...votes[l.id], url: l.url, where: l.where, price: l.price, run: l.run, at: new Date().toISOString() });
+        saved.textContent = "Saved";
+      } catch (e) { saved.textContent = "Not saved: " + (e && e.code || "error"); }
+    };
+    up.addEventListener("click", () => save({ vote: (votes[l.id] || {}).vote === "up" ? null : "up" }));
+    down.addEventListener("click", () => save({ vote: (votes[l.id] || {}).vote === "down" ? null : "down" }));
+    let t = null;
+    note.addEventListener("input", () => { clearTimeout(t); t = setTimeout(() => save({ note: note.value }), 800); });
+    card._paint = paint;
+    paint();
+
+    info.append(head, featureChips(l), summary, pc, link, vote);
+    card.append(strip, info);
+    list.append(card);
+  }
+}
+
+document.getElementById("zoom").addEventListener("click", (e) => e.currentTarget.close());
+
+fetch("listings.json").then(r => r.json()).then(data => {
+  document.getElementById("runline").textContent =
+    data.listings.length + " listings from the " + data.run + " run. Tap a photo to enlarge. Vote 👍 or 👎; the next run reads your votes.";
+  render(data.listings);
+  connect();
+}).catch(() => { document.getElementById("runline").textContent = "Could not load the listings file."; });
+
+async function connect() {
+  const timer = setTimeout(() => { if (!db) statusEl.textContent = "Votes are not loading. They will not save in this view."; }, 10000);
+  const handle = await claude.use("db");
+  if (!handle) { clearTimeout(timer); statusEl.textContent = "Votes need you signed in to claude.ai."; return; }
+  db = handle;
+  db.collection("votes").onSnapshot((snap) => {
+    clearTimeout(timer);
+    for (const d of snap.docs) votes[d.id] = d.data();
+    for (const c of list.children) c._paint && c._paint();
+  }, (e) => { clearTimeout(timer); statusEl.textContent = "Votes could not load (" + e.code + ")."; });
+}
+</script>

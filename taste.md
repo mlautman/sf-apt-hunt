@@ -3,13 +3,23 @@
 Update this file from every round of Mike's feedback. Quote him. Newest first.
 Feedback beats the defaults.
 
-## What Mike wants (from feedback)
-- Likes: bright, open, modern or cleanly updated spaces. Large rooms.
-- Wants: in-unit laundry, outdoor space (balcony, deck, yard), garage ("bonus points").
-- Dislikes: heavy traditional Victorian decor (dark wood trim, coffered ceilings,
-  ornate period rooms). Period detail is NOT a plus by itself.
-- Dealbreaker: basement or garden-level units without real windows.
-- "Mid": a plain older flat with nice hardwood but nothing special.
+## How to use this file
+- Firm rules are things Mike stated outright. Apply them fully.
+- Leanings come from his reactions to listings. Each has a count of rounds that support it.
+  One round: nudge the score by at most 1 point. Two or more rounds that agree: up to 2.
+  A leaning never removes a listing.
+- Each run, show 1-2 listings that go against a leaning, if they score well
+  otherwise. Mark them "outside your usual". His reactions test the leaning.
+- Add or update leanings after each round. Drop a leaning when he contradicts it.
+
+## Firm rules (Mike said so)
+- Must have: in-unit washer/dryer ("we definitely want in unit w/d").
+- Bonus: garage and outdoor space: "bonus points for garage, outdoor space".
+- No basement or garden-level units without real windows.
+
+## Leanings (from reactions)
+- Bright, open, larger rooms over plain older flats. (1 round)
+- Not heavy traditional Victorian decor: dark wood, coffered ceilings. (1 round, one listing)
 
 ## Defaults
 - Dislikes: wall-to-wall carpet, drop ceilings, dark units, virtual staging and renders.

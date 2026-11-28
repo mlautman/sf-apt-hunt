@@ -3,3 +3,5 @@ candidates.json
 status.json
 __pycache__/
 scores/
+site/
+run.log

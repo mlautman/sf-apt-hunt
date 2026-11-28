@@ -121,9 +121,9 @@ def main():
     os.makedirs(PHOTOS, exist_ok=True)
     for l in stage[: f["max_detail_fetches"]]:
         try:
-            photos, loc_text, beds, baths = detail_info(fetch(l["url"]), l["url"])
+            photos, loc_text, beds, baths, details = detail_info(fetch(l["url"]), l["url"])
         except Exception as e:
-            photos, loc_text, beds, baths = [], "", None, None
+            photos, loc_text, beds, baths, details = [], "", None, None, ""
             l["detail_error"] = str(e)[:200]
         l["beds"] = l["beds"] if l["beds"] is not None else beds
         l["baths"] = l["baths"] if l["baths"] is not None else baths
@@ -149,7 +149,7 @@ def main():
             if download(u, p):
                 saved.append(p)
                 saved_urls.append(u)
-        l.update(id=pid, photo_files=saved, photo_urls=saved_urls, photo_count=len(saved), photos=urls[:12])
+        l.update(id=pid, details=details, photo_files=saved, photo_urls=saved_urls, photo_count=len(saved), photos=urls[:12])
         candidates.append(l)
 
     save(SEEN, seen)

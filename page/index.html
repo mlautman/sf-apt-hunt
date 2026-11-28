@@ -2,174 +2,275 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Fraunces:opsz,wght@9..144,600&display=swap">
 <style>
-/* One column of listing cards: photo strip on top, facts and vote row below. */
+/* Layout: sticky filter bar, then one column of listing cards. Each card: photo strip, facts, scores, details. */
 :root {
-  --bg: #f3f5f4; --card: #ffffff; --fg: #1d2421; --muted: #5d6a64; --line: #dbe2de;
-  --accent: #2f6f5e; --up: #2e7d4f; --down: #b2463b; --chip: #e6eeea;
+  --bg: #f2f4f3; --card: #ffffff; --fg: #1c2320; --muted: #5b6863; --line: #d9e0dc;
+  --accent: #2d6b5a; --up: #2b7a4b; --down: #b0443a; --chip: #e5ede9; --bar: #2d6b5a; --track: #e3e9e6;
   --display: "Fraunces", Georgia, serif; --body: "Inter", system-ui, sans-serif;
 }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
-  --bg: #121715; --card: #1b2220; --fg: #e6ece9; --muted: #9aa8a2; --line: #2c3632;
-  --accent: #7cc4ad; --up: #6fcf97; --down: #f08a7e; --chip: #24302c; color-scheme: dark } }
+  --bg: #111614; --card: #1a211f; --fg: #e5ebe8; --muted: #98a6a0; --line: #2b3531;
+  --accent: #7cc4ad; --up: #6fcf97; --down: #f08a7e; --chip: #232e2a; --bar: #7cc4ad; --track: #2b3531; color-scheme: dark } }
 :root[data-theme="dark"] {
-  --bg: #121715; --card: #1b2220; --fg: #e6ece9; --muted: #9aa8a2; --line: #2c3632;
-  --accent: #7cc4ad; --up: #6fcf97; --down: #f08a7e; --chip: #24302c; color-scheme: dark }
+  --bg: #111614; --card: #1a211f; --fg: #e5ebe8; --muted: #98a6a0; --line: #2b3531;
+  --accent: #7cc4ad; --up: #6fcf97; --down: #f08a7e; --chip: #232e2a; --bar: #7cc4ad; --track: #2b3531; color-scheme: dark }
 body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; }
-main { max-width: 760px; margin: 0 auto; padding-block: 24px 64px;
-  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
-  display: grid; gap: 20px; }
-h1 { font-family: var(--display); font-size: 1.9rem; margin: 0; text-wrap: balance; }
-.sub { color: var(--muted); margin: 4px 0 0; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+.wrap { max-width: 820px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+header.top { padding-block: 24px 8px; }
+h1 { font-family: var(--display); font-size: 2rem; margin: 0; text-wrap: balance; }
+.sub { color: var(--muted); margin: 6px 0 0; line-height: 1.45; }
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); }
+.bar .wrap { display: flex; gap: 8px 14px; flex-wrap: wrap; align-items: center; padding-block: 10px; }
+.bar label { display: inline-flex; gap: 6px; align-items: center; font-size: .9rem; cursor: pointer; }
+.bar select { font: inherit; font-size: .9rem; padding: 4px 6px; border-radius: 6px; border: 1px solid var(--line); background: var(--card); color: var(--fg); }
+#count { margin-left: auto; color: var(--muted); font-size: .85rem; font-variant-numeric: tabular-nums; }
+#list { display: grid; gap: 22px; padding-block: 18px 64px; }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
-.strip { display: flex; gap: 4px; overflow-x: auto; scroll-snap-type: x mandatory; background: var(--line); }
-.strip img { flex: 0 0 88%; max-width: 88%; aspect-ratio: 4/3; object-fit: cover; scroll-snap-align: start; cursor: zoom-in; }
-.info { padding: 14px 16px 16px; display: grid; gap: 8px; min-width: 0; }
-.head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; flex-wrap: wrap; }
-.where { font-weight: 600; font-size: 1.05rem; }
-.price { font-variant-numeric: tabular-nums; font-weight: 600; }
-.score { font-family: var(--display); color: var(--accent); }
+.card.voted-down { opacity: .55; }
+.gal { position: relative; }
+.strip { display: flex; gap: 4px; overflow-x: auto; scroll-snap-type: x mandatory; background: var(--line); scrollbar-width: thin; }
+.strip img { flex: 0 0 86%; max-width: 86%; aspect-ratio: 4/3; object-fit: cover; scroll-snap-align: start; cursor: zoom-in; background: var(--track); }
+.pcount { position: absolute; right: 10px; bottom: 10px; background: rgb(0 0 0 / .6); color: #fff; font-size: .8rem; padding: 3px 8px; border-radius: 999px; font-variant-numeric: tabular-nums; pointer-events: none; }
+.info { padding: 14px 16px 16px; display: grid; gap: 10px; min-width: 0; }
+.tag { color: var(--accent); font-size: .75rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.head { display: flex; justify-content: space-between; gap: 6px 12px; align-items: baseline; flex-wrap: wrap; }
+.where { font-weight: 600; font-size: 1.1rem; }
+.addr { color: var(--muted); font-size: .88rem; }
+.score { font-family: var(--display); font-size: 1.5rem; color: var(--accent); white-space: nowrap; }
+.facts { display: flex; gap: 4px 16px; flex-wrap: wrap; font-variant-numeric: tabular-nums; }
+.facts b { font-weight: 600; }
+.facts span { color: var(--muted); }
 .chips { display: flex; gap: 6px; flex-wrap: wrap; }
-.chip { background: var(--chip); border-radius: 999px; padding: 2px 10px; font-size: .82rem; }
-.chip.no { color: var(--down); }
+.chip { background: var(--chip); border-radius: 999px; padding: 2px 10px; font-size: .8rem; }
 .chip.yes { color: var(--up); }
-.summary { margin: 0; line-height: 1.5; }
-.pc { margin: 0; color: var(--muted); font-size: .9rem; line-height: 1.45; }
+.chip.no { color: var(--down); }
+.summary { margin: 0; line-height: 1.55; }
+.pc { margin: 0; font-size: .9rem; line-height: 1.5; color: var(--muted); }
+.pc b { color: var(--fg); font-weight: 600; }
+.scores { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 6px 14px; }
+.sc { display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; font-size: .8rem; color: var(--muted); }
+.sc .track { grid-column: 1 / -1; height: 5px; background: var(--track); border-radius: 3px; overflow: hidden; }
+.sc .fill { height: 100%; background: var(--bar); }
+details { border-top: 1px solid var(--line); padding-top: 8px; }
+summary { cursor: pointer; font-weight: 500; color: var(--accent); }
+.desc { white-space: pre-line; line-height: 1.55; margin: 10px 0 0; overflow-wrap: anywhere; }
+.tags { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
+.links { display: flex; gap: 8px 18px; flex-wrap: wrap; font-size: .9rem; }
+.links a { color: var(--accent); }
 .vote { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
-.vote button { font: inherit; font-size: 1.15rem; border: 1px solid var(--line); background: var(--bg); color: var(--fg);
-  border-radius: 8px; padding: 6px 14px; cursor: pointer; }
-.vote button[aria-pressed="true"].up { border-color: var(--up); background: color-mix(in srgb, var(--up) 18%, transparent); }
-.vote button[aria-pressed="true"].down { border-color: var(--down); background: color-mix(in srgb, var(--down) 18%, transparent); }
-.vote button:focus-visible, .note:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-.note { flex: 1 1 200px; min-width: 0; font: inherit; padding: 7px 10px; border: 1px solid var(--line); border-radius: 8px;
-  background: var(--bg); color: var(--fg); }
+.vote button { font: inherit; font-size: 1.15rem; border: 1px solid var(--line); background: var(--bg); color: var(--fg); border-radius: 8px; padding: 6px 14px; cursor: pointer; }
+.vote button[aria-pressed="true"].up { border-color: var(--up); background: color-mix(in srgb, var(--up) 20%, transparent); }
+.vote button[aria-pressed="true"].down { border-color: var(--down); background: color-mix(in srgb, var(--down) 20%, transparent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.note { flex: 1 1 200px; min-width: 0; font: inherit; padding: 7px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--fg); }
 .saved { color: var(--muted); font-size: .8rem; }
-a.link { color: var(--accent); font-size: .9rem; }
-.tag { color: var(--accent); font-size: .8rem; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
-#status { color: var(--muted); font-size: .85rem; }
-dialog { padding: 0; border: 0; background: transparent; max-width: 96vw; }
-dialog img { max-height: 90vh; border-radius: 8px; }
-dialog::backdrop { background: rgb(0 0 0 / .85); }
+#status { color: var(--muted); font-size: .85rem; margin: 4px 0 0; }
+/* Lightbox */
+#lb { position: fixed; inset: 0; z-index: 20; background: rgb(0 0 0 / .92); display: grid; grid-template-rows: auto 1fr auto; }
+#lb .lbtop { display: flex; justify-content: space-between; align-items: center; color: #eee; font-size: .9rem;
+  padding: calc(env(safe-area-inset-top, 0px) + 10px) max(16px, env(safe-area-inset-right, 0px)) 10px max(16px, env(safe-area-inset-left, 0px)); }
+#lb .stage { display: grid; place-items: center; min-height: 0; position: relative; touch-action: pan-y; }
+#lb img { max-width: 100%; max-height: 100%; object-fit: contain; }
+#lb button { font: inherit; background: rgb(255 255 255 / .12); color: #fff; border: 0; border-radius: 999px; width: 44px; height: 44px; font-size: 1.3rem; cursor: pointer; }
+#lb .prev, #lb .next { position: absolute; top: 50%; transform: translateY(-50%); }
+#lb .prev { left: max(10px, env(safe-area-inset-left, 0px)); }
+#lb .next { right: max(10px, env(safe-area-inset-right, 0px)); }
+#lb .thumbs { display: flex; gap: 4px; overflow-x: auto; padding: 8px max(16px, env(safe-area-inset-left, 0px)) calc(env(safe-area-inset-bottom, 0px) + 10px); }
+#lb .thumbs img { height: 54px; width: 72px; object-fit: cover; opacity: .5; cursor: pointer; flex: none; }
+#lb .thumbs img.on { opacity: 1; outline: 2px solid #fff; }
+@media (prefers-reduced-motion: reduce) { .strip { scroll-behavior: auto; } }
 </style>
 
-<main>
-  <header>
-    <h1>SF Apartment Picks</h1>
-    <p class="sub" id="runline">Loading listings…</p>
-    <p id="status"></p>
-  </header>
-  <div id="list" style="display:grid;gap:20px"></div>
-</main>
-<dialog id="zoom"><img id="zoomimg" alt=""></dialog>
+<header class="top wrap">
+  <h1>SF Apartment Picks</h1>
+  <p class="sub" id="runline">Loading listings…</p>
+  <p id="status"></p>
+</header>
+<div class="bar"><div class="wrap">
+  <label>Sort <select id="sort"><option value="score">Best score</option><option value="price">Lowest price</option><option value="ppsf">Lowest $/sq ft</option><option value="new">Newest post</option></select></label>
+  <label><input type="checkbox" id="f-wd"> Laundry confirmed</label>
+  <label><input type="checkbox" id="f-garage"> Garage</label>
+  <label><input type="checkbox" id="f-out"> Private outdoor</label>
+  <label><input type="checkbox" id="f-down" checked> Hide 👎</label>
+  <span id="count"></span>
+</div></div>
+<main class="wrap"><div id="list"></div></main>
+
+<div id="lb" hidden role="dialog" aria-modal="true" aria-label="Photos">
+  <div class="lbtop"><span id="lbcap"></span><button id="lbclose" aria-label="Close">✕</button></div>
+  <div class="stage"><button class="prev" aria-label="Previous photo">‹</button><img id="lbimg" alt=""><button class="next" aria-label="Next photo">›</button></div>
+  <div class="thumbs" id="lbthumbs"></div>
+</div>
 
 <script>
-const list = document.getElementById("list");
-const statusEl = document.getElementById("status");
-let db = null;
+const $ = (id) => document.getElementById(id);
+let LISTINGS = [], db = null, lastDowns = "";
 const votes = {};
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const safeUrl = (u) => (typeof u === "string" && u.startsWith("https://")) ? u : "#";
 
-function chip(text, cls) {
-  const s = document.createElement("span");
-  s.className = "chip" + (cls ? " " + cls : "");
-  s.textContent = text;
-  return s;
+/* ---------- lightbox ---------- */
+const lb = { photos: [], i: 0, title: "" };
+function lbShow(i) {
+  lb.i = (i + lb.photos.length) % lb.photos.length;
+  $("lbimg").src = lb.photos[lb.i];
+  $("lbcap").textContent = lb.title + " · " + (lb.i + 1) + " / " + lb.photos.length;
+  [...$("lbthumbs").children].forEach((t, k) => t.classList.toggle("on", k === lb.i));
+  $("lbthumbs").children[lb.i]?.scrollIntoView({ block: "nearest", inline: "center" });
 }
-
-function featureChips(l) {
-  const box = document.createElement("div");
-  box.className = "chips";
-  const wd = { in_unit: ["W/D in unit", "yes"], shared: ["Shared laundry", "no"], none: ["No laundry", "no"], unknown: ["Laundry unknown", ""] }[l.washer_dryer] || ["Laundry unknown", ""];
-  box.append(chip(wd[0], wd[1]));
-  if (l.parking === "garage") box.append(chip("Garage", "yes"));
-  if (l.outdoor === "private") box.append(chip("Private outdoor space", "yes"));
-  if (l.outdoor === "shared") box.append(chip("Shared outdoor space"));
-  if (l.furnished) box.append(chip("Furnished / mid-term"));
-  if (l.staged && l.staged !== "none") box.append(chip("Staged photos", "no"));
-  return box;
+function lbOpen(l, i) {
+  lb.photos = l.photos; lb.title = l.where + " · $" + l.price.toLocaleString();
+  const th = $("lbthumbs"); th.replaceChildren();
+  l.photos.forEach((src, k) => { const t = el("img"); t.src = src; t.alt = ""; t.loading = "lazy"; t.onclick = () => lbShow(k); th.append(t); });
+  $("lb").hidden = false; document.body.style.overflow = "hidden"; lbShow(i);
 }
+function lbClose() { $("lb").hidden = true; document.body.style.overflow = ""; }
+$("lbclose").onclick = lbClose;
+document.querySelector("#lb .prev").onclick = () => lbShow(lb.i - 1);
+document.querySelector("#lb .next").onclick = () => lbShow(lb.i + 1);
+document.addEventListener("keydown", (e) => {
+  if ($("lb").hidden) return;
+  if (e.key === "Escape") lbClose();
+  if (e.key === "ArrowLeft") lbShow(lb.i - 1);
+  if (e.key === "ArrowRight") lbShow(lb.i + 1);
+});
+let tx = null;
+document.querySelector("#lb .stage").addEventListener("touchstart", (e) => { tx = e.touches[0].clientX; }, { passive: true });
+document.querySelector("#lb .stage").addEventListener("touchend", (e) => {
+  if (tx == null) return; const dx = e.changedTouches[0].clientX - tx; tx = null;
+  if (Math.abs(dx) > 40) lbShow(lb.i + (dx < 0 ? 1 : -1));
+});
 
-function render(listings) {
-  list.replaceChildren();
-  for (const l of listings) {
-    const card = document.createElement("article");
-    card.className = "card";
-    const strip = document.createElement("div");
-    strip.className = "strip";
-    for (const src of l.photos) {
-      const img = document.createElement("img");
-      img.src = src; img.loading = "lazy"; img.alt = l.where + " photo";
-      img.addEventListener("click", () => { document.getElementById("zoomimg").src = src; document.getElementById("zoom").showModal(); });
-      strip.append(img);
-    }
-    const info = document.createElement("div");
-    info.className = "info";
-    if (l.outside) { const t = document.createElement("div"); t.className = "tag"; t.textContent = "Outside your usual"; info.append(t); }
-    const head = document.createElement("div");
-    head.className = "head";
-    const where = document.createElement("span"); where.className = "where"; where.textContent = l.where;
-    const right = document.createElement("span");
-    const price = document.createElement("span"); price.className = "price"; price.textContent = "$" + l.price.toLocaleString() + " · " + l.beds + " bd / " + l.baths + " ba";
-    const score = document.createElement("span"); score.className = "score"; score.textContent = "  " + l.overall + "/10";
-    right.append(price, score);
-    head.append(where, right);
-    const summary = document.createElement("p"); summary.className = "summary"; summary.textContent = l.summary;
-    const pc = document.createElement("p"); pc.className = "pc"; pc.textContent = "+ " + l.pros + "\n− " + l.cons; pc.style.whiteSpace = "pre-line";
-    const link = document.createElement("a"); link.className = "link"; link.href = l.url; link.target = "_blank"; link.rel = "noopener";
-    link.textContent = "Open the listing on " + l.source;
+/* ---------- cards ---------- */
+const LAUNDRY = { in_unit: ["W/D in unit", "yes"], shared: ["Shared laundry", "no"], none: ["No laundry", "no"], unknown: ["Laundry not stated", ""] };
+function card(l) {
+  const c = el("article", "card"); c.id = "l-" + l.id;
+  const gal = el("div", "gal"), strip = el("div", "strip");
+  l.photos.forEach((src, i) => {
+    const img = el("img"); img.src = src; img.alt = l.where + " photo " + (i + 1); img.loading = i < 2 ? "eager" : "lazy";
+    img.onclick = () => lbOpen(l, i); strip.append(img);
+  });
+  const pc = el("span", "pcount", "1 / " + l.photos.length);
+  strip.addEventListener("scroll", () => {
+    const w = strip.firstChild ? strip.firstChild.getBoundingClientRect().width + 4 : 1;
+    pc.textContent = (Math.round(strip.scrollLeft / w) + 1) + " / " + l.photos.length;
+  }, { passive: true });
+  gal.append(strip, pc);
 
-    const vote = document.createElement("div"); vote.className = "vote";
-    const up = document.createElement("button"); up.className = "up"; up.textContent = "👍"; up.setAttribute("aria-label", "Like");
-    const down = document.createElement("button"); down.className = "down"; down.textContent = "👎"; down.setAttribute("aria-label", "Dislike");
-    const note = document.createElement("input"); note.className = "note"; note.id = "note-" + l.id; note.placeholder = "Why? (optional)";
-    const saved = document.createElement("span"); saved.className = "saved";
-    vote.append(up, down, note, saved);
+  const info = el("div", "info");
+  if (l.outside) info.append(el("div", "tag", "Outside your usual"));
+  const head = el("div", "head"), left = el("div");
+  left.append(el("div", "where", l.where), el("div", "addr", l.address || l.title));
+  head.append(left, el("div", "score", l.overall + "/10"));
 
-    const paint = () => {
-      const v = votes[l.id] || {};
-      up.setAttribute("aria-pressed", v.vote === "up");
-      down.setAttribute("aria-pressed", v.vote === "down");
-      if (document.activeElement !== note) note.value = v.note || "";
-    };
-    const save = async (patch) => {
-      votes[l.id] = { ...(votes[l.id] || {}), ...patch };
-      paint();
-      if (!db) { saved.textContent = "Not saved: sign in to claude.ai"; return; }
-      saved.textContent = "Saving…";
-      try {
-        await db.doc("votes/" + l.id).set({ ...votes[l.id], url: l.url, where: l.where, price: l.price, run: l.run, at: new Date().toISOString() });
-        saved.textContent = "Saved";
-      } catch (e) { saved.textContent = "Not saved: " + (e && e.code || "error"); }
-    };
-    up.addEventListener("click", () => save({ vote: (votes[l.id] || {}).vote === "up" ? null : "up" }));
-    down.addEventListener("click", () => save({ vote: (votes[l.id] || {}).vote === "down" ? null : "down" }));
-    let t = null;
-    note.addEventListener("input", () => { clearTimeout(t); t = setTimeout(() => save({ note: note.value }), 800); });
-    card._paint = paint;
-    paint();
+  const facts = el("div", "facts");
+  const add = (b, s) => { const f = el("div"); f.append(el("b", "", b), document.createTextNode(" "), el("span", "", s)); facts.append(f); };
+  add("$" + l.price.toLocaleString(), "/ month");
+  add(l.beds + " bd", "/ " + l.baths + " ba");
+  if (l.sqft) { add(l.sqft.toLocaleString(), "sq ft"); add("$" + (l.price / l.sqft).toFixed(2), "/ sq ft"); }
+  if (l.posted) add("Posted", l.posted);
 
-    info.append(head, featureChips(l), summary, pc, link, vote);
-    card.append(strip, info);
-    list.append(card);
+  const chips = el("div", "chips");
+  const wd = LAUNDRY[l.washer_dryer] || LAUNDRY.unknown; chips.append(el("span", "chip " + wd[1], wd[0]));
+  if (l.parking === "garage") chips.append(el("span", "chip yes", "Garage"));
+  if (l.outdoor === "private") chips.append(el("span", "chip yes", "Private outdoor space"));
+  if (l.outdoor === "shared") chips.append(el("span", "chip", "Shared outdoor space"));
+  if (l.furnished) chips.append(el("span", "chip", "Furnished"));
+  if (l.staged && l.staged !== "none") chips.append(el("span", "chip no", "Staged photos"));
+  for (const f of l.red_flags || []) chips.append(el("span", "chip no", f));
+
+  const scores = el("div", "scores");
+  for (const [k, v] of Object.entries(l.scores)) {
+    const s = el("div", "sc"); s.append(el("span", "", k[0].toUpperCase() + k.slice(1)), el("span", "", v == null ? "no photo" : v + "/10"));
+    const t = el("div", "track"), f = el("div", "fill"); f.style.width = (v || 0) * 10 + "%"; t.append(f); s.append(t); scores.append(s);
   }
+
+  const pcx = el("p", "pc");
+  pcx.append(el("b", "", "Pros: "), document.createTextNode(l.pros), el("br"), el("b", "", "Cons: "), document.createTextNode(l.cons));
+
+  const det = el("details"); det.append(el("summary", "", "Full description"));
+  det.append(el("p", "desc", l.description || "The listing has no description."));
+  if (l.tags?.length) { const tg = el("div", "tags"); l.tags.forEach(t => tg.append(el("span", "chip", t))); det.append(tg); }
+  det.append(el("p", "addr", l.title));
+
+  const links = el("div", "links");
+  const a1 = el("a", "", "Open in Google Maps"); a1.href = safeUrl(l.maps); a1.target = "_blank"; a1.rel = "noopener";
+  const a2 = el("a", "", "Open the listing on " + l.source); a2.href = safeUrl(l.url); a2.target = "_blank"; a2.rel = "noopener";
+  const a3 = el("a", "", "Transit to " + l.commute_to + " by " + l.arrive_by); a3.href = safeUrl(l.commute); a3.target = "_blank"; a3.rel = "noopener";
+  links.append(a3, a1, a2);
+
+  const vote = el("div", "vote");
+  const up = el("button", "up", "👍"); up.setAttribute("aria-label", "Like");
+  const down = el("button", "down", "👎"); down.setAttribute("aria-label", "Dislike");
+  const note = el("input", "note"); note.id = "note-" + l.id; note.placeholder = "Why? (optional)";
+  const saved = el("span", "saved");
+  vote.append(up, down, note, saved);
+  c._paint = () => {
+    const v = votes[l.id] || {};
+    up.setAttribute("aria-pressed", v.vote === "up"); down.setAttribute("aria-pressed", v.vote === "down");
+    c.classList.toggle("voted-down", v.vote === "down");
+    if (document.activeElement !== note) note.value = v.note || "";
+  };
+  const save = async (patch) => {
+    votes[l.id] = { ...(votes[l.id] || {}), ...patch }; c._paint();
+    if (!db) { saved.textContent = "Not saved. Open this page signed in to claude.ai."; return; }
+    saved.textContent = "Saving…";
+    try {
+      await db.doc("votes/" + l.id).set({ vote: votes[l.id].vote || null, note: votes[l.id].note || "", url: l.url, where: l.where, price: l.price, run: l.run, at: new Date().toISOString() });
+      saved.textContent = "Saved";
+    } catch (e) { saved.textContent = "Not saved (" + (e?.code || "error") + ")"; }
+  };
+  up.onclick = () => save({ vote: votes[l.id]?.vote === "up" ? null : "up" });
+  down.onclick = () => save({ vote: votes[l.id]?.vote === "down" ? null : "down" });
+  let t = null; note.addEventListener("input", () => { clearTimeout(t); t = setTimeout(() => save({ note: note.value }), 800); });
+  c._paint();
+
+  info.append(head, facts, chips, el("p", "summary", l.summary), pcx, scores, det, links, vote);
+  c.append(gal, info);
+  return c;
 }
 
-document.getElementById("zoom").addEventListener("click", (e) => e.currentTarget.close());
+/* ---------- filter + sort ---------- */
+const cards = new Map();
+function apply() {
+  const sort = $("sort").value;
+  const keep = LISTINGS.filter(l =>
+    (!$("f-wd").checked || l.washer_dryer === "in_unit") &&
+    (!$("f-garage").checked || l.parking === "garage") &&
+    (!$("f-out").checked || l.outdoor === "private") &&
+    (!$("f-down").checked || votes[l.id]?.vote !== "down"));
+  const key = {
+    score: (l) => [-l.overall, l.price], price: (l) => [l.price, -l.overall],
+    ppsf: (l) => [l.sqft ? l.price / l.sqft : 1e9, -l.overall], new: (l) => [-(Date.parse(l.posted) || 0), -l.overall],
+  }[sort];
+  keep.sort((a, b) => { const ka = key(a), kb = key(b); return ka[0] - kb[0] || ka[1] - kb[1]; });
+  $("list").replaceChildren(...keep.map(l => cards.get(l.id)));
+  $("count").textContent = keep.length + " of " + LISTINGS.length + " shown";
+}
+["sort", "f-wd", "f-garage", "f-out", "f-down"].forEach(id => $(id).addEventListener("change", apply));
 
 fetch("listings.json").then(r => r.json()).then(data => {
-  document.getElementById("runline").textContent =
-    data.listings.length + " listings from the " + data.run + " run. Tap a photo to enlarge. Vote 👍 or 👎; the next run reads your votes.";
-  render(data.listings);
-  connect();
-}).catch(() => { document.getElementById("runline").textContent = "Could not load the listings file."; });
+  LISTINGS = data.listings;
+  const photos = LISTINGS.reduce((n, l) => n + l.photos.length, 0);
+  $("runline").textContent = LISTINGS.length + " listings and " + photos + " photos from the " + data.run +
+    " run. Tap a photo to page through all of them. Vote 👍 or 👎. The next run reads your votes.";
+  LISTINGS.forEach(l => cards.set(l.id, card(l)));
+  apply(); connect();
+}).catch(() => { $("runline").textContent = "The listings file did not load. Reload the page."; });
 
 async function connect() {
-  const timer = setTimeout(() => { if (!db) statusEl.textContent = "Votes are not loading. They will not save in this view."; }, 10000);
+  const timer = setTimeout(() => { if (!db) $("status").textContent = "Votes are not loading. They will not save in this view."; }, 10000);
   const handle = await claude.use("db");
-  if (!handle) { clearTimeout(timer); statusEl.textContent = "Votes need you signed in to claude.ai."; return; }
+  if (!handle) { clearTimeout(timer); $("status").textContent = "To save votes, open this page signed in to claude.ai."; return; }
   db = handle;
   db.collection("votes").onSnapshot((snap) => {
     clearTimeout(timer);
     for (const d of snap.docs) votes[d.id] = d.data();
-    for (const c of list.children) c._paint && c._paint();
-  }, (e) => { clearTimeout(timer); statusEl.textContent = "Votes could not load (" + e.code + ")."; });
+    cards.forEach(c => c._paint());
+    const downs = Object.keys(votes).filter(k => votes[k]?.vote === "down").sort().join();
+    if (downs !== lastDowns) { lastDowns = downs; apply(); }
+  }, (e) => { clearTimeout(timer); $("status").textContent = "Votes did not load (" + e.code + ")."; });
 }
 </script>

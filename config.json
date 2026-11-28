@@ -1,4 +1,5 @@
 {
+  "commute": {"destination": "Emeryville, CA", "arrive_by": "9:45am"},
   "filters": {
     "max_price": 7000,
     "require_in_unit_laundry": true,

@@ -4,13 +4,16 @@
 """
 import glob
 import re
+from urllib.parse import quote_plus
 import json
 import os
 import shutil
 import sys
-from datetime import date
+from datetime import date, timedelta
 
 from PIL import Image
+
+from enrich import enrich
 
 MIN = int(sys.argv[1]) if len(sys.argv) > 1 else 6
 MAX_LISTINGS = 15
@@ -60,26 +63,56 @@ shutil.rmtree("site", ignore_errors=True)
 os.makedirs("site/p")
 shutil.copy("page/index.html", "site/index.html")
 run = date.today().isoformat()
+def q_addr(c, e):
+    return (e.get("map_address") or c.get("address") or neighborhood(c)) + ", San Francisco, CA"
+
+
+def next_weekday():
+    d = date.today() + timedelta(days=1)
+    while d.weekday() > 4:
+        d += timedelta(days=1)
+    return d.strftime("%m/%d/%Y")
+
+
 out = []
 for s, c in rows:
-    hero = s.get("hero_photo", 0)
-    files = c["photo_files"]
-    order = [hero] + [i for i in range(len(files)) if i != hero]
+    e = enrich(c)
+    files = e.get("photo_files") or c["photo_files"]
     photos = []
-    for k, i in enumerate(order):
-        dst = f"p/{c['id']}_{k}.jpg"
-        im = Image.open(files[i]).convert("RGB")
-        im.thumbnail((1100, 1100))
-        im.save("site/" + dst, quality=78)
+    for k, f in enumerate(files):
+        dst = f"p/{c['id']}_{k:02d}.jpg"
+        im = Image.open(f).convert("RGB")
+        im.thumbnail((1400, 1400))
+        im.save("site/" + dst, quality=76)
         photos.append(dst)
-    where = neighborhood(c)
+    if e.get("lat"):
+        maps = f"https://www.google.com/maps/search/?api=1&query={e['lat']},{e['lon']}"
+    else:
+        q = q_addr(c, e)
+        maps = "https://www.google.com/maps/search/?api=1&query=" + quote_plus(q)
+    origin = f"{e['lat']},{e['lon']}" if e.get("lat") else q_addr(c, e)
+    commute = ("https://www.google.com/maps?saddr=" + quote_plus(origin) + "&daddr=" + quote_plus(cfg["commute"]["destination"])
+               + "&dirflg=r&ttype=arr&date=" + next_weekday() + "&time=" + quote_plus(cfg["commute"]["arrive_by"]))
+    sqft = re.search(r"(\d{3,4})\s*ft", " ".join(e.get("tags", [])) + " " + c.get("location_text", ""))
     out.append({
-        "id": c["id"], "url": c["url"], "source": c["source"].capitalize(), "run": run,
-        "where": where, "price": c["price"], "beds": c["beds"], "baths": c["baths"],
+        "id": c["id"], "url": c["url"], "source": c["source"].replace("_", ".").capitalize(), "run": run,
+        "where": neighborhood(c), "tier": c["tier"], "price": c["price"], "beds": c["beds"], "baths": c["baths"],
+        "sqft": int(sqft.group(1)) if sqft else None, "title": c.get("title", ""),
+        "address": e.get("map_address") or c.get("address") or "", "maps": maps, "commute": commute, "commute_to": cfg["commute"]["destination"], "arrive_by": cfg["commute"]["arrive_by"], "posted": e.get("posted"),
         "overall": s["overall"], "summary": s["summary"], "pros": s["pros"], "cons": s["cons"],
+        "scores": {k: s.get(k) for k in ("light", "condition", "character", "kitchen", "bath")},
+        "red_flags": s.get("red_flags", []),
         "washer_dryer": s.get("washer_dryer"), "parking": s.get("parking"), "outdoor": s.get("outdoor"),
         "staged": s.get("staged"), "furnished": bool(c.get("furnished")), "outside": bool(s.get("outside")),
+        "description": e.get("description") or c.get("details", ""), "tags": e.get("tags", []),
         "photos": photos,
     })
+seen_maps, dedup = set(), []
+for o in out:
+    if o["maps"] in seen_maps:
+        continue
+    seen_maps.add(o["maps"])
+    dedup.append(o)
+out = dedup
 json.dump({"run": run, "listings": out}, open("site/listings.json", "w"), indent=1)
 print(len(out), "listings,", sum(len(o["photos"]) for o in out), "photos")

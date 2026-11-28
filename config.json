@@ -1,5 +1,7 @@
 {
-  "commute": {"destination": "Emeryville, CA", "arrive_by": "9:45am"},
+  "commute": {"destination": "1650 65th St, Emeryville", "lat": 37.84668, "lon": -122.29643, "arrive_by": "9:45am", "arrive_by_24h": "09:45",
+              "mode": "drive",
+              "drive_score_steps": [[20, 2], [25, 1], [30, 0], [35, -1], [999, -2]]},
   "crime": {"radius_m": 250, "medium_at": 50, "high_at": 90, "penalty": {"medium": 1, "high": 2}},
   "filters": {
     "max_price": 7000,

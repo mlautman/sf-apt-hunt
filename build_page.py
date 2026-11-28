@@ -13,6 +13,7 @@ from datetime import date, timedelta
 
 from PIL import Image
 
+from commute import bonus, drive, transit
 from crime import level, nearby
 from enrich import enrich
 
@@ -63,7 +64,6 @@ rows = main + outside
 shutil.rmtree("site", ignore_errors=True)
 os.makedirs("site/p")
 shutil.copy("page/index.html", "site/index.html")
-shutil.copy("data/sf_neighborhoods.json", "site/hoods.json")
 run = date.today().isoformat()
 def q_addr(c, e):
     return (e.get("map_address") or c.get("address") or neighborhood(c)) + ", San Francisco, CA"
@@ -100,13 +100,17 @@ for s, c in rows:
         crime = nearby(e["lat"], e["lon"], cfg["crime"]["radius_m"])
         crime["level"] = level(crime["total"], cfg["crime"])
     penalty = cfg["crime"]["penalty"].get(crime["level"], 0) if crime else 0
+    trip = transit(e["lat"], e["lon"], cfg["commute"]) if e.get("lat") else {"error": "no map point"}
+    car = drive(e["lat"], e["lon"], cfg["commute"]) if e.get("lat") else {"error": "no map point"}
+    if car.get("minutes"):
+        penalty -= bonus(car["minutes"], cfg["commute"]["drive_score_steps"])
     sqft = re.search(r"(\d{3,4})\s*ft", " ".join(e.get("tags", [])) + " " + c.get("location_text", ""))
     out.append({
         "id": c["id"], "url": c["url"], "source": c["source"].replace("_", ".").capitalize(), "run": run,
         "where": neighborhood(c), "tier": c["tier"], "price": c["price"], "beds": c["beds"], "baths": c["baths"],
         "sqft": int(sqft.group(1)) if sqft else None, "title": c.get("title", ""),
         "address": e.get("map_address") or c.get("address") or "", "maps": maps, "lat": e.get("lat"), "lon": e.get("lon"), "commute": commute, "commute_to": cfg["commute"]["destination"], "arrive_by": cfg["commute"]["arrive_by"], "posted": e.get("posted"),
-        "overall": max(1, s["overall"] - penalty), "photo_score": s["overall"], "crime": crime,
+        "overall": max(1, min(10, s["overall"] - penalty)), "trip": trip, "drive": car, "photo_score": s["overall"], "crime": crime,
         "crime_radius_m": cfg["crime"]["radius_m"], "summary": s["summary"], "pros": s["pros"], "cons": s["cons"],
         "scores": {k: s.get(k) for k in ("light", "condition", "character", "kitchen", "bath")},
         "red_flags": s.get("red_flags", []),

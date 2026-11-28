@@ -81,12 +81,35 @@ summary { cursor: pointer; font-weight: 500; color: var(--accent); }
 #lb .thumbs img { height: 54px; width: 72px; object-fit: cover; opacity: .5; cursor: pointer; flex: none; }
 #lb .thumbs img.on { opacity: 1; outline: 2px solid #fff; }
 @media (prefers-reduced-motion: reduce) { .strip { scroll-behavior: auto; } }
+/* Maps */
+:root { --land: #e9eeeb; --water: #d6e4ea; --crime: #c2412f; --pin: #1c2320; --pinfg: #ffffff; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --land: #222b28; --water: #16222a; --crime: #e2705f; --pin: #e5ebe8; --pinfg: #111614; } }
+:root[data-theme="dark"] { --land: #222b28; --water: #16222a; --crime: #e2705f; --pin: #e5ebe8; --pinfg: #111614; }
+.mapcard { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px; margin-top: 14px; }
+.mapcard svg, .mini svg { display: block; width: 100%; height: auto; background: var(--water); border-radius: 8px; }
+.hood { stroke: var(--card); stroke-width: .6; }
+.pin { cursor: pointer; }
+.pin circle { fill: var(--pin); stroke: var(--pinfg); stroke-width: 1.5; }
+.pin text { fill: var(--pinfg); font: 600 9px var(--body); text-anchor: middle; dominant-baseline: central; pointer-events: none; }
+.pin.me circle { fill: var(--accent); }
+.legend { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; font-size: .78rem; color: var(--muted); margin-top: 8px; }
+.legend i { display: inline-block; width: 18px; height: 10px; border-radius: 2px; }
+.mini { width: 100%; }
+.loc { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; align-items: start; }
+@media (max-width: 560px) { .loc { grid-template-columns: 1fr; } }
+.crime { font-size: .85rem; line-height: 1.5; }
+.crime .lvl { font-weight: 600; }
+.crime .lvl.low { color: var(--up); } .crime .lvl.medium { color: var(--accent); } .crime .lvl.high { color: var(--down); }
+.num { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: var(--pin); color: var(--pinfg); font-size: .75rem; font-weight: 600; margin-right: 8px; vertical-align: 2px; }
 </style>
 
 <header class="top wrap">
   <h1>SF Apartment Picks</h1>
   <p class="sub" id="runline">Loading listings…</p>
   <p id="status"></p>
+  <div class="mapcard"><div id="overview"></div>
+    <div class="legend"><span>Property crime, last 12 months:</span><i style="background:color-mix(in srgb,var(--crime) 8%,var(--land))"></i>low<i style="background:color-mix(in srgb,var(--crime) 40%,var(--land))"></i><i style="background:color-mix(in srgb,var(--crime) 75%,var(--land))"></i>high<span>· numbers match the cards · tap a pin</span></div>
+  </div>
 </header>
 <div class="bar"><div class="wrap">
   <label>Sort <select id="sort"><option value="score">Best score</option><option value="price">Lowest price</option><option value="ppsf">Lowest $/sq ft</option><option value="new">Newest post</option></select></label>
@@ -143,6 +166,64 @@ document.querySelector("#lb .stage").addEventListener("touchend", (e) => {
   if (Math.abs(dx) > 40) lbShow(lb.i + (dx < 0 ? 1 : -1));
 });
 
+/* ---------- maps (drawn from city neighborhood outlines; no outside tiles) ---------- */
+const NS = "http://www.w3.org/2000/svg";
+const B = { w: -122.517, e: -122.355, s: 37.706, n: 37.834 };
+const KX = Math.cos(37.77 * Math.PI / 180);
+const W = 1000, H = Math.round(W * (B.n - B.s) / ((B.e - B.w) * KX));
+const px = (lon, lat) => [(lon - B.w) / (B.e - B.w) * W, (B.n - lat) / (B.n - B.s) * H];
+let HOODS = [];
+function prepHoods(raw) {
+  const area = (r) => { let a = 0; for (let i = 0, j = r.length - 1; i < r.length; j = i++) a += (r[j][0] + r[i][0]) * (r[j][1] - r[i][1]); return Math.abs(a / 2) * 111 * 111 * KX; };
+  HOODS = raw.map(h => {
+    const km2 = h.rings.reduce((a, r) => a + area(r), 0) || 1;
+    const d = h.rings.map(r => "M" + r.map(([x, y]) => px(x, y).map(v => v.toFixed(1)).join(",")).join("L") + "Z").join("");
+    return { name: h.name, d, dens: h.crime / km2 };
+  });
+  const sorted = HOODS.map(h => h.dens).sort((a, b) => a - b);
+  HOODS.forEach(h => { h.rank = sorted.indexOf(h.dens) / (sorted.length - 1); });
+}
+function mapSvg({ focus = null, zoom = 0 }) {
+  const svg = document.createElementNS(NS, "svg");
+  let vb = [0, 0, W, H];
+  if (focus) { const [x, y] = px(focus.lon, focus.lat); const half = zoom / (B.e - B.w) * W; vb = [x - half, y - half * 0.7, half * 2, half * 1.4]; }
+  svg.setAttribute("viewBox", vb.map(v => v.toFixed(1)).join(" "));
+  svg.setAttribute("role", "img");
+  svg.setAttribute("aria-label", focus ? "Map around " + focus.where : "Map of San Francisco with listing pins");
+  const sc = vb[2] / W;
+  for (const h of HOODS) {
+    const p = document.createElementNS(NS, "path");
+    p.setAttribute("d", h.d); p.setAttribute("class", "hood");
+    p.style.fill = "color-mix(in srgb, var(--crime) " + Math.round(6 + h.rank * 70) + "%, var(--land))";
+    p.style.strokeWidth = (0.8 * sc).toFixed(2);
+    const t = document.createElementNS(NS, "title"); t.textContent = h.name; p.append(t);
+    svg.append(p);
+  }
+  const pins = LISTINGS.filter(l => l.lat);
+  for (const l of pins) {
+    const [x, y] = px(l.lon, l.lat);
+    const me = focus && l.id === focus.id;
+    if (focus && !me) continue;
+    const g = document.createElementNS(NS, "g"); g.setAttribute("class", "pin" + (me ? " me" : ""));
+    const r = (focus ? 11 : 9) * (focus ? sc : 1);
+    const c = document.createElementNS(NS, "circle"); c.setAttribute("cx", x); c.setAttribute("cy", y); c.setAttribute("r", r);
+    c.style.strokeWidth = (1.5 * (focus ? sc : 1)).toFixed(2);
+    const tx = document.createElementNS(NS, "text"); tx.setAttribute("x", x); tx.setAttribute("y", y); tx.textContent = l.n;
+    tx.style.fontSize = (9 * (focus ? sc * 1.2 : 1)).toFixed(2) + "px";
+    const tt = document.createElementNS(NS, "title"); tt.textContent = l.n + ". " + l.where + " · $" + l.price.toLocaleString();
+    g.append(c, tx, tt);
+    if (focus && l.crime_radius_m) {
+      const ring = document.createElementNS(NS, "circle"); const rr = l.crime_radius_m / 1000 / 111 / KX / (B.e - B.w) * W;
+      ring.setAttribute("cx", x); ring.setAttribute("cy", y); ring.setAttribute("r", rr);
+      ring.style.fill = "none"; ring.style.stroke = "var(--pin)"; ring.style.strokeDasharray = (3 * sc) + " " + (3 * sc); ring.style.strokeWidth = (1 * sc).toFixed(2);
+      svg.append(ring);
+    }
+    if (!focus) g.addEventListener("click", () => document.getElementById("l-" + l.id)?.scrollIntoView({ behavior: "smooth", block: "start" }));
+    svg.append(g);
+  }
+  return svg;
+}
+
 /* ---------- cards ---------- */
 const LAUNDRY = { in_unit: ["W/D in unit", "yes"], shared: ["Shared laundry", "no"], none: ["No laundry", "no"], unknown: ["Laundry not stated", ""] };
 function card(l) {
@@ -162,7 +243,8 @@ function card(l) {
   const info = el("div", "info");
   if (l.outside) info.append(el("div", "tag", "Outside your usual"));
   const head = el("div", "head"), left = el("div");
-  left.append(el("div", "where", l.where), el("div", "addr", l.address || l.title));
+  const wh = el("div", "where"); wh.append(el("span", "num", String(l.n)), document.createTextNode(l.where));
+  left.append(wh, el("div", "addr", l.address || l.title));
   head.append(left, el("div", "score", l.overall + "/10"));
 
   const facts = el("div", "facts");
@@ -195,11 +277,25 @@ function card(l) {
   if (l.tags?.length) { const tg = el("div", "tags"); l.tags.forEach(t => tg.append(el("span", "chip", t))); det.append(tg); }
   det.append(el("p", "addr", l.title));
 
+  const loc = el("div", "loc");
+  const mini = el("div", "mini");
+  if (l.lat) mini.append(mapSvg({ focus: l, zoom: 0.022 }));
+  const cr = el("div", "crime");
+  if (l.crime) {
+    const c0 = l.crime;
+    const lv = el("span", "lvl " + c0.level, { low: "Low", medium: "Medium", high: "High" }[c0.level] + " property crime");
+    cr.append(lv, el("br"), document.createTextNode(c0.total + " reports within " + l.crime_radius_m + " m in the last year"));
+    const parts = [["car_breakins", "car break-ins"], ["burglary", "burglaries"], ["other_theft", "other thefts"], ["vandalism", "vandalism"], ["car_theft", "car thefts"], ["robbery", "robberies"]]
+      .filter(([k]) => c0[k]).map(([k, n]) => c0[k] + " " + n);
+    cr.append(el("br"), el("span", "addr", parts.join(" · ")));
+    if (l.photo_score !== l.overall) cr.append(el("br"), el("span", "addr", "Score lowered from " + l.photo_score + " for crime."));
+  } else cr.append(el("span", "addr", "No map point, so no crime data."));
+  if (l.commute_min) cr.append(el("br"), el("b", "", "Transit to " + l.commute_to + ": " + l.commute_min + " min"), el("span", "addr", " (arrive " + l.arrive_by + ")"));
+  loc.append(mini, cr);
+
   const links = el("div", "links");
-  const a1 = el("a", "", "Open in Google Maps"); a1.href = safeUrl(l.maps); a1.target = "_blank"; a1.rel = "noopener";
   const a2 = el("a", "", "Open the listing on " + l.source); a2.href = safeUrl(l.url); a2.target = "_blank"; a2.rel = "noopener";
-  const a3 = el("a", "", "Transit to " + l.commute_to + " by " + l.arrive_by); a3.href = safeUrl(l.commute); a3.target = "_blank"; a3.rel = "noopener";
-  links.append(a3, a1, a2);
+  links.append(a2);
 
   const vote = el("div", "vote");
   const up = el("button", "up", "👍"); up.setAttribute("aria-label", "Like");
@@ -227,7 +323,7 @@ function card(l) {
   let t = null; note.addEventListener("input", () => { clearTimeout(t); t = setTimeout(() => save({ note: note.value }), 800); });
   c._paint();
 
-  info.append(head, facts, chips, el("p", "summary", l.summary), pcx, scores, det, links, vote);
+  info.append(head, facts, chips, el("p", "summary", l.summary), pcx, loc, scores, det, links, vote);
   c.append(gal, info);
   return c;
 }
@@ -251,8 +347,11 @@ function apply() {
 }
 ["sort", "f-wd", "f-garage", "f-out", "f-down"].forEach(id => $(id).addEventListener("change", apply));
 
-fetch("listings.json").then(r => r.json()).then(data => {
+Promise.all([fetch("listings.json").then(r => r.json()), fetch("hoods.json").then(r => r.json()).catch(() => [])]).then(([data, hoods]) => {
   LISTINGS = data.listings;
+  LISTINGS.forEach((l, i) => { l.n = i + 1; });
+  prepHoods(hoods);
+  $("overview").append(mapSvg({}));
   const photos = LISTINGS.reduce((n, l) => n + l.photos.length, 0);
   $("runline").textContent = LISTINGS.length + " listings and " + photos + " photos from the " + data.run +
     " run. Tap a photo to page through all of them. Vote 👍 or 👎. The next run reads your votes.";

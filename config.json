@@ -1,5 +1,6 @@
 {
   "commute": {"destination": "Emeryville, CA", "arrive_by": "9:45am"},
+  "crime": {"radius_m": 250, "medium_at": 50, "high_at": 90, "penalty": {"medium": 1, "high": 2}},
   "filters": {
     "max_price": 7000,
     "require_in_unit_laundry": true,

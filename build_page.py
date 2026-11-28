@@ -13,6 +13,7 @@ from datetime import date, timedelta
 
 from PIL import Image
 
+from crime import level, nearby
 from enrich import enrich
 
 MIN = int(sys.argv[1]) if len(sys.argv) > 1 else 6
@@ -62,6 +63,7 @@ rows = main + outside
 shutil.rmtree("site", ignore_errors=True)
 os.makedirs("site/p")
 shutil.copy("page/index.html", "site/index.html")
+shutil.copy("data/sf_neighborhoods.json", "site/hoods.json")
 run = date.today().isoformat()
 def q_addr(c, e):
     return (e.get("map_address") or c.get("address") or neighborhood(c)) + ", San Francisco, CA"
@@ -93,13 +95,19 @@ for s, c in rows:
     origin = f"{e['lat']},{e['lon']}" if e.get("lat") else q_addr(c, e)
     commute = ("https://www.google.com/maps?saddr=" + quote_plus(origin) + "&daddr=" + quote_plus(cfg["commute"]["destination"])
                + "&dirflg=r&ttype=arr&date=" + next_weekday() + "&time=" + quote_plus(cfg["commute"]["arrive_by"]))
+    crime = None
+    if e.get("lat"):
+        crime = nearby(e["lat"], e["lon"], cfg["crime"]["radius_m"])
+        crime["level"] = level(crime["total"], cfg["crime"])
+    penalty = cfg["crime"]["penalty"].get(crime["level"], 0) if crime else 0
     sqft = re.search(r"(\d{3,4})\s*ft", " ".join(e.get("tags", [])) + " " + c.get("location_text", ""))
     out.append({
         "id": c["id"], "url": c["url"], "source": c["source"].replace("_", ".").capitalize(), "run": run,
         "where": neighborhood(c), "tier": c["tier"], "price": c["price"], "beds": c["beds"], "baths": c["baths"],
         "sqft": int(sqft.group(1)) if sqft else None, "title": c.get("title", ""),
-        "address": e.get("map_address") or c.get("address") or "", "maps": maps, "commute": commute, "commute_to": cfg["commute"]["destination"], "arrive_by": cfg["commute"]["arrive_by"], "posted": e.get("posted"),
-        "overall": s["overall"], "summary": s["summary"], "pros": s["pros"], "cons": s["cons"],
+        "address": e.get("map_address") or c.get("address") or "", "maps": maps, "lat": e.get("lat"), "lon": e.get("lon"), "commute": commute, "commute_to": cfg["commute"]["destination"], "arrive_by": cfg["commute"]["arrive_by"], "posted": e.get("posted"),
+        "overall": max(1, s["overall"] - penalty), "photo_score": s["overall"], "crime": crime,
+        "crime_radius_m": cfg["crime"]["radius_m"], "summary": s["summary"], "pros": s["pros"], "cons": s["cons"],
         "scores": {k: s.get(k) for k in ("light", "condition", "character", "kitchen", "bath")},
         "red_flags": s.get("red_flags", []),
         "washer_dryer": s.get("washer_dryer"), "parking": s.get("parking"), "outdoor": s.get("outdoor"),
@@ -107,6 +115,7 @@ for s, c in rows:
         "description": e.get("description") or c.get("details", ""), "tags": e.get("tags", []),
         "photos": photos,
     })
+out.sort(key=lambda o: -o["overall"])
 seen_maps, dedup = set(), []
 for o in out:
     if o["maps"] in seen_maps:

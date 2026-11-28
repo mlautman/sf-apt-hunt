@@ -16,6 +16,8 @@ Feedback beats the defaults.
 - Must have: in-unit washer/dryer ("we definitely want in unit w/d").
 - Bonus: garage and outdoor space: "bonus points for garage, outdoor space".
 - No basement or garden-level units without real windows.
+- Avoid petty crime and break-ins "like what is normal in the mission / downtown".
+  The page build counts property crime within 250 m (DataSF) and lowers the score.
 
 ## Leanings (from reactions)
 - Bright, open, larger rooms over plain older flats. (1 round)

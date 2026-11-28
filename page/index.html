@@ -63,6 +63,7 @@ summary { cursor: pointer; font-weight: 500; color: var(--accent); }
 .links { display: flex; gap: 8px 18px; flex-wrap: wrap; font-size: .9rem; }
 .links a { color: var(--accent); }
 .contact { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; align-items: flex-start; }
+.cbtns { display: flex; gap: 8px; flex-wrap: wrap; }
 .cbtn { font: inherit; font-weight: 600; border: 1px solid var(--line); background: var(--bg); color: var(--fg); border-radius: 8px; padding: 8px 14px; cursor: pointer; }
 .letter { width: 100%; max-width: 560px; font: inherit; font-size: .9rem; background: var(--bg); color: var(--fg); border: 1px solid var(--line); border-radius: 8px; padding: 8px; }
 .vote { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
@@ -239,25 +240,25 @@ function card(l) {
   const contact = el("div", "contact");
   const fur = el("input"); fur.type = "checkbox"; fur.checked = l.furniture_in_photos === true;
   const furLbl = el("label", "addr"); furLbl.append(fur, document.createTextNode(" Offer over asking to rent it furnished"));
-  const cbtn = el("button", "cbtn", l.email ? "✉️ Email the landlord" : "✉️ Contact: copy note, open listing");
+  const cbtn = el("button", "cbtn", l.email ? "✉️ Email the landlord" : "✉️ Open the listing to reply");
+  const copyBtn = el("button", "cbtn", "📋 Copy note");
   const cmsg = el("span", "saved");
-  cbtn.onclick = async () => {
-    const text = letter(fur.checked);
-    if (l.email) {
-      window.open("https://mail.google.com/mail/?view=cm&fs=1&to=" + encodeURIComponent(l.email)
-        + "&su=" + encodeURIComponent("Interested in your rental: " + (l.title || l.where))
-        + "&body=" + encodeURIComponent(text), "_blank", "noopener");
-      return;
-    }
-    try { await navigator.clipboard.writeText(text); cmsg.textContent = "Note copied. Use the listing's Reply button and paste it."; }
-    catch { cmsg.textContent = "Could not copy. The note is in the box below."; }
-    window.open(safeUrl(l.url), "_blank", "noopener");
+  cbtn.onclick = () => {
+    if (!l.email) { window.open(safeUrl(l.url), "_blank", "noopener"); return; }
+    window.open("https://mail.google.com/mail/?view=cm&fs=1&to=" + encodeURIComponent(l.email)
+      + "&su=" + encodeURIComponent("Interested in your rental: " + (l.title || l.where))
+      + "&body=" + encodeURIComponent(letter(fur.checked)), "_blank", "noopener");
   };
+  copyBtn.onclick = async () => {
+    try { await navigator.clipboard.writeText((l.title ? l.title + "\n\n" : "") + letter(fur.checked)); cmsg.textContent = "Copied, with the post title on top."; }
+    catch { cmsg.textContent = "Could not copy. The note is in the box below."; }
+  };
+  const cbtns = el("div", "cbtns"); cbtns.append(cbtn, copyBtn);
   const pre = el("details"); pre.append(el("summary", "", "Show the note"));
   const box = el("textarea", "letter"); box.readOnly = true; box.rows = 14; box.value = letter(fur.checked);
   fur.onchange = () => { box.value = letter(fur.checked); };
   pre.append(box);
-  contact.append(cbtn, furLbl, cmsg, pre);
+  contact.append(cbtns, furLbl, cmsg, pre);
   links.append(contact);
 
   const vote = el("div", "vote");

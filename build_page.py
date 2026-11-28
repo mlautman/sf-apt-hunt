@@ -14,6 +14,7 @@ from datetime import date, datetime, timedelta, timezone
 from PIL import Image
 
 from available import still_listed
+from dedup import fold
 from location import context, final_score
 from enrich import enrich
 
@@ -147,6 +148,7 @@ for lid, o in list(store.items()):
     if not still_listed(o["url"]):
         gone.append(lid)
         del store[lid]
+folded = fold(store, new_ids)
 json.dump(store, open(DB, "w"), indent=1)
 
 listings = sorted(store.values(), key=lambda o: -o["overall"])
@@ -157,5 +159,5 @@ new_files = [p for o in listings if o["new"] for p in o["photos"]]
 open("site/new_files.txt", "w").write("\n".join(new_files))
 changed = bool(new_ids or gone)
 open("site/changed.txt", "w").write("yes" if changed else "no")
-print(f"{len(new_ids)} new, {len(listings) - len(new_ids)} still listed, {len(gone)} gone; "
+print(f"{len(new_ids)} new, {len(listings) - len(new_ids)} still listed, {len(gone)} gone, {len(folded)} duplicates folded; "
       f"{len(new_files)} new photos; page changed: {changed}")

@@ -236,6 +236,9 @@ function card(l) {
   const links = el("div", "links");
   const a2 = el("a", "", "Open the listing on " + l.source); a2.href = safeUrl(l.url); a2.target = "_blank"; a2.rel = "noopener";
   links.append(a2);
+  for (const o of l.also_on || []) {
+    const a3 = el("a", "", "Also on " + o.source); a3.href = safeUrl(o.url); a3.target = "_blank"; a3.rel = "noopener"; links.append(a3);
+  }
 
   const contact = el("div", "contact");
   const fur = el("input"); fur.type = "checkbox"; fur.checked = l.furniture_in_photos === true;

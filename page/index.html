@@ -25,6 +25,9 @@ h1 { font-family: var(--display); font-size: 2rem; margin: 0; text-wrap: balance
 .bar .wrap { display: flex; gap: 8px 14px; flex-wrap: wrap; align-items: center; padding-block: 10px; }
 .bar label { display: inline-flex; gap: 6px; align-items: center; font-size: .9rem; cursor: pointer; }
 .bar select { font: inherit; font-size: .9rem; padding: 4px 6px; border-radius: 6px; border: 1px solid var(--line); background: var(--card); color: var(--fg); }
+.section { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; border-bottom: 1px solid var(--line); padding-bottom: 6px; margin-top: 10px; }
+.section h2 { font-family: var(--display); font-size: 1.35rem; margin: 0; }
+.section span { color: var(--muted); font-size: .85rem; }
 #count { margin-left: auto; color: var(--muted); font-size: .85rem; font-variant-numeric: tabular-nums; }
 #list { display: grid; gap: 22px; padding-block: 18px 64px; }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
@@ -271,7 +274,14 @@ function apply() {
     drive: (l) => [l.drive?.minutes ?? 999, -l.overall], transit: (l) => [l.trip?.minutes ?? 999, -l.overall], new: (l) => [-(Date.parse(l.posted) || 0), -l.overall],
   }[sort];
   keep.sort((a, b) => { const ka = key(a), kb = key(b); return ka[0] - kb[0] || ka[1] - kb[1]; });
-  $("list").replaceChildren(...keep.map(l => cards.get(l.id)));
+  const fresh = keep.filter(l => l.new), older = keep.filter(l => !l.new);
+  const head = (text, sub) => { const h = el("div", "section"); h.append(el("h2", "", text), el("span", "", sub)); return h; };
+  const parts = [];
+  parts.push(head("New this run", fresh.length ? fresh.length + " listing" + (fresh.length > 1 ? "s" : "") : "Nothing new this run"));
+  parts.push(...fresh.map(l => cards.get(l.id)));
+  parts.push(head("Still on the market", older.length + " listing" + (older.length === 1 ? "" : "s") + ", best first"));
+  parts.push(...older.map(l => cards.get(l.id)));
+  $("list").replaceChildren(...parts);
   $("count").textContent = keep.length + " of " + LISTINGS.length + " shown";
 }
 ["sort", "f-wd", "f-garage", "f-out", "f-down"].forEach(id => $(id).addEventListener("change", apply));
@@ -280,8 +290,8 @@ fetch("listings.json").then(r => r.json()).then((data) => {
   LISTINGS = data.listings;
   LISTINGS.forEach((l, i) => { l.n = i + 1; });
   const photos = LISTINGS.reduce((n, l) => n + l.photos.length, 0);
-  $("runline").textContent = LISTINGS.length + " listings and " + photos + " photos from the " + data.run +
-    " run. Tap a photo to page through all of them. Vote 👍 or 👎. The next run reads your votes.";
+  $("runline").textContent = LISTINGS.length + " listings still on the market, " + photos + " photos. Updated " + data.run +
+    ". Tap a photo to page through all of them. Vote 👍 or 👎. The next run reads your votes.";
   LISTINGS.forEach(l => cards.set(l.id, card(l)));
   apply(); connect();
 }).catch(() => { $("runline").textContent = "The listings file did not load. Reload the page."; });

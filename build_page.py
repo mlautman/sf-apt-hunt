@@ -9,10 +9,11 @@ import json
 import os
 import shutil
 import sys
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta, timezone
 
 from PIL import Image
 
+from available import still_listed
 from location import context, final_score
 from enrich import enrich
 
@@ -64,6 +65,8 @@ shutil.rmtree("site", ignore_errors=True)
 os.makedirs("site/p")
 shutil.copy("page/index.html", "site/index.html")
 run = date.today().isoformat()
+run_id = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
+DB = "db/listings.json"
 def q_addr(c, e):
     return (e.get("map_address") or c.get("address") or neighborhood(c)) + ", San Francisco, CA"
 
@@ -125,5 +128,33 @@ with open("history.jsonl", "a") as log:
                               "overall": o["overall"], "photo_score": o["photo_score"], "where": o["where"],
                               "price": o["price"], "crime": (o["crime"] or {}).get("level"),
                               "drive_min": o["drive"].get("minutes"), "transit_min": o["trip"].get("minutes")}) + "\n")
-json.dump({"run": run, "listings": out}, open("site/listings.json", "w"), indent=1)
-print(len(out), "listings,", sum(len(o["photos"]) for o in out), "photos")
+# Merge into the stored list: new listings join, old ones stay while still on the market.
+os.makedirs("db", exist_ok=True)
+store = json.load(open(DB)) if os.path.exists(DB) else {}
+new_ids = []
+for o in out:
+    if o["id"] not in store:
+        o["first_seen"] = run_id
+        new_ids.append(o["id"])
+    else:
+        o["first_seen"] = store[o["id"]].get("first_seen", run_id)
+    store[o["id"]] = o
+gone = []
+for lid, o in list(store.items()):
+    if lid in new_ids:
+        continue
+    if not still_listed(o["url"]):
+        gone.append(lid)
+        del store[lid]
+json.dump(store, open(DB, "w"), indent=1)
+
+listings = sorted(store.values(), key=lambda o: -o["overall"])
+for o in listings:
+    o["new"] = o["id"] in new_ids
+json.dump({"run": run, "run_id": run_id, "listings": listings}, open("site/listings.json", "w"), indent=1)
+new_files = [p for o in listings if o["new"] for p in o["photos"]]
+open("site/new_files.txt", "w").write("\n".join(new_files))
+changed = bool(new_ids or gone)
+open("site/changed.txt", "w").write("yes" if changed else "no")
+print(f"{len(new_ids)} new, {len(listings) - len(new_ids)} still listed, {len(gone)} gone; "
+      f"{len(new_files)} new photos; page changed: {changed}")

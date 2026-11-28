@@ -21,13 +21,13 @@ Rule: message Mike ONLY when this run finds a NEW listing scoring at or above
 3. SCRAPE
    python3 run_all.py
    It skips listings in seen.json, drops shared-laundry listings, downloads photos and
-   writes candidates.json and status.json. If candidates.json is empty, go to step 8.
+   writes candidates.json and status.json. If candidates.json is empty, still run step 6 (it checks which old listings are gone), then 7a and 8.
 
 4. PRE-CHECK (free, before any photo is looked at)
    python3 prefilter.py
    It adds crime and commute and marks to_score = false for listings that cannot
    reach notify.min_score even with a perfect photo score. If nothing has
-   to_score = true, go to step 8.
+   to_score = true, still run step 6 (it checks which old listings are gone), then 7a and 8.
 
 5. SCORE
    Score only candidates with to_score = true. Use subagents with model "opus",
@@ -36,26 +36,27 @@ Rule: message Mike ONLY when this run finds a NEW listing scoring at or above
 
 6. BUILD
    python3 build_page.py 6
-   This adds all photos, the full description, crime nearby (DataSF) and the drive and
+   It merges new listings into db/listings.json, drops old ones no longer on the
+   market, and adds all photos, the full description, crime nearby (DataSF) and the drive and
    transit time to work, and writes site/listings.json. The `overall` in that file is
    the final score (photo score, then crime and commute adjustments).
 
-7. NOTIFY (only if something qualifies)
-   From site/listings.json take listings with overall >= notify.min_score.
-   If there are none, send nothing.
-   If there are some:
-   a. If you can publish artifacts, publish site/ to the page in config.json
-      `page.url` (index.html as the page, listings.json and p/*.jpg as files).
-   b. Send ONE Slack DM to Mike (Gmail if Slack is not connected). Best first, each:
+7. PUBLISH AND NOTIFY
+   a. PAGE: if site/changed.txt says yes, publish to the page in config.json `page.url`:
+      site/index.html as the page, plus files listings.json and every path listed in
+      site/new_files.txt (only new photos; earlier photos are already on the page).
+      Do this even when no message is sent.
+   b. MESSAGE: from site/listings.json take listings with new = true and
+      overall >= notify.min_score. If there are none, send nothing.
+      Otherwise send ONE Slack DM to Mike (Gmail if Slack is not connected). Best first:
       neighborhood | $price | beds/baths | score/10 | drive N min, transit N min
       one-sentence summary
       listing link
-      End with the page link if step 7a worked, and one line naming any source that
-      was blocked this run.
+      End with the page link, and one line naming any source blocked this run.
 
 8. RECORD
    python3 run_all.py --mark-seen
-   Commit seen.json, history.jsonl and taste.md, then push to main. Do not commit photos/, enrich/,
+   Commit seen.json, history.jsonl, db/listings.json and taste.md, then push to main. Do not commit photos/, enrich/,
    crime/, commute/, scores/, score_photos/, site/, candidates.json or status.json.
    If the push to main is refused, push to a branch named state/<UTC date-time>
    and say so in the next message you send (do not send a message just for this).

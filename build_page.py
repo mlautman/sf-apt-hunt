@@ -13,8 +13,7 @@ from datetime import date, timedelta
 
 from PIL import Image
 
-from commute import bonus, drive_traffic, transit
-from crime import level, nearby
+from location import context, final_score
 from enrich import enrich
 
 MIN = int(sys.argv[1]) if len(sys.argv) > 1 else 6
@@ -95,22 +94,15 @@ for s, c in rows:
     origin = f"{e['lat']},{e['lon']}" if e.get("lat") else q_addr(c, e)
     commute = ("https://www.google.com/maps?saddr=" + quote_plus(origin) + "&daddr=" + quote_plus(cfg["commute"]["destination"])
                + "&dirflg=r&ttype=arr&date=" + next_weekday() + "&time=" + quote_plus(cfg["commute"]["arrive_by"]))
-    crime = None
-    if e.get("lat"):
-        crime = nearby(e["lat"], e["lon"], cfg["crime"]["radius_m"])
-        crime["level"] = level(crime["total"], cfg["crime"])
-    penalty = cfg["crime"]["penalty"].get(crime["level"], 0) if crime else 0
-    trip = transit(e["lat"], e["lon"], cfg["commute"]) if e.get("lat") else {"error": "no map point"}
-    car = drive_traffic(e["lat"], e["lon"], cfg["commute"]) if e.get("lat") else {"error": "no map point"}
-    if car.get("minutes"):
-        penalty -= bonus(car["minutes"], cfg["commute"]["drive_score_steps"])
+    ctx = context(c, cfg)
+    crime, trip, car = ctx["crime"], ctx["trip"], ctx["car"]
     sqft = re.search(r"(\d{3,4})\s*ft", " ".join(e.get("tags", [])) + " " + c.get("location_text", ""))
     out.append({
         "id": c["id"], "url": c["url"], "source": c["source"].replace("_", ".").capitalize(), "run": run,
         "where": neighborhood(c), "tier": c["tier"], "price": c["price"], "beds": c["beds"], "baths": c["baths"],
         "sqft": int(sqft.group(1)) if sqft else None, "title": c.get("title", ""),
         "address": e.get("map_address") or c.get("address") or "", "maps": maps, "lat": e.get("lat"), "lon": e.get("lon"), "commute": commute, "commute_to": cfg["commute"]["destination"], "arrive_by": cfg["commute"]["arrive_by"], "posted": e.get("posted"),
-        "overall": max(1, min(10, s["overall"] - penalty)), "trip": trip, "drive": car, "photo_score": s["overall"], "crime": crime,
+        "overall": final_score(s["overall"], ctx["adjust"]), "trip": trip, "drive": car, "photo_score": s["overall"], "crime": crime,
         "crime_radius_m": cfg["crime"]["radius_m"], "summary": s["summary"], "pros": s["pros"], "cons": s["cons"],
         "scores": {k: s.get(k) for k in ("light", "condition", "character", "kitchen", "bath")},
         "red_flags": s.get("red_flags", []),
@@ -127,5 +119,11 @@ for o in out:
     seen_maps.add(o["maps"])
     dedup.append(o)
 out = dedup
+with open("history.jsonl", "a") as log:
+    for o in out:
+        log.write(json.dumps({"date": run, "url": o["url"], "id": o["id"], "result": "scored",
+                              "overall": o["overall"], "photo_score": o["photo_score"], "where": o["where"],
+                              "price": o["price"], "crime": (o["crime"] or {}).get("level"),
+                              "drive_min": o["drive"].get("minutes"), "transit_min": o["trip"].get("minutes")}) + "\n")
 json.dump({"run": run, "listings": out}, open("site/listings.json", "w"), indent=1)
 print(len(out), "listings,", sum(len(o["photos"]) for o in out), "photos")

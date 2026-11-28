@@ -16,20 +16,26 @@ Rule: message Mike ONLY when this run finds a NEW listing scoring at or above
 3. SCRAPE
    python run_all.py
    It skips listings in seen.json, drops shared-laundry listings, downloads photos and
-   writes candidates.json and status.json. If candidates.json is empty, go to step 7.
+   writes candidates.json and status.json. If candidates.json is empty, go to step 8.
 
-4. SCORE
-   Score every candidate that has photos. Use subagents, about 6 listings each, in
-   parallel. Each follows SCORING.md (which reads taste.md) and writes scores/<id>.json.
-   Photos are opened one by one at full size.
+4. PRE-CHECK (free, before any photo is looked at)
+   python prefilter.py
+   It adds crime and commute and marks to_score = false for listings that cannot
+   reach notify.min_score even with a perfect photo score. If nothing has
+   to_score = true, go to step 8.
 
-5. BUILD
+5. SCORE
+   Score only candidates with to_score = true. Use subagents with model "opus",
+   about 6 listings each, in parallel. Each follows SCORING.md (which reads taste.md)
+   and writes scores/<id>.json. Do not score any listing yourself.
+
+6. BUILD
    python build_page.py 6
    This adds all photos, the full description, crime nearby (DataSF) and the drive and
    transit time to work, and writes site/listings.json. The `overall` in that file is
    the final score (photo score, then crime and commute adjustments).
 
-6. NOTIFY (only if something qualifies)
+7. NOTIFY (only if something qualifies)
    From site/listings.json take listings with overall >= notify.min_score.
    If there are none, send nothing.
    If there are some:
@@ -39,12 +45,12 @@ Rule: message Mike ONLY when this run finds a NEW listing scoring at or above
       neighborhood | $price | beds/baths | score/10 | drive N min, transit N min
       one-sentence summary
       listing link
-      End with the page link if step 6a worked, and one line naming any source that
+      End with the page link if step 7a worked, and one line naming any source that
       was blocked this run.
 
-7. RECORD
+8. RECORD
    python run_all.py --mark-seen
-   Commit seen.json and taste.md, then push to main. Do not commit photos/, enrich/,
-   crime/, commute/, scores/, site/, candidates.json or status.json.
+   Commit seen.json, history.jsonl and taste.md, then push to main. Do not commit photos/, enrich/,
+   crime/, commute/, scores/, score_photos/, site/, candidates.json or status.json.
    If the push to main is refused, push to a branch named state/<UTC date-time>
    and say so in the next message you send (do not send a message just for this).

@@ -50,12 +50,17 @@ def _generic(html, url):
     return out
 
 
-def enrich(listing, max_photos=100):
-    """Return the cached or freshly fetched extras for a listing dict from candidates.json."""
+def enrich(listing, photos=True, max_photos=100):
+    """Return the cached or freshly fetched extras for a listing dict from candidates.json.
+    With photos=False it skips downloading the full-size photos (they come on a later call)."""
     lid = listing["id"]
     path = os.path.join(CACHE, lid + ".json")
     if os.path.exists(path):
-        return json.load(open(path))
+        out = json.load(open(path))
+        if photos and not out.get("photos_done"):
+            _download(listing, out, max_photos)
+            json.dump(out, open(path, "w"), indent=1)
+        return out
     os.makedirs(os.path.join(CACHE, lid), exist_ok=True)
     try:
         html = fetch(listing["url"])
@@ -63,11 +68,18 @@ def enrich(listing, max_photos=100):
         return {"error": str(e)[:200], "photo_files": listing.get("photo_files", [])}
     soup = BeautifulSoup(html, "html.parser")
     out = _craigslist(soup, html) if listing["source"] == "craigslist" else _generic(html, listing["url"])
+    if photos:
+        _download(listing, out, max_photos)
+    json.dump(out, open(path, "w"), indent=1)
+    return out
+
+
+def _download(listing, out, max_photos):
     files = []
     for i, u in enumerate(out.get("photo_urls", [])[:max_photos]):
-        p = os.path.join(CACHE, lid, f"{i:02d}.jpg")
+        p = os.path.join(CACHE, listing["id"], f"{i:02d}.jpg")
+        os.makedirs(os.path.dirname(p), exist_ok=True)
         if os.path.exists(p) or download(u, p):
             files.append(p)
     out["photo_files"] = files or listing.get("photo_files", [])
-    json.dump(out, open(path, "w"), indent=1)
-    return out
+    out["photos_done"] = True

@@ -17,8 +17,9 @@ NAMES = {"WALK": "walk", "BUS": "bus", "TRAM": "Muni", "SUBWAY": "BART", "RAIL":
 
 
 def _next_weekday():
-    d = date.today() + timedelta(days=1)
-    while d.weekday() > 4:
+    """A typical workday: the first Tuesday at least 5 days out (skips holiday weeks' Fridays)."""
+    d = date.today() + timedelta(days=5)
+    while d.weekday() != 1:
         d += timedelta(days=1)
     return d
 
@@ -66,6 +67,53 @@ def drive(lat, lon, cfg):
     except (requests.RequestException, ValueError, KeyError, IndexError) as e:
         return {"error": str(e)[:200]}
     out = {"minutes": round(route["duration"] / 60), "miles": round(route["distance"] / 1609.34, 1)}
+    os.makedirs(CACHE, exist_ok=True)
+    json.dump(out, open(path, "w"))
+    return out
+
+
+def _google_key():
+    """The key from the environment (cloud routine) or from .env (this laptop)."""
+    if os.environ.get("GOOGLE_MAPS_API_KEY"):
+        return os.environ["GOOGLE_MAPS_API_KEY"]
+    for line in open(".env") if os.path.exists(".env") else []:
+        if line.startswith("GOOGLE_MAPS_API_KEY="):
+            return line.split("=", 1)[1].strip()
+    raise RuntimeError("GOOGLE_MAPS_API_KEY missing from .env")
+
+
+def drive_traffic(lat, lon, cfg):
+    """Return {"minutes": n, "leave": "9:08am", "no_traffic": n, "miles": x} for a weekday drive
+    arriving by the configured time, using Google's typical traffic for that hour."""
+    key = f"gdrive_{lat:.4f},{lon:.4f}"
+    path = os.path.join(CACHE, key + ".json")
+    if os.path.exists(path):
+        return json.load(open(path))
+    h, m = cfg["arrive_by_24h"].split(":")
+    arrive = datetime.combine(_next_weekday(), datetime.min.time(), TZ).replace(hour=int(h), minute=int(m))
+    depart = arrive - timedelta(minutes=35)
+    route = None
+    for _ in range(3):
+        try:
+            r = requests.post("https://routes.googleapis.com/directions/v2:computeRoutes", timeout=30, headers={
+                "X-Goog-Api-Key": _google_key(),
+                "X-Goog-FieldMask": "routes.duration,routes.staticDuration,routes.distanceMeters"}, json={
+                "origin": {"location": {"latLng": {"latitude": lat, "longitude": lon}}},
+                "destination": {"location": {"latLng": {"latitude": cfg["lat"], "longitude": cfg["lon"]}}},
+                "travelMode": "DRIVE", "routingPreference": "TRAFFIC_AWARE_OPTIMAL",
+                "departureTime": depart.astimezone(ZoneInfo("UTC")).strftime("%Y-%m-%dT%H:%M:%SZ")})
+            r.raise_for_status()
+            route = r.json()["routes"][0]
+        except (requests.RequestException, ValueError, KeyError, IndexError) as e:
+            return {"error": str(e)[:200]}
+        secs = int(route["duration"].rstrip("s"))
+        new_depart = arrive - timedelta(seconds=secs)
+        if abs((new_depart - depart).total_seconds()) < 120:
+            break
+        depart = new_depart
+    out = {"minutes": round(secs / 60), "no_traffic": round(int(route["staticDuration"].rstrip("s")) / 60),
+           "miles": round(route["distanceMeters"] / 1609.34, 1),
+           "leave": (arrive - timedelta(seconds=secs)).strftime("%-I:%M%p").lower()}
     os.makedirs(CACHE, exist_ok=True)
     json.dump(out, open(path, "w"))
     return out

@@ -13,7 +13,7 @@ from datetime import date, timedelta
 
 from PIL import Image
 
-from commute import bonus, drive, transit
+from commute import bonus, drive_traffic, transit
 from crime import level, nearby
 from enrich import enrich
 
@@ -101,7 +101,7 @@ for s, c in rows:
         crime["level"] = level(crime["total"], cfg["crime"])
     penalty = cfg["crime"]["penalty"].get(crime["level"], 0) if crime else 0
     trip = transit(e["lat"], e["lon"], cfg["commute"]) if e.get("lat") else {"error": "no map point"}
-    car = drive(e["lat"], e["lon"], cfg["commute"]) if e.get("lat") else {"error": "no map point"}
+    car = drive_traffic(e["lat"], e["lon"], cfg["commute"]) if e.get("lat") else {"error": "no map point"}
     if car.get("minutes"):
         penalty -= bonus(car["minutes"], cfg["commute"]["drive_score_steps"])
     sqft = re.search(r"(\d{3,4})\s*ft", " ".join(e.get("tags", [])) + " " + c.get("location_text", ""))

@@ -8,3 +8,4 @@ run.log
 enrich/
 crime/
 commute/
+.env

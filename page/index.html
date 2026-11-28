@@ -216,7 +216,8 @@ function card(l) {
   } else cr.append(el("span", "addr", "No map point, so no crime data."));
   const cm = el("div", "crime");
   cm.append(el("span", "lvl", "Commute to " + l.commute_to), el("br"));
-  if (l.drive?.minutes) cm.append(el("b", "", "Drive " + l.drive.minutes + " min"), el("span", "addr", " · " + l.drive.miles + " mi, without traffic"), el("br"));
+  if (l.drive?.minutes) cm.append(el("b", "", "Drive " + l.drive.minutes + " min with typical traffic"), el("br"),
+    el("span", "addr", "Leave " + l.drive.leave + " to arrive " + l.arrive_by + " · " + l.drive.miles + " mi · " + l.drive.no_traffic + " min with no traffic"), el("br"));
   if (l.trip?.minutes) cm.append(el("b", "", "Transit " + l.trip.minutes + " min"), el("span", "addr", " · leave " + l.trip.leave + " to arrive " + l.arrive_by), el("br"), el("span", "addr", l.trip.route));
   loc.append(cm, cr);
 

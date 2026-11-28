@@ -35,7 +35,7 @@ Rule: message Mike ONLY when this run finds a NEW listing scoring at or above
    and writes scores/<id>.json. Do not score any listing yourself.
 
 6. BUILD
-   python3 build_page.py 6
+   python3 build_page.py 1
    It merges new listings into db/listings.json, drops old ones no longer on the
    market, and adds all photos, the full description, crime nearby (DataSF) and the drive and
    transit time to work, and writes site/listings.json. The `overall` in that file is

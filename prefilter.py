@@ -26,6 +26,9 @@ with open("history.jsonl", "a") as log:
         if not c.get("photo_files"):
             c["to_score"] = False
             continue
+        if os.path.exists(os.path.join("scores", c["id"] + ".json")):
+            c["to_score"] = False  # scored on an earlier run; build_page.py reuses it
+            continue
         ctx = context(c, cfg, photos=False)
         best = final_score(10, ctx["adjust"])
         if best < need:

@@ -103,6 +103,7 @@ summary { cursor: pointer; font-weight: 500; color: var(--accent); }
 </header>
 <div class="bar"><div class="wrap">
   <label>Sort <select id="sort"><option value="score">Best score</option><option value="price">Lowest price</option><option value="ppsf">Lowest $/sq ft</option><option value="drive">Shortest drive</option><option value="transit">Shortest transit</option><option value="new">Newest post</option></select></label>
+  <label>Score <select id="f-min"><option value="1">All</option><option value="4">4+</option><option value="5">5+</option><option value="6" selected>6+</option><option value="7">7+</option><option value="8">8+</option></select></label>
   <label><input type="checkbox" id="f-wd"> Laundry confirmed</label>
   <label><input type="checkbox" id="f-garage"> Garage</label>
   <label><input type="checkbox" id="f-out"> Private outdoor</label>
@@ -299,7 +300,8 @@ function card(l) {
 const cards = new Map();
 function apply() {
   const sort = $("sort").value;
-  const keep = LISTINGS.filter(l =>
+  const min = +$("f-min").value;
+  const keep = LISTINGS.filter(l => l.overall >= min &&
     (!$("f-wd").checked || l.washer_dryer === "in_unit") &&
     (!$("f-garage").checked || l.parking === "garage") &&
     (!$("f-out").checked || l.outdoor === "private") &&
@@ -320,13 +322,13 @@ function apply() {
   $("list").replaceChildren(...parts);
   $("count").textContent = keep.length + " of " + LISTINGS.length + " shown";
 }
-["sort", "f-wd", "f-garage", "f-out", "f-down"].forEach(id => $(id).addEventListener("change", apply));
+["sort", "f-min", "f-wd", "f-garage", "f-out", "f-down"].forEach(id => $(id).addEventListener("change", apply));
 
 fetch("listings.json").then(r => r.json()).then((data) => {
   LISTINGS = data.listings;
   LISTINGS.forEach((l, i) => { l.n = i + 1; });
   const photos = LISTINGS.reduce((n, l) => n + l.photos.length, 0);
-  $("runline").textContent = LISTINGS.length + " listings still on the market, " + photos + " photos. Updated " + data.run +
+  $("runline").textContent = LISTINGS.length + " listings still on the market (all scores; the Score filter hides low ones), " + photos + " photos. Updated " + data.run +
     ". Tap a photo to page through all of them. Vote 👍 or 👎. The next run reads your votes.";
   LISTINGS.forEach(l => cards.set(l.id, card(l)));
   apply(); connect();

@@ -9,11 +9,13 @@ Score each item 1-10:
 - condition: updated vs dated finishes, wear, cleanliness
 - character: real hardwood, period details, layout, ceiling height
 - kitchen
-- bath (use null if no bath photo)
+- bath
+
+Use null for kitchen or bath when no photo shows it.
 
 Also read the listing's `details` text (amenities and description). Set:
 - washer_dryer: "in_unit", "shared", "none" or "unknown". Use the text and the photos.
-- parking: "garage", "street", "other" or "unknown"
+- parking: "garage", "street", "none", "other" or "unknown"
 - outdoor: "private" (balcony, deck, own yard), "shared" (shared yard or roof), "none" or "unknown"
 
 Then set:
@@ -23,7 +25,7 @@ Then set:
 - interior_photos: count of real interior photos
 - overall: holistic 1-10, not an average. Apply taste.md as it says: firm rules fully, leanings as small nudges.
   Cap at 5 if interior_photos < 2, staged is "render", or washer_dryer is not "in_unit"
-  ("unknown" caps at 6). Add up to +1 for a garage and up to +1 for private outdoor space.
+  ("unknown" caps at 6). Add up to +1 for a garage and up to +1 for private outdoor space. Apply the caps last.
 - hero_photo: index into photo_files of the photo that best shows the place
 - summary: two sentences on look and feel
 - pros, cons: one line each

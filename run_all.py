@@ -42,6 +42,18 @@ def keys_for(l):
     return ks
 
 
+IN_UNIT = re.compile(r"w/d in unit|washer.{0,15}dryer in unit|in[- ]unit (laundry|washer|w/d)|washer and dryer in|laundry in unit|in-unit")
+SHARED = re.compile(r"laundry (in bldg|on site|in building)|shared laundry|coin[- ]op|laundry room|no laundry on site")
+
+
+def laundry(text):
+    """Return "in_unit", "shared" or "unknown" from the listing text."""
+    t = text.lower()
+    if IN_UNIT.search(t):
+        return "in_unit"
+    return "shared" if SHARED.search(t) else "unknown"
+
+
 def tier(text, cfg):
     t = text.lower()
     for name in ("preferred", "core", "similar"):
@@ -132,7 +144,9 @@ def main():
             l["tier"] = tier(l["location_text"], cfg)
         bad_bb = (l["beds"] is not None and l["beds"] < f["min_beds"]) or \
                  (l["baths"] is not None and l["baths"] < f["min_baths"])
-        if l["tier"] == "excluded" or bad_bb or (l["tier"] == "unknown" and not f["keep_unknown_location"]):
+        l["laundry_text"] = laundry(" ".join([details, l["title"], l["location_text"]]))
+        no_wd = f.get("require_in_unit_laundry") and l["laundry_text"] == "shared"
+        if no_wd or l["tier"] == "excluded" or bad_bb or (l["tier"] == "unknown" and not f["keep_unknown_location"]):
             for k in keys_for(l):  # don't re-fetch next run
                 seen[k] = today
             continue

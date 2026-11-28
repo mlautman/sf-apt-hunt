@@ -3,6 +3,7 @@
   python build_page.py [min_score]   # default 6; writes site/index.html, site/listings.json, site/p/...
 """
 import glob
+import re
 import json
 import os
 import shutil
@@ -23,7 +24,37 @@ for f in glob.glob("scores/*.json"):
     if c and s["overall"] >= MIN:
         rows.append((s, c))
 rows.sort(key=lambda r: (-r[0]["overall"], TIER.get(r[1]["tier"], 3), r[1]["price"] or 99999))
-rows = rows[:MAX_LISTINGS]
+
+ADDR = re.compile(r"\b(\d{2,5})\s+([a-z]+)\s+(?:st|street|ave|avenue|blvd|way|ter|terrace)\b")
+cfg = json.load(open("config.json"))
+HOODS = [h for t in ("preferred", "core", "similar") for h in cfg["neighborhoods"][t]]
+
+
+def text_of(c):
+    return " ".join([c.get("address", ""), c.get("title", ""), c.get("location_text", ""), c.get("details", "")[:400]]).lower()
+
+
+def addr_key(c):
+    m = ADDR.search(text_of(c))
+    return f"{m.group(1)} {m.group(2)}" if m else None
+
+
+def neighborhood(c):
+    t = text_of(c)
+    found = [h for h in HOODS if re.search(r"\b" + re.escape(h) + r"\b", t)]
+    return max(found, key=len).title() if found else "San Francisco"
+
+
+picked, keys = [], set()
+for s, c in rows:
+    k = addr_key(c)
+    if k and k in keys:
+        continue
+    keys.add(k)
+    picked.append((s, c))
+main = [r for r in picked if not r[0].get("outside")][:MAX_LISTINGS]
+outside = [r for r in picked if r[0].get("outside")][:2]
+rows = main + outside
 
 shutil.rmtree("site", ignore_errors=True)
 os.makedirs("site/p")
@@ -41,7 +72,7 @@ for s, c in rows:
         im.thumbnail((1100, 1100))
         im.save("site/" + dst, quality=78)
         photos.append(dst)
-    where = (c["location_text"].split("|")[0].strip() or "San Francisco").title()
+    where = neighborhood(c)
     out.append({
         "id": c["id"], "url": c["url"], "source": c["source"].capitalize(), "run": run,
         "where": where, "price": c["price"], "beds": c["beds"], "baths": c["baths"],

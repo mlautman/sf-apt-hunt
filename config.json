@@ -1,6 +1,7 @@
 {
   "filters": {
     "max_price": 7000,
+    "require_in_unit_laundry": true,
     "min_beds": 2,
     "min_baths": 1,
     "keep_unknown_location": false,

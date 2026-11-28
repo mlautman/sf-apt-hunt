@@ -141,14 +141,15 @@ def main():
         pdir = os.path.join(PHOTOS, pid)
         os.makedirs(pdir, exist_ok=True)
         urls = list(dict.fromkeys(photos + l["photos"]))
-        saved = []
+        saved, saved_urls = [], []
         for i, u in enumerate(urls):
             if len(saved) >= f["photos_per_listing"]:
                 break
             p = os.path.join(pdir, f"{i:02d}.jpg")
             if download(u, p):
                 saved.append(p)
-        l.update(id=pid, photo_files=saved, photo_count=len(saved), photos=urls[:12])
+                saved_urls.append(u)
+        l.update(id=pid, photo_files=saved, photo_urls=saved_urls, photo_count=len(saved), photos=urls[:12])
         candidates.append(l)
 
     save(SEEN, seen)

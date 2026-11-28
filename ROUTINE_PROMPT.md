@@ -13,32 +13,32 @@ You are running my SF apartment search. Work in this repo on the main branch.
    config.json) as extra candidates: open each listing page and look at its photos.
    Skip any whose URL is already in seen.json.
 
-3. EVALUATE PHOTOS
-   For each candidate, view the images in photo_files (or on the listing page if
-   photo_count < 3). Skip listings with fewer than 2 real interior photos, or only
-   renders, stock, or exterior shots. Score 1-10 on:
-   - Light: natural light, window size and exposure
-   - Condition: updated vs. dated finishes, wear, cleanliness
-   - Character: hardwood floors, period details, layout flow, ceiling height
-   - Kitchen and bathroom quality
-   - Red flags (deduct): wall-to-wall carpet, drop ceilings, dark or basement-level
-     feel, awkward layout, heavily edited or fisheye photos
-   Overall score = your holistic judgment, not an average. Write a 2-sentence
-   description of the look and feel. Use tier as a tiebreaker:
-   preferred > core > similar. Furnished Finder listings are furnished and often
-   mid-term; note that.
+3. READ FEEDBACK
+   Read Mike's replies in the Slack DM since the last run. Add each reaction to the
+   feedback log in taste.md, quoting him, newest first. Update the likes and dislikes.
 
-4. NOTIFY
+4. EVALUATE PHOTOS
+   Score every candidate with photos. Do not skip any on title or price.
+   Use subagents, about 6 listings each, run in parallel. Each follows SCORING.md
+   (which reads taste.md) and writes scores/<id>.json. Photos are opened one by one
+   at full size, never as thumbnails or contact sheets.
+   Furnished Finder listings are furnished and often mid-term; note that.
+
+5. NOTIFY
    If at least one listing scores 7+, send ONE Slack DM to me (if Slack isn't
-   connected, email me via Gmail) with, for each listing, best first:
+   connected, email me via Gmail) with, for each listing, best first (tier breaks ties:
+   preferred > core > similar):
    neighborhood | $price | beds/baths | score/10
-   2-sentence look-and-feel description
+   two-sentence summary
    Pros / cons (one line each)
    Link
+   Photo: photo_urls[hero_photo], as a bare URL on its own line so Slack shows it.
    If any source was blocked or broken this run, add one line at the end listing them.
+   End with: "Reply with what you like and do not like."
    If nothing scores 7+, send nothing.
 
-5. RECORD
+6. RECORD
    Run: python run_all.py --mark-seen <URLs of any extra listings from step 2>
    Commit seen.json and push to main. Do not commit photos/, candidates.json,
-   or status.json.
+   status.json or scores/.
+   Commit taste.md too.

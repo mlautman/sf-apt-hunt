@@ -1,0 +1,30 @@
+{
+  "sources": {
+    "craigslist": {
+      "state": "ok",
+      "found": 289,
+      "errors": []
+    },
+    "zillow": {
+      "state": "no_urls_configured"
+    },
+    "hotpads": {
+      "state": "no_urls_configured"
+    },
+    "zumper": {
+      "state": "no_urls_configured"
+    },
+    "apartments_com": {
+      "state": "no_urls_configured"
+    },
+    "redfin": {
+      "state": "no_urls_configured"
+    },
+    "furnishedfinder": {
+      "state": "no_urls_configured"
+    }
+  },
+  "raw_listings": 289,
+  "after_filters": 286,
+  "candidates": 40
+}

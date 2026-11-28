@@ -29,7 +29,7 @@ class Blocked(Exception):
 
 def fetch(url, timeout=25, polite=True):
     if polite:
-        time.sleep(random.uniform(1.5, 3.5))
+        time.sleep(random.uniform(1.0, 2.0))
     r = _session.get(url, timeout=timeout)
     deny = r.headers.get("x-deny-reason", "")
     low = r.text[:30000].lower()

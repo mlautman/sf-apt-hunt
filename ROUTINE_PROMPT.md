@@ -10,7 +10,7 @@ Rule: message Mike ONLY when this run finds a NEW listing scoring at or above
 `notify.min_score` in config.json. A run with nothing new and good sends nothing.
 
 1. SETUP
-   python3 -m pip install -q -r requirements.txt
+   python3 -m pip install -q --ignore-installed -r requirements.txt
 
 2. FEEDBACK
    Read Mike's Slack DM replies since the last run, and his votes if you can read the

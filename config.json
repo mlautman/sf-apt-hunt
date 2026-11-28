@@ -3,6 +3,8 @@
               "mode": "drive",
               "drive_score_steps": [[22, 2], [27, 1], [32, 0], [38, -1], [999, -2]]},
   "crime": {"radius_m": 250, "medium_at": 50, "high_at": 90, "penalty": {"medium": 1, "high": 2}},
+  "notify": {"min_score": 8},
+  "page": {"url": "https://claude.ai/artifact/At6NfgHcvSyhKMohxcPqqt"},
   "filters": {
     "max_price": 7000,
     "require_in_unit_laundry": true,

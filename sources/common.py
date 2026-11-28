@@ -17,7 +17,8 @@ HEADERS = {
     "Accept-Language": "en-US,en;q=0.9",
 }
 BLOCK_MARKERS = ("captcha", "press & hold", "access denied", "are you a human",
-                 "px-captcha", "cf-chl", "verify you are human", "host_not_allowed")
+                 "px-captcha", "cf-chl", "verify you are human", "host_not_allowed",
+                 "awswafintegration")
 
 _session = requests.Session()
 _session.headers.update(HEADERS)

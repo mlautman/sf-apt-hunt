@@ -11,6 +11,7 @@ import re
 import sys
 from datetime import date, timedelta
 
+import enrich
 from sources.common import Blocked, canonical_url, detail_info, download, fetch
 
 CONFIG, SEEN, CANDS, STATUS, PHOTOS = "config.json", "seen.json", "candidates.json", "status.json", "photos"
@@ -42,8 +43,9 @@ def keys_for(l):
     return ks
 
 
-IN_UNIT = re.compile(r"w/d in unit|washer.{0,15}dryer in unit|in[- ]unit (laundry|washer|w/d)|washer and dryer in|laundry in unit|in-unit")
-SHARED = re.compile(r"laundry (in bldg|on site|in building)|shared laundry|coin[- ]op|laundry room|no laundry on site")
+IN_UNIT = re.compile(r"w/d in unit|washer.{0,15}dryer in unit|in[- ]unit (laundry|washer|w/d)|"
+                     r"washers? and dryers? in (the )?(unit|apartment|flat|home)|laundry:? in[- ]unit|in-unit")
+SHARED = re.compile(r"laundry (in bldg|on site|in building)|on[- ]site laundry|shared laundry|coin[- ]op|laundry room|no laundry on site")
 
 
 def laundry(text):
@@ -132,11 +134,17 @@ def main():
     candidates = []
     os.makedirs(PHOTOS, exist_ok=True)
     for l in stage[: f["max_detail_fetches"]]:
+        extra = {}
         try:
-            photos, loc_text, beds, baths, details = detail_info(fetch(l["url"]), l["url"])
+            html = fetch(l["url"])
+            photos, loc_text, beds, baths, details = detail_info(html, l["url"])
+            extra = enrich.parse(html, l["url"], l["source"])
         except Exception as e:
             photos, loc_text, beds, baths, details = [], "", None, None, ""
             l["detail_error"] = str(e)[:200]
+        rich = "\n".join(extra.get("tags", []) + [extra.get("description", "")]).strip()
+        if len(rich) > len(details):
+            details = rich
         l["beds"] = l["beds"] if l["beds"] is not None else beds
         l["baths"] = l["baths"] if l["baths"] is not None else baths
         l["location_text"] = (l["location_text"] + " | " + loc_text).strip(" |")
@@ -152,9 +160,13 @@ def main():
             continue
 
         pid = hashlib.sha1(canonical_url(l["url"]).encode()).hexdigest()[:10]
+        cache = os.path.join(enrich.CACHE, pid + ".json")
+        if extra and not os.path.exists(cache):  # enrich() reads this instead of fetching again
+            os.makedirs(enrich.CACHE, exist_ok=True)
+            save(cache, extra)
         pdir = os.path.join(PHOTOS, pid)
         os.makedirs(pdir, exist_ok=True)
-        urls = list(dict.fromkeys(photos + l["photos"]))
+        urls = list(dict.fromkeys(extra.get("photo_urls", []) + photos + l["photos"]))
         saved, saved_urls = [], []
         for i, u in enumerate(urls):
             if len(saved) >= f["photos_per_listing"]:

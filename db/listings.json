@@ -2631,5 +2631,171 @@
     "url": "https://www.craigslist.org/view/d/san-francisco-walk-to-dolores-park-from/tK1d9RyMhXGYSdrCihQv93"
    }
   ]
+ },
+ "8757b22db8": {
+  "id": "8757b22db8",
+  "url": "https://www.craigslist.org/view/d/san-francisco-move-in-now/4TF5yTk2278aygCWTeqv3H",
+  "source": "Craigslist",
+  "run": "2026-11-28",
+  "where": "San Francisco",
+  "tier": "core",
+  "price": 4500,
+  "beds": 2.0,
+  "baths": 1.5,
+  "sqft": null,
+  "title": "++++MOVE IN NOW++++",
+  "address": "",
+  "maps": "https://www.google.com/maps/search/?api=1&query=37.7712,-122.4413",
+  "lat": 37.7712,
+  "lon": -122.4413,
+  "commute": "https://www.google.com/maps?saddr=37.7712%2C-122.4413&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=11/30/2026&time=9%3A45am",
+  "commute_to": "1650 65th St, Emeryville",
+  "arrive_by": "9:45am",
+  "posted": "2026-11-28",
+  "overall": 6,
+  "trip": {
+   "minutes": 62,
+   "leave": "8:25am",
+   "route": "bus 7 \u2192 BART Red-N \u2192 bus 36",
+   "transfers": 2
+  },
+  "drive": {
+   "minutes": 23,
+   "no_traffic": 22,
+   "miles": 11.8,
+   "leave": "9:22am"
+  },
+  "photo_score": 6,
+  "crime": {
+   "total": 50,
+   "burglary": 6,
+   "other_theft": 20,
+   "car_breakins": 11,
+   "vandalism": 7,
+   "car_theft": 4,
+   "robbery": 2,
+   "level": "medium"
+  },
+  "crime_radius_m": 250,
+  "summary": "A double-height living room with a white spiral stair and a two-story window wall onto trees, shown lived-in with someone's furniture and plants. The galley kitchen has white cabinets, white counters and stainless microwave and range, clean but basic.",
+  "pros": "Striking bright loft-style space with tall windows, attached garage, house, $4,500 for 2bd/1.5ba near Buena Vista.",
+  "cons": "Only two photos, no bath shown, only w/d hookups (no machines listed), Haight-area crime (Mike downvoted medium-crime Haight), and the boilerplate 'Sweet Home.' text and low price look like a possible scam.",
+  "scores": {
+   "light": 9,
+   "condition": 7,
+   "character": 8,
+   "kitchen": 7,
+   "bath": null
+  },
+  "red_flags": [],
+  "washer_dryer": "unknown",
+  "parking": "garage",
+  "outdoor": "unknown",
+  "staged": "none",
+  "furniture_in_photos": true,
+  "email": null,
+  "furnished": false,
+  "outside": false,
+  "description": "Sweet Home.",
+  "tags": [
+   "2BR / 1.5Ba",
+   "rent period: monthly",
+   "rent period:",
+   "monthly",
+   "house",
+   "house",
+   "w/d hookups",
+   "w/d hookups",
+   "attached garage",
+   "attached garage"
+  ],
+  "photos": [
+   "p/8757b22db8_00.jpg",
+   "p/8757b22db8_01.jpg"
+  ],
+  "first_seen": "2026-11-28T14:36Z"
+ },
+ "9392a1a2db": {
+  "id": "9392a1a2db",
+  "url": "https://www.craigslist.org/view/d/san-francisco-must-see/nHfpDaikDq1Dn3kGAqUT6C",
+  "source": "Craigslist",
+  "run": "2026-11-28",
+  "where": "San Francisco",
+  "tier": "similar",
+  "price": 4000,
+  "beds": 2.0,
+  "baths": 2.0,
+  "sqft": null,
+  "title": "A MUST SEE",
+  "address": "",
+  "maps": "https://www.google.com/maps/search/?api=1&query=37.745,-122.4383",
+  "lat": 37.745,
+  "lon": -122.4383,
+  "commute": "https://www.google.com/maps?saddr=37.745%2C-122.4383&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=11/30/2026&time=9%3A45am",
+  "commute_to": "1650 65th St, Emeryville",
+  "arrive_by": "9:45am",
+  "posted": "2026-11-28",
+  "overall": 5,
+  "trip": {
+   "minutes": 67,
+   "leave": "8:20am",
+   "route": "bus 52 \u2192 BART Blue-N \u2192 bus 36",
+   "transfers": 2
+  },
+  "drive": {
+   "minutes": 29,
+   "no_traffic": 25,
+   "miles": 13.6,
+   "leave": "9:16am"
+  },
+  "photo_score": 5,
+  "crime": {
+   "total": 26,
+   "burglary": 5,
+   "car_breakins": 4,
+   "other_theft": 10,
+   "vandalism": 2,
+   "car_theft": 2,
+   "robbery": 3,
+   "level": "low"
+  },
+  "crime_radius_m": 250,
+  "summary": "An empty bedroom with freshly refinished dark hardwood, white walls and a big picture window onto greenery, in a house off Dellbrook Ave. The only other photo is an original 1950s pink-tile bathroom with a pink tub and a brown ribbed shower door.",
+  "pros": "Single-family house with attached garage, bright bedroom with a large window and refinished hardwood, $4,000 for 2bd/2ba.",
+  "cons": "Only two photos, a very dated pink-tile bath, no kitchen shown, only w/d hookups (no machines listed), and boilerplate 'Sweet Home.' text shared with other low-priced listings is a possible scam sign.",
+  "scores": {
+   "light": 7,
+   "condition": 5,
+   "character": 5,
+   "kitchen": null,
+   "bath": 3
+  },
+  "red_flags": [],
+  "washer_dryer": "unknown",
+  "parking": "garage",
+  "outdoor": "unknown",
+  "staged": "none",
+  "furniture_in_photos": false,
+  "email": null,
+  "furnished": false,
+  "outside": false,
+  "description": "Sweet Home.",
+  "tags": [
+   "2BR / 2Ba",
+   "rent period: monthly",
+   "rent period:",
+   "monthly",
+   "house",
+   "house",
+   "w/d hookups",
+   "w/d hookups",
+   "attached garage",
+   "attached garage"
+  ],
+  "photos": [
+   "p/9392a1a2db_00.jpg",
+   "p/9392a1a2db_01.jpg"
+  ],
+  "first_seen": "2026-11-28T14:36Z"
  }
 }

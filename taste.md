@@ -22,6 +22,8 @@ Feedback beats the defaults.
   shorter commute." Commute minutes weigh heavily once the build computes them.
 
 ## Leanings (from reactions)
+- Dated or ugly interiors are a dealbreaker-level dislike (3 downvotes, round 2). Up to 2 points.
+- Single-family homes over condos/flats: likes a whole house with lots of light (2 upvotes, round 2).
 - Bright, open, larger rooms over plain older flats. (1 round)
 - Not heavy traditional Victorian decor: dark wood, coffered ceilings. (1 round, one listing)
 
@@ -31,6 +33,14 @@ Feedback beats the defaults.
 - Furnished mid-term rentals: show only if they score high on the above, and say so.
 
 ## Feedback log
+### 2026-11-27, round 2 (review page votes)
+- Inner Sunset 3bd house $6,000 (2-home-nestled-in-the): up. "Lots of light, Single family home not a condo. I like it."
+- Castro single-family $6,995 (beautiful-single-family): up.
+- 1040 Ashbury $6,700 (note filed under Inner Sunset): "mid, it could be fine, but".
+- Outer Sunset $5,800 (discover-the-best-of-the): down. "ugly dated. outer sunset. I work in emeryville and a longer commute will suck"
+- Glen Park $5,400 (amazing-glen-park-flat): down. "dated, ugly".
+- Bernal Heights $5,995 (open-sun-1245pm): down, no note.
+- Bernal Heights $6,300 (classic-san-francisco): down, no note.
 ### 2026-11-27, round 1
 - Inner Sunset $4,295 period flat (sun-drenched-2br-1ba-in): "pretty mid".
 - 1040 Ashbury #1 $6,700 mid-century, view windows, new kitchen, laundry: "nice".

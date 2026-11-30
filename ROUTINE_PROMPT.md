@@ -44,7 +44,7 @@ Rule: message Mike ONLY when this run finds a NEW listing scoring at or above
 7. PUBLISH AND NOTIFY
    a. PAGE: if site/changed.txt says yes, publish to the page in config.json `page.url`:
       site/index.html as the page, plus files listings.json and every path listed in
-      site/new_files.txt (only new photos; earlier photos are already on the page).
+      site/new_files.txt (one photo bundle per new listing, p/<id>.json; older bundles are already on the page).
       Do this even when no message is sent.
    b. MESSAGE: from site/listings.json take listings with new = true and
       overall >= notify.min_score. If there are none, send nothing.

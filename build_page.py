@@ -2,7 +2,9 @@
 
   python build_page.py [min_score]   # default 6; writes site/index.html, site/listings.json, site/p/...
 """
+import base64
 import glob
+import io
 import re
 from urllib.parse import quote_plus
 import json
@@ -19,7 +21,6 @@ from location import context, final_score
 from enrich import enrich
 
 MIN = int(sys.argv[1]) if len(sys.argv) > 1 else 6
-MAX_LISTINGS = 15
 TIER = {"preferred": 0, "core": 1, "similar": 2}
 
 cands = {c["id"]: c for c in json.load(open("candidates.json")) if c.get("id")}
@@ -58,9 +59,7 @@ for s, c in rows:
         continue
     keys.add(k)
     picked.append((s, c))
-main = [r for r in picked if not r[0].get("outside")][:MAX_LISTINGS]
-outside = [r for r in picked if r[0].get("outside")][:2]
-rows = main + outside
+rows = picked
 
 shutil.rmtree("site", ignore_errors=True)
 os.makedirs("site/p")
@@ -151,13 +150,42 @@ for lid, o in list(store.items()):
 folded = fold(store, new_ids)
 json.dump(store, open(DB, "w"), indent=1)
 
+# One photo bundle per listing (p/<id>.json, a list of data URIs): the page has a file limit.
+ALL_PACKS = "--all-packs" in sys.argv
+packs = []
+for o in store.values():
+    if o.get("pack") and not ALL_PACKS and o["id"] not in new_ids:
+        continue
+    cache = os.path.join("enrich", o["id"] + ".json")
+    files = json.load(open(cache)).get("photo_files", []) if os.path.exists(cache) else []
+    files = [f for f in files if os.path.exists(f)] or [f for f in (o.get("photos") or []) if os.path.exists(os.path.join("site", f))]
+    files = [f if os.path.exists(f) else os.path.join("site", f) for f in files]
+    if not files and os.path.isdir(os.path.join("artifact_photos", o["id"])):
+        files = sorted(glob.glob(os.path.join("artifact_photos", o["id"], "*.jpg")))
+    if not files:
+        print("no photos for", o["id"])
+        continue
+    uris = []
+    for f in files:
+        im = Image.open(f).convert("RGB")
+        im.thumbnail((1200, 1200))
+        buf = io.BytesIO()
+        im.save(buf, "JPEG", quality=75)
+        uris.append("data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode())
+    o["pack"] = "p/" + o["id"] + ".json"
+    o["photo_count"] = len(uris)
+    o["photos"] = []
+    json.dump(uris, open(os.path.join("site", o["pack"]), "w"))
+    packs.append(o["pack"])
+json.dump(store, open(DB, "w"), indent=1)
+
 listings = sorted(store.values(), key=lambda o: -o["overall"])
 for o in listings:
     o["new"] = o["id"] in new_ids
 json.dump({"run": run, "run_id": run_id, "listings": listings}, open("site/listings.json", "w"), indent=1)
-new_files = [p for o in listings if o["new"] for p in o["photos"]]
+new_files = packs
 open("site/new_files.txt", "w").write("\n".join(new_files))
-changed = bool(new_ids or gone)
+changed = bool(new_ids or gone or packs)
 open("site/changed.txt", "w").write("yes" if changed else "no")
 print(f"{len(new_ids)} new, {len(listings) - len(new_ids)} still listed, {len(gone)} gone, {len(folded)} duplicates folded; "
-      f"{len(new_files)} new photos; page changed: {changed}")
+      f"{len(new_files)} new photo bundles; page changed: {changed}")

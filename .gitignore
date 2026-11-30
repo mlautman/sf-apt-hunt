@@ -12,3 +12,5 @@ scores/
 site/
 status.json
 to_score.json
+artifact_photos/
+artifact_dl/

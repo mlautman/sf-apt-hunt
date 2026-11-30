@@ -130,6 +130,13 @@ const votes = {};
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 const safeUrl = (u) => (typeof u === "string" && u.startsWith("https://")) ? u : "#";
 
+/* Photos for one listing come in one bundle file, loaded when its card nears the screen. */
+function loadPack(l) {
+  if (l.photos.length) return Promise.resolve(l.photos);
+  l._pack = l._pack || fetch(l.pack).then(r => r.json()).then(a => { l.photos = a; return a; });
+  return l._pack;
+}
+
 /* ---------- lightbox ---------- */
 const lb = { photos: [], i: 0, title: "" };
 function lbShow(i) {
@@ -167,11 +174,16 @@ const LAUNDRY = { in_unit: ["W/D in unit", "yes"], shared: ["Shared laundry", "n
 function card(l) {
   const c = el("article", "card"); c.id = "l-" + l.id;
   const gal = el("div", "gal"), strip = el("div", "strip");
-  l.photos.forEach((src, i) => {
+  const pc = el("span", "pcount", "1 / " + (l.photo_count || l.photos.length));
+  const fill = (srcs) => srcs.forEach((src, i) => {
     const img = el("img"); img.src = src; img.alt = l.where + " photo " + (i + 1); img.loading = i < 2 ? "eager" : "lazy";
     img.onclick = () => lbOpen(l, i); strip.append(img);
   });
-  const pc = el("span", "pcount", "1 / " + l.photos.length);
+  if (l.photos.length) fill(l.photos);
+  else new IntersectionObserver((ents, obs) => {
+    if (!ents.some(e => e.isIntersecting)) return;
+    obs.disconnect(); loadPack(l).then(fill).catch(() => { pc.textContent = "Photos did not load"; });
+  }, { rootMargin: "600px" }).observe(gal);
   strip.addEventListener("scroll", () => {
     const w = strip.firstChild ? strip.firstChild.getBoundingClientRect().width + 4 : 1;
     pc.textContent = (Math.round(strip.scrollLeft / w) + 1) + " / " + l.photos.length;
@@ -325,9 +337,9 @@ function apply() {
 ["sort", "f-min", "f-wd", "f-garage", "f-out", "f-down"].forEach(id => $(id).addEventListener("change", apply));
 
 fetch("listings.json").then(r => r.json()).then((data) => {
-  LISTINGS = data.listings;
+  LISTINGS = data.listings; LISTINGS.forEach(l => { l.photos = l.photos || []; });
   LISTINGS.forEach((l, i) => { l.n = i + 1; });
-  const photos = LISTINGS.reduce((n, l) => n + l.photos.length, 0);
+  const photos = LISTINGS.reduce((n, l) => n + (l.photo_count || l.photos.length), 0);
   $("runline").textContent = LISTINGS.length + " listings still on the market (all scores; the Score filter hides low ones), " + photos + " photos. Updated " + data.run +
     ". Tap a photo to page through all of them. Vote 👍 or 👎. The next run reads your votes.";
   LISTINGS.forEach(l => cards.set(l.id, card(l)));

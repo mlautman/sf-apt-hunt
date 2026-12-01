@@ -34,6 +34,8 @@ Feedback beats the defaults.
 - Furnished mid-term rentals: show only if they score high on the above, and say so.
 
 ## Feedback log
+### 2026-12-01, round 5 (review page votes)
+- Lower Pac Heights 851 Van Ness $6,000 (rare-story-lower-pac): now down. "scam" (reverses earlier up; he judges it a scam, not a taste dislike).
 ### 2026-11-30, round 4 (review page votes)
 - Bernal Heights 491 Gates St $5,995 (level-homepet): down, no note.
 - Mission Dolores Heights $6,845 (mission-dolores-heights): up, no note.

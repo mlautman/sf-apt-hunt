@@ -3103,7 +3103,13 @@
   "photos": [],
   "first_seen": "2026-11-30T18:32Z",
   "pack": "p/059a609455.json",
-  "photo_count": 21
+  "photo_count": 21,
+  "also_on": [
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-open-tue-600pm-630pm/7fnYTrZWAJ4iryi5MrArwy"
+   }
+  ]
  },
  "7809e7c02a": {
   "id": "7809e7c02a",
@@ -3296,98 +3302,6 @@
   "pack": "p/edc995df26.json",
   "photo_count": 7
  },
- "3a64c1178b": {
-  "id": "3a64c1178b",
-  "url": "https://www.craigslist.org/view/d/san-francisco-top-floor-full-flath-ww/ih6fvsunz4GPEtLfq3Vo8A",
-  "source": "Craigslist",
-  "run": "2026-11-30",
-  "where": "Inner Richmond",
-  "tier": "preferred",
-  "price": 4495,
-  "beds": 2.0,
-  "baths": 1.0,
-  "sqft": null,
-  "title": "Top Floor Full Flat,H/W,W/D Hookup(371 5th Ave)",
-  "address": "371 5th Avenue",
-  "maps": "https://www.google.com/maps/search/?api=1&query=37.781618,-122.463251",
-  "lat": 37.781618,
-  "lon": -122.463251,
-  "commute": "https://www.google.com/maps?saddr=37.781618%2C-122.463251&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/01/2026&time=9%3A45am",
-  "commute_to": "1650 65th St, Emeryville",
-  "arrive_by": "9:45am",
-  "posted": "2026-11-30",
-  "overall": 3,
-  "trip": {
-   "minutes": 67,
-   "leave": "7:50am",
-   "route": "bus 38R \u2192 BART Green-N \u2192 bus 36",
-   "transfers": 2
-  },
-  "drive": {
-   "minutes": 31,
-   "no_traffic": 29,
-   "miles": 14.0,
-   "leave": "9:13am"
-  },
-  "photo_score": 4,
-  "crime": {
-   "total": 61,
-   "burglary": 12,
-   "car_breakins": 5,
-   "other_theft": 26,
-   "vandalism": 11,
-   "car_theft": 7,
-   "level": "medium"
-  },
-  "crime_radius_m": 250,
-  "summary": "Long, high-ceilinged top-floor flat with crown molding, recessed lights and fresh paint, but the floors read as glossy laminate and the cherry-and-granite kitchen feels 2000s builder-grade. Decent light from the front and rear windows, though the shotgun layout funnels everything down one long room.",
-  "pros": "Top floor, high ceilings, new paint, half a block to Clement St at $4,495.",
-  "cons": "Only washer/dryer hookups (no machines), street parking only, no bath photo, dated cherry/granite finishes.",
-  "scores": {
-   "light": 6,
-   "condition": 7,
-   "character": 5,
-   "kitchen": 6,
-   "bath": null
-  },
-  "red_flags": [
-   "vinyl or laminate floors"
-  ],
-  "washer_dryer": "none",
-  "parking": "street",
-  "outdoor": "none",
-  "staged": "none",
-  "furniture_in_photos": false,
-  "email": null,
-  "furnished": false,
-  "outside": false,
-  "description": "Top, 2nd Floor 2BR/1BA Full Flat\n* $4,495/month annual lease\n* Washer and dryer hookups\n* Available: Now\nOPEN HOUSE: Please call\nshow contact info\nADDRESS: 371 5th Avenue\nTop, second floor 2BR/1BA full flat in the Inner Richmond. Floors are hardwood throughout except in kitchen and bath. Heat is forced air, ceilings are high, and paint is new. Long living room has the entrance and a closet at the front, bedrooms and bath along the side, and inset kitchen at the end. Kitchen's all stainless appliances include gas stove and dishwasher. It has a lot of cabinets and counter space. One bedroom is at the front of the flat; the second is mid-flat. Both have standard closets. Bath is between the second bedroom and the kitchen and has shower-over-tub. Laundry/storage room is at the back of the flat, behind the kitchen. It has washer and dryer hookups.\nBuilding is on 5th Avenue between Clement and Geary. It is just half a block to the center of Clement Street's vibrant shopping and dining district. The Presidio is 3.5 blocks away, Golden Gate Park is 4.5 blocks distant. Walk Score is 99, Transit Score is 73, Bicycle Score is 87. Bus lines 1, 2, 38 and 44 are all within a block and a half. There are other bus lines within reasonable walking distance.\nTenant pays a one-time broker's fee.\nEverest Mwamba\nDRE# 01717299\nKenney & Everest Real Estate, Inc.\nDRE# 01984640\nshow contact info\noffice\nApply at KenneyandEverest.com\nLeasing and Real Estate: Our Family Business for Over 100 Years.\nThis unit is a rental unit subject to the San Francisco Rent Ordinance, which limits evictions without just cause, and which states that any waiver by a tenant of their rights under the Rent Ordinance is void as contrary to public policy.",
-  "tags": [
-   "2BR / 1Ba",
-   "available now",
-   "rent period: monthly",
-   "rent period:",
-   "monthly",
-   "apartment",
-   "apartment",
-   "w/d hookups",
-   "w/d hookups",
-   "street parking",
-   "street parking",
-   "no smoking",
-   "no smoking"
-  ],
-  "photos": [],
-  "first_seen": "2026-11-28T06:13Z",
-  "also_on": [
-   {
-    "source": "Trulia",
-    "url": "https://www.trulia.com/home/371-5th-ave-san-francisco-ca-94118-440610079"
-   }
-  ],
-  "pack": "p/3a64c1178b.json",
-  "photo_count": 16
- },
  "47a2ed2f7f": {
   "id": "47a2ed2f7f",
   "url": "https://www.craigslist.org/view/d/san-francisco-in-unit-d-great-location/u52DE5Z65FwTMsi7SgLxUF",
@@ -3474,7 +3388,13 @@
   "photos": [],
   "first_seen": "2026-11-30T18:32Z",
   "pack": "p/47a2ed2f7f.json",
-  "photo_count": 22
+  "photo_count": 22,
+  "also_on": [
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-open-tue-700pm-730pm-in/u52DE5Z65FwTMsi7SgLxUF"
+   }
+  ]
  },
  "542e812714": {
   "id": "542e812714",
@@ -3857,5 +3777,196 @@
   "first_seen": "2026-11-30T20:31Z",
   "pack": "p/e3f43f51aa.json",
   "photo_count": 24
+ },
+ "c7a07f04a6": {
+  "id": "c7a07f04a6",
+  "url": "https://www.craigslist.org/view/d/san-francisco-open-thu-530pm-600pm-2nd/o2QcWZKQ5EXV8AbXT3C2r8",
+  "source": "Craigslist",
+  "run": "2026-12-01",
+  "where": "Inner Richmond",
+  "tier": "preferred",
+  "price": 3995,
+  "beds": 2.0,
+  "baths": 1.0,
+  "sqft": null,
+  "title": "OPEN THU 5:30pm-6:00pm 2nd, Top Floor 1-2BR/1BA (639 Lincoln Way #4)",
+  "address": "639 Lincoln Way #4",
+  "maps": "https://www.google.com/maps/search/?api=1&query=37.765966,-122.464716",
+  "lat": 37.765966,
+  "lon": -122.464716,
+  "commute": "https://www.google.com/maps?saddr=37.765966%2C-122.464716&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/02/2026&time=9%3A45am",
+  "commute_to": "1650 65th St, Emeryville",
+  "arrive_by": "9:45am",
+  "posted": "2026-11-30",
+  "overall": 6,
+  "trip": {
+   "minutes": 70,
+   "leave": "8:17am",
+   "route": "bus 44 \u2192 Muni K \u2192 BART Blue-N \u2192 bus 36",
+   "transfers": 3
+  },
+  "drive": {
+   "minutes": 28,
+   "no_traffic": 26,
+   "miles": 13.5,
+   "leave": "9:17am"
+  },
+  "photo_score": 6,
+  "crime": {
+   "total": 33,
+   "burglary": 10,
+   "car_breakins": 2,
+   "other_theft": 7,
+   "vandalism": 5,
+   "car_theft": 7,
+   "robbery": 2,
+   "level": "low"
+  },
+  "crime_radius_m": 250,
+  "summary": "Top-floor period flat across from Golden Gate Park with big bay-windowed rooms, high ceilings with crown molding, and honey hardwood floors. The kitchen has been refreshed with white and gray painted cabinets, granite and stainless gas range, though photos show a cluttered occupied unit.",
+  "pros": "Bright, large rooms with bay windows, in-unit W/D, refreshed kitchen, $3,995, next to the park.",
+  "cons": "No parking or outdoor space, no bath photo, plain older-flat feel, second bedroom is a curtained living-room closet, long commute from the Sunset.",
+  "scores": {
+   "light": 8,
+   "condition": 6,
+   "character": 7,
+   "kitchen": 6,
+   "bath": null
+  },
+  "red_flags": [],
+  "washer_dryer": "in_unit",
+  "parking": "none",
+  "outdoor": "none",
+  "staged": "none",
+  "furniture_in_photos": true,
+  "email": null,
+  "furnished": false,
+  "outside": false,
+  "description": "2nd, Top Floor 1-2BR/1BA Apartment\n* $3,995 month annual lease\n* In-unit washer and dryer\n* Available: January 1st\n* Pet Friendly\nOPEN HOUSE: Thursday (12/3) 5:30pm-6:00pm\nADDRESS: 639 Lincoln Way #4\nTop, second floor 1-2BR/1BA apartment in the Inner Sunset. Floors are hardwood except in kitchen and bath. Ceilings are high and unit is bright with lots of windows. Living room and bedroom are large and have bay windows. Living room has a wall closet with curtains and could be used as a second bedroom. Kitchen is near the entrance to the apartment and includes gas stove with hood. It has good cabinet space. There is a breakfast nook for two in the far corner of the kitchen. Bedroom has a standard closet. Front-loading washer and dryer are in the hallway outside the bedroom, inset with shelving for supplies and other storage. Bath has a shower stall with sliding glass doors.\nBuilding is on Lincoln Way between 7th Ave\u00adnue and 8th Ave\u00adnue. Golden Gate Park is across the street, with the San Francisco Botanical Garden at the Strybing Arboretum, the California Academy of Sciences, the Japanese Tea Garden, and the de Young Museum close by. Irving Street shopping and dining on Irving Street are one block away. Walk Score is 99, Transit Score is 65.\nTenant pays a one-time broker's fee.\nEverest Mwamba\nDRE# 01717299\nKenney & Everest Real Estate, Inc.\nDRE# 01984640\nshow contact info\noffice\nApply at KenneyandEverest.com\nLeasing and Real Estate: Our Family Business for Over 100 Years.\nThis unit is a rental unit subject to the San Francisco Rent Ordinance, which limits evictions without just cause, and which states that any waiver by a tenant of their rights under the Rent Ordinance is void as contrary to public policy.",
+  "tags": [
+   "2BR / 1Ba",
+   "available jan 1, 2027",
+   "open house: thursday 2026-12-03",
+   "open house:",
+   "thursday 2026-12-03",
+   "rent period: monthly",
+   "rent period:",
+   "monthly",
+   "cats are OK - purrr",
+   "cats are OK - purrr",
+   "apartment",
+   "apartment",
+   "dogs are OK - wooof",
+   "dogs are OK - wooof",
+   "w/d in unit",
+   "w/d in unit",
+   "no parking",
+   "no parking",
+   "no smoking",
+   "no smoking"
+  ],
+  "photos": [],
+  "first_seen": "2026-12-01T00:31Z",
+  "pack": "p/c7a07f04a6.json",
+  "photo_count": 15
+ },
+ "c69824d9f5": {
+  "id": "c69824d9f5",
+  "url": "https://www.craigslist.org/view/d/san-francisco-open-tue-740pm-800pm-top/ih6fvsunz4GPEtLfq3Vo8A",
+  "source": "Craigslist",
+  "run": "2026-12-01",
+  "where": "Inner Richmond",
+  "tier": "preferred",
+  "price": 4495,
+  "beds": 2.0,
+  "baths": 1.0,
+  "sqft": null,
+  "title": "OPEN TUE 7:40pm-8:00pm Top Floor Full Flat,H/W,W/D Hookup(371 5th Ave)",
+  "address": "371 5th Avenue",
+  "maps": "https://www.google.com/maps/search/?api=1&query=37.781618,-122.463251",
+  "lat": 37.781618,
+  "lon": -122.463251,
+  "commute": "https://www.google.com/maps?saddr=37.781618%2C-122.463251&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/02/2026&time=9%3A45am",
+  "commute_to": "1650 65th St, Emeryville",
+  "arrive_by": "9:45am",
+  "posted": "2026-11-30",
+  "overall": 3,
+  "trip": {
+   "minutes": 67,
+   "leave": "7:50am",
+   "route": "bus 38R \u2192 BART Green-N \u2192 bus 36",
+   "transfers": 2
+  },
+  "drive": {
+   "minutes": 32,
+   "no_traffic": 29,
+   "miles": 14.0,
+   "leave": "9:12am"
+  },
+  "photo_score": 4,
+  "crime": {
+   "total": 61,
+   "burglary": 12,
+   "car_breakins": 5,
+   "other_theft": 26,
+   "vandalism": 11,
+   "car_theft": 7,
+   "level": "medium"
+  },
+  "crime_radius_m": 250,
+  "summary": "Clean, recently redone top-floor flat with a long living room, recessed lights, crown molding and orange-toned floors that read as laminate despite the hardwood claim. The kitchen has cherry shaker cabinets, granite and stainless appliances in a 2000s-builder style, with beige walls and dark cherry doors throughout.",
+  "pros": "Empty, clean and well kept, high ceilings, dishwasher, steps from Clement Street.",
+  "cons": "W/D hookups only (no machines), no parking or outdoor space, dated builder-grade cherry/granite look, no bath photo.",
+  "scores": {
+   "light": 6,
+   "condition": 7,
+   "character": 4,
+   "kitchen": 6,
+   "bath": null
+  },
+  "red_flags": [
+   "vinyl or laminate floors"
+  ],
+  "washer_dryer": "none",
+  "parking": "street",
+  "outdoor": "none",
+  "staged": "none",
+  "furniture_in_photos": false,
+  "email": null,
+  "furnished": false,
+  "outside": false,
+  "description": "Top, 2nd Floor 2BR/1BA Full Flat\n* $4,495/month annual lease\n* Washer and dryer hookups\n* Available: Now\nOPEN HOUSE: Tuesday (12/1) 7:40pm-8:00pm\nADDRESS: 371 5th Avenue\nTop, second floor 2BR/1BA full flat in the Inner Richmond. Floors are hardwood throughout except in kitchen and bath. Heat is forced air, ceilings are high, and paint is new. Long living room has the entrance and a closet at the front, bedrooms and bath along the side, and inset kitchen at the end. Kitchen's all stainless appliances include gas stove and dishwasher. It has a lot of cabinets and counter space. One bedroom is at the front of the flat; the second is mid-flat. Both have standard closets. Bath is between the second bedroom and the kitchen and has shower-over-tub. Laundry/storage room is at the back of the flat, behind the kitchen. It has washer and dryer hookups.\nBuilding is on 5th Avenue between Clement and Geary. It is just half a block to the center of Clement Street's vibrant shopping and dining district. The Presidio is 3.5 blocks away, Golden Gate Park is 4.5 blocks distant. Walk Score is 99, Transit Score is 73, Bicycle Score is 87. Bus lines 1, 2, 38 and 44 are all within a block and a half. There are other bus lines within reasonable walking distance.\nTenant pays a one-time broker's fee.\nEverest Mwamba\nDRE# 01717299\nKenney & Everest Real Estate, Inc.\nDRE# 01984640\nshow contact info\noffice\nApply at KenneyandEverest.com\nLeasing and Real Estate: Our Family Business for Over 100 Years.\nThis unit is a rental unit subject to the San Francisco Rent Ordinance, which limits evictions without just cause, and which states that any waiver by a tenant of their rights under the Rent Ordinance is void as contrary to public policy.",
+  "tags": [
+   "2BR / 1Ba",
+   "available now",
+   "open house: tuesday 2026-12-01",
+   "open house:",
+   "tuesday 2026-12-01",
+   "rent period: monthly",
+   "rent period:",
+   "monthly",
+   "apartment",
+   "apartment",
+   "w/d hookups",
+   "w/d hookups",
+   "street parking",
+   "street parking",
+   "no smoking",
+   "no smoking"
+  ],
+  "photos": [],
+  "first_seen": "2026-11-28T06:13Z",
+  "also_on": [
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-top-floor-full-flath-ww/ih6fvsunz4GPEtLfq3Vo8A"
+   },
+   {
+    "source": "Trulia",
+    "url": "https://www.trulia.com/home/371-5th-ave-san-francisco-ca-94118-440610079"
+   }
+  ],
+  "pack": "p/c69824d9f5.json",
+  "photo_count": 16
  }
 }

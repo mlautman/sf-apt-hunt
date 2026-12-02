@@ -3950,7 +3950,13 @@
   "photos": [],
   "first_seen": "2026-12-01T22:30Z",
   "pack": "p/56dd2d853b.json",
-  "photo_count": 11
+  "photo_count": 11,
+  "also_on": [
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-spacious-updated-bedroom/cFu5Xy27F2i5c62xcXQLsD"
+   }
+  ]
  },
  "3d37ccd3c1": {
   "id": "3d37ccd3c1",

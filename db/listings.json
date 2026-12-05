@@ -3589,114 +3589,6 @@
   "pack": "p/781b7cb763.json",
   "photo_count": 9
  },
- "f68476d34b": {
-  "id": "f68476d34b",
-  "url": "https://www.craigslist.org/view/d/san-francisco-1040-ashburydowney-2ba-wd/mZea4AmGt22itbT6m7vGMg",
-  "source": "Craigslist",
-  "run": "2026-12-05",
-  "where": "Ashbury Heights",
-  "tier": "similar",
-  "price": 6700,
-  "beds": 2.0,
-  "baths": 2.0,
-  "sqft": 900,
-  "title": "1040 Ashbury@Downey/2BA/W+D In Unit/Very Spacious Layout/Backyard View",
-  "address": "1040 Ashbury St. near Downey",
-  "maps": "https://www.google.com/maps/search/?api=1&query=37.763992,-122.44625",
-  "lat": 37.763992,
-  "lon": -122.44625,
-  "commute": "https://www.google.com/maps?saddr=37.763992%2C-122.44625&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/07/2026&time=9%3A45am",
-  "commute_to": "1650 65th St, Emeryville",
-  "arrive_by": "9:45am",
-  "posted": "2026-12-04",
-  "overall": 8,
-  "trip": {
-   "minutes": 61,
-   "leave": "8:26am",
-   "route": "bus 37 \u2192 Muni L \u2192 BART Red-N \u2192 bus 36",
-   "transfers": 3
-  },
-  "drive": {
-   "minutes": 26,
-   "no_traffic": 25,
-   "miles": 12.8,
-   "leave": "9:18am"
-  },
-  "photo_score": 7,
-  "crime": {
-   "total": 48,
-   "burglary": 10,
-   "other_theft": 14,
-   "car_breakins": 14,
-   "vandalism": 5,
-   "car_theft": 5,
-   "level": "low"
-  },
-  "crime_radius_m": 250,
-  "summary": "Bright mid-century flat in Ashbury Heights with big picture windows, refinished oak floors, white walls and a painted brick corner fireplace. The kitchen is newly redone with white shaker cabinets, a marble hex backsplash, stainless appliances and a compact washer/dryer.",
-  "pros": "Very bright with view windows, clean renovated kitchen, real hardwood, in-unit laundry, 2BA, rent controlled.",
-  "cons": "No parking or outdoor space, no bath photos, plain mid-century shell; Mike has seen it before ('nice', then 'mid, it could be fine, but').",
-  "scores": {
-   "light": 8,
-   "condition": 8,
-   "character": 6,
-   "kitchen": 8,
-   "bath": null
-  },
-  "red_flags": [],
-  "washer_dryer": "in_unit",
-  "parking": "none",
-  "outdoor": "none",
-  "staged": "none",
-  "furniture_in_photos": false,
-  "email": null,
-  "furnished": false,
-  "outside": false,
-  "description": "Text me for fastest response:\nshow contact info\nDetails\n- Building: 1040 Ashbury St. #1\n- Neighborhood: Ashbury Heights\n- Rent Controlled\n- 12 Month Lease\n- $1,000 deposit with approved credit\n-Ask about our other listings\nVIRTUAL TOUR: https://my.matterport.com/show/?m=tYihex59NGz\n*** No garage parking available; Street parking only. ***\nAmenities\n* Cable Ready\n* Efficient Appliances\n* Range\n* Refrigerator\n* Washer/Dryer: In Unit\n* Window Covering\n* Dishwasher\nCheck out the website for more units:\nhttps://www.brickandtimber.com/\nContact me directly to view any of our available units!\nThis unit is a rental unit subject to the San Francisco Rent Ordinance, which limits evictions without just cause, and which states that any waiver by a tenant of their rights under the Rent Ordinance is void as contrary to public policy.\nBrick+Timber\nKyla Karch\nBRE 01436033",
-  "tags": [
-   "2BR / 2Ba",
-   "900ft 2",
-   "rent period: monthly",
-   "rent period:",
-   "monthly",
-   "cats are OK - purrr",
-   "cats are OK - purrr",
-   "apartment",
-   "apartment",
-   "dogs are OK - wooof",
-   "dogs are OK - wooof",
-   "w/d in unit",
-   "w/d in unit",
-   "no parking",
-   "no parking"
-  ],
-  "photos": [],
-  "first_seen": "2026-11-28T20:30Z",
-  "also_on": [
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/7rjHszyYqoL27BLRJMT4y7"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/4Sc2zodkNhwkQHmp34HhYf"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/pTE7sTKd9oNKtpjJp9NgtA"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/tNusa9RvQLbchnDjS1w73L"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-1040-ashbury-gorgeous-2x2/qFDLTka8zSv9KpkQN5x7pU"
-   }
-  ],
-  "pack": "p/f68476d34b.json",
-  "photo_count": 21
- },
  "da3e4ec9f2": {
   "id": "da3e4ec9f2",
   "url": "https://www.craigslist.org/view/d/san-francisco-open-sun-240pm-300pm-top/kDQSipcsJQdbL7goWJWReH",
@@ -3980,5 +3872,307 @@
   ],
   "pack": "p/ceb9cc7a9b.json",
   "photo_count": 22
+ },
+ "5bbf7da877": {
+  "id": "5bbf7da877",
+  "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/qzTpej1L2R5uiwycUcN12Q",
+  "source": "Craigslist",
+  "run": "2026-12-05",
+  "where": "Cole Valley",
+  "tier": "core",
+  "price": 6700,
+  "beds": 2.0,
+  "baths": 2.0,
+  "sqft": null,
+  "title": "Very Spacious Bright 2BR/2BA Laundry In Unit Close To Buena Vista Park",
+  "address": "1040 Ashbury",
+  "maps": "https://www.google.com/maps/search/?api=1&query=37.763992,-122.44625",
+  "lat": 37.763992,
+  "lon": -122.44625,
+  "commute": "https://www.google.com/maps?saddr=37.763992%2C-122.44625&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/07/2026&time=9%3A45am",
+  "commute_to": "1650 65th St, Emeryville",
+  "arrive_by": "9:45am",
+  "posted": "2026-12-05",
+  "overall": 8,
+  "trip": {
+   "minutes": 61,
+   "leave": "8:26am",
+   "route": "bus 37 \u2192 Muni L \u2192 BART Red-N \u2192 bus 36",
+   "transfers": 3
+  },
+  "drive": {
+   "minutes": 26,
+   "no_traffic": 25,
+   "miles": 12.8,
+   "leave": "9:18am"
+  },
+  "photo_score": 7,
+  "crime": {
+   "total": 48,
+   "burglary": 10,
+   "other_theft": 14,
+   "car_breakins": 14,
+   "vandalism": 5,
+   "car_theft": 5,
+   "level": "low"
+  },
+  "crime_radius_m": 250,
+  "summary": "Freshly redone mid-century 2BR/2BA at 1040 Ashbury with refinished hardwood, white walls, and a large living room with big picture windows and a painted brick fireplace. Clean white shaker kitchen with marble hex backsplash and gas range; bedrooms face greenery and are bright but plain.",
+  "pros": "Bright, renovated, no carpet, new kitchen with in-unit washer, two baths, near Buena Vista Park.",
+  "cons": "No parking or outdoor space, all-in washer/dryer combo in the kitchen, plain boxy rooms; Mike previously called this unit 'nice' then 'mid'.",
+  "scores": {
+   "light": 8,
+   "condition": 8,
+   "character": 6,
+   "kitchen": 8,
+   "bath": 7
+  },
+  "red_flags": [],
+  "washer_dryer": "in_unit",
+  "parking": "none",
+  "outdoor": "none",
+  "staged": "none",
+  "furniture_in_photos": false,
+  "email": null,
+  "furnished": false,
+  "outside": false,
+  "description": "1040 Ashbury St #1, San Francisco, CA 94117\nFor the fastest response, text Pieter at\nshow contact info\ntoday to schedule an in-person tour!\n- Reduced $1,000 security deposit with approved credit\nTake a virtual tour: https://my.matterport.com/show/?m=tYihex59NGz\nUnit 1 Features:\n- 2 bedroom 2 bathroom unit\n- Laundry in unit\n- Hard wood floors, no carpet\n- Plenty of cabinet space in the kitchen\nClose to Buena Vista Park\nAdditional Information\n- 12-month lease term, then month-to-month\n- Rent-controlled building\n- Provided unfurnished\n- Pet-friendly, up to 70 Lbs per pet ask about our aggressive breed list for dogs: pet rent for a 25$/cat and 50$/dog\n- Utilities are not included in the monthly rent\n*square footage is estimated*\nFollow our Instagram: @brickandtimber for similar listings.\nContact:\nPieter Vos, DRE# 02213247\nAgent Phone:\nshow contact info\nFor inquiries, you may also call our office at\nshow contact info\nBrick + Timber, Inc\nwww.rentbt.com",
+  "tags": [
+   "2BR / 2Ba",
+   "available now",
+   "rent period: monthly",
+   "rent period:",
+   "monthly",
+   "cats are OK - purrr",
+   "cats are OK - purrr",
+   "apartment",
+   "apartment",
+   "dogs are OK - wooof",
+   "dogs are OK - wooof",
+   "w/d in unit",
+   "w/d in unit",
+   "no parking",
+   "no parking",
+   "no smoking",
+   "no smoking"
+  ],
+  "photos": [],
+  "first_seen": "2026-11-28T20:30Z",
+  "also_on": [
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-1040-ashburydowney-2ba-wd/mZea4AmGt22itbT6m7vGMg"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/7rjHszyYqoL27BLRJMT4y7"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/4Sc2zodkNhwkQHmp34HhYf"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/pTE7sTKd9oNKtpjJp9NgtA"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/tNusa9RvQLbchnDjS1w73L"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-1040-ashbury-gorgeous-2x2/qFDLTka8zSv9KpkQN5x7pU"
+   }
+  ],
+  "pack": "p/5bbf7da877.json",
+  "photo_count": 23
+ },
+ "e3887e917e": {
+  "id": "e3887e917e",
+  "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-2br-15ba/oa34V5HpkKTZXXb6EzpR2A",
+  "source": "Craigslist",
+  "run": "2026-12-05",
+  "where": "San Francisco",
+  "tier": "similar",
+  "price": 6100,
+  "beds": 2.0,
+  "baths": 1.5,
+  "sqft": 1034,
+  "title": "Very Spacious 2BR/1.5BA Laundry In Unit Pet Friendly",
+  "address": "2038 Divisadero",
+  "maps": "https://www.google.com/maps/search/?api=1&query=37.788427,-122.440511",
+  "lat": 37.788427,
+  "lon": -122.440511,
+  "commute": "https://www.google.com/maps?saddr=37.788427%2C-122.440511&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/07/2026&time=9%3A45am",
+  "commute_to": "1650 65th St, Emeryville",
+  "arrive_by": "9:45am",
+  "posted": "2026-12-05",
+  "overall": 5,
+  "trip": {
+   "minutes": 65,
+   "leave": "8:22am",
+   "route": "bus 38R \u2192 BART Red-N \u2192 bus 36",
+   "transfers": 2
+  },
+  "drive": {
+   "minutes": 29,
+   "no_traffic": 25,
+   "miles": 13.0,
+   "leave": "9:16am"
+  },
+  "photo_score": 6,
+  "crime": {
+   "total": 55,
+   "burglary": 16,
+   "car_breakins": 9,
+   "other_theft": 18,
+   "vandalism": 4,
+   "car_theft": 6,
+   "robbery": 2,
+   "level": "medium"
+  },
+  "crime_radius_m": 250,
+  "summary": "Sunny 1960s-style apartment with hardwood floors with inlaid border, sliding glass doors to private balconies in the living room and bedroom, and plain beige textured walls. The kitchen is a 2000s maple-and-black-granite setup with beige tile floor and a separate dining nook, clean but dated.",
+  "pros": "Very bright with balconies off living room and bedroom, stacked in-unit W/D, hardwood, 1,034 sq ft.",
+  "cons": "Dated maple/granite kitchen and plain building, no bath photos, parking extra and not guaranteed, faces busy Divisadero.",
+  "scores": {
+   "light": 8,
+   "condition": 6,
+   "character": 5,
+   "kitchen": 5,
+   "bath": null
+  },
+  "red_flags": [
+   "busy street"
+  ],
+  "washer_dryer": "in_unit",
+  "parking": "other",
+  "outdoor": "private",
+  "staged": "none",
+  "furniture_in_photos": false,
+  "email": null,
+  "furnished": false,
+  "outside": false,
+  "description": "2038 Divisadero, Apt. 201, San Francisco, CA 94109\nFor the fastest response, text Pieter at\nshow contact info\ntoday to schedule an in-person tour! Please include the address in your message.\nTake a virtual tour: https://my.matterport.com/show/?m=QTG4co2QSm5\n- Reduced $1,000 security deposit with approved credit\nAbout Apartment 201:\n- Spacious 2 bedroom 1.5 bathroom unit\n- Laundry in unit\n- Hard wood flooring\nThe property is located in Pacific Heights.\nAdditional Information\n- 12-month lease term, then month-to-month\n- Rent-controlled building\n- Provided unfurnished\n- Pet-friendly, up to 70 Lbs per pet ask about our aggressive breed list for dogs: pet rent for a 25$/cat and 50$/dog\n- Utilities are not included in the monthly rent\n*square footage is estimated*\nParking:\n**Parking Availability Disclaimer:**\nParking can be offered for an additional charge but is depending on availability\nWhile we strive to accommodate parking needs, parking spaces are limited and offered on a first-come, first-served basis. As such, parking within the complex cannot be guaranteed. Alternative parking options may be available at a nearby location. We encourage prospective residents to consider this prior to making their leasing decisions.\nFollow our Instagram: @brickandtimber for similar listings.\nContact:\nPieter Vos, DRE# 02213247\nAgent Phone:\nshow contact info\nFor inquiries, you may also call our office at\nshow contact info\nBrick + Timber, Inc\nwww.rentbt.com",
+  "tags": [
+   "2BR / 1.5Ba",
+   "1034ft 2",
+   "available now",
+   "rent period: monthly",
+   "rent period:",
+   "monthly",
+   "cats are OK - purrr",
+   "cats are OK - purrr",
+   "apartment",
+   "apartment",
+   "dogs are OK - wooof",
+   "dogs are OK - wooof",
+   "w/d in unit",
+   "w/d in unit",
+   "off-street parking",
+   "off-street parking",
+   "no smoking",
+   "no smoking"
+  ],
+  "photos": [],
+  "first_seen": "2026-12-05T18:30Z",
+  "pack": "p/e3887e917e.json",
+  "photo_count": 20
+ },
+ "3637b13088": {
+  "id": "3637b13088",
+  "url": "https://www.craigslist.org/view/d/san-francisco-bright-cozy-newly/k8qkjmrKdn83QsQgAubRsf",
+  "source": "Craigslist",
+  "run": "2026-12-05",
+  "where": "Sunset District",
+  "tier": "core",
+  "price": 3250,
+  "beds": 2.0,
+  "baths": 1.0,
+  "sqft": 1600,
+  "title": "Bright & Cozy, Newly Renovated Downstairs Unit in the Heart of the Sun",
+  "address": "621 17th Ave near Balboa St",
+  "maps": "https://www.google.com/maps/search/?api=1&query=37.776312,-122.47586",
+  "lat": 37.776312,
+  "lon": -122.47586,
+  "commute": "https://www.google.com/maps?saddr=37.776312%2C-122.47586&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/07/2026&time=9%3A45am",
+  "commute_to": "1650 65th St, Emeryville",
+  "arrive_by": "9:45am",
+  "posted": "2026-12-05",
+  "overall": 3,
+  "trip": {
+   "minutes": 77,
+   "leave": "8:10am",
+   "route": "bus 31 \u2192 BART Red-N \u2192 bus 36",
+   "transfers": 2
+  },
+  "drive": {
+   "minutes": 33,
+   "no_traffic": 31,
+   "miles": 14.3,
+   "leave": "9:12am"
+  },
+  "photo_score": 4,
+  "crime": {
+   "total": 14,
+   "car_breakins": 5,
+   "other_theft": 4,
+   "vandalism": 3,
+   "car_theft": 1,
+   "robbery": 1,
+   "level": "low"
+  },
+  "crime_radius_m": 250,
+  "summary": "Photos show a large Edwardian flat with refinished oak floors, bay windows, brick fireplace with glass-front built-ins, and dark-stained French doors, plus a white renovated kitchen and baths with vinyl plank floors. The text describes something else: a 1BR-plus-flex downstairs unit on 36th Ave opening onto a backyard garden, while the address says 17th Ave and the rent is $3,250 for 1,600 sq ft.",
+  "pros": "If real, a spacious bright flat with period detail, renovated kitchen and baths, in-unit W/D, off-street parking, EV charging.",
+  "cons": "Photos don't match the description (unit type, street, layout) and the price is far below market, so possible scam; text says downstairs/garden unit; heavy dark-wood trim Mike tends to dislike.",
+  "scores": {
+   "light": 7,
+   "condition": 8,
+   "character": 8,
+   "kitchen": 7,
+   "bath": 7
+  },
+  "red_flags": [
+   "basement or garden-level feel",
+   "vinyl or laminate floors"
+  ],
+  "washer_dryer": "in_unit",
+  "parking": "other",
+  "outdoor": "unknown",
+  "staged": "none",
+  "furniture_in_photos": false,
+  "email": null,
+  "furnished": false,
+  "outside": false,
+  "description": "Bright & Cozy, Newly Renovated Downstairs Unit in the Heart of the Sunset District\nBeautifully renovated downstairs living space on 36th Avenue in San Francisco's Sunset District, featuring plenty of natural light, freshly painted throughout, and almost everything brand new.\nThe unit offers one bedroom, a separate flex room, a private bathroom, and an open living area with a full kitchen featuring new cabinets, a refrigerator, an electric stove, and a sink.\nThe living area features a sliding glass door overlooking the backyard garden, allowing plenty of natural light into the unit.\nIf interested, text here Only with Phone number.",
+  "tags": [
+   "2BR / 1Ba",
+   "1600ft 2",
+   "available dec 10",
+   "rent period: monthly",
+   "rent period:",
+   "monthly",
+   "cats are OK - purrr",
+   "cats are OK - purrr",
+   "apartment",
+   "apartment",
+   "dogs are OK - wooof",
+   "dogs are OK - wooof",
+   "w/d in unit",
+   "w/d in unit",
+   "off-street parking",
+   "off-street parking",
+   "no smoking",
+   "no smoking",
+   "air conditioning",
+   "air conditioning",
+   "EV charging",
+   "EV charging"
+  ],
+  "photos": [],
+  "first_seen": "2026-12-05T18:30Z",
+  "pack": "p/3637b13088.json",
+  "photo_count": 8
  }
 }

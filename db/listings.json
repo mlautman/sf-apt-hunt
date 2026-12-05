@@ -3583,7 +3583,13 @@
   "photos": [],
   "first_seen": "2026-12-04T20:31Z",
   "pack": "p/84fb0ff212.json",
-  "photo_count": 21
+  "photo_count": 21,
+  "also_on": [
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-open-sun-315pm-345pm/mszxJfkUDBnNLzvjG2UhiN"
+   }
+  ]
  },
  "781b7cb763": {
   "id": "781b7cb763",
@@ -4072,5 +4078,100 @@
   ],
   "pack": "p/ceb9cc7a9b.json",
   "photo_count": 22
+ },
+ "515a2b1ad0": {
+  "id": "515a2b1ad0",
+  "url": "https://www.craigslist.org/view/d/san-francisco-two-bedroom-and-one-bath/vF1HV6SDqzzyX2fpykPC7B",
+  "source": "Craigslist",
+  "run": "2026-12-05",
+  "where": "Nopa",
+  "tier": "core",
+  "price": 3395,
+  "beds": 2.0,
+  "baths": 1.0,
+  "sqft": null,
+  "title": "Two bedroom and one bath at The Charles Miner Goodall House",
+  "address": "1062 Fulton St APT 1",
+  "maps": "https://www.google.com/maps/search/?api=1&query=37.777358,-122.43426",
+  "lat": 37.777358,
+  "lon": -122.43426,
+  "commute": "https://www.google.com/maps?saddr=37.777358%2C-122.43426&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/07/2026&time=9%3A45am",
+  "commute_to": "1650 65th St, Emeryville",
+  "arrive_by": "9:45am",
+  "posted": "2026-12-04",
+  "overall": 6,
+  "trip": {
+   "minutes": 62,
+   "leave": "8:25am",
+   "route": "bus 22 \u2192 Muni L \u2192 BART Red-N \u2192 bus 36",
+   "transfers": 3
+  },
+  "drive": {
+   "minutes": 22,
+   "no_traffic": 21,
+   "miles": 11.8,
+   "leave": "9:22am"
+  },
+  "photo_score": 5,
+  "crime": {
+   "total": 77,
+   "burglary": 12,
+   "car_breakins": 11,
+   "other_theft": 31,
+   "vandalism": 9,
+   "car_theft": 10,
+   "robbery": 4,
+   "level": "medium"
+  },
+  "crime_radius_m": 250,
+  "summary": "Bright, airy flat in an 1882 Stick Style Victorian facing Alamo Square, with white walls, 11 ft ceilings, a marble fireplace, medallions and big bay windows over the park. Floors are dark hardwood and the staging is light and modern, though the only bath shown is a plain older tiled tub room.",
+  "pros": "Exceptional period character and light: high ceilings, bay windows, fireplace, hardwood, across from Alamo Square Park.",
+  "cons": "Description says shared washer/dryer on premises (despite the w/d in unit tag), so capped at 5; no kitchen photo, dated bath, parking is uncovered tandem for $300 extra.",
+  "scores": {
+   "light": 8,
+   "condition": 7,
+   "character": 9,
+   "kitchen": null,
+   "bath": 4
+  },
+  "red_flags": [],
+  "washer_dryer": "shared",
+  "parking": "other",
+  "outdoor": "shared",
+  "staged": "none",
+  "furniture_in_photos": true,
+  "email": null,
+  "furnished": false,
+  "outside": false,
+  "description": "Beautiful unit available in Alamo Square! Two bedroom and one bath at The Charles Miner Goodall House, an authentic Stick Style Grand Victorian, designed by Bay Area architect Charles Geddes & built in 1882. A rare example of Stick Style architecture in San Francisco, its distinguishing features include a pedimented dormer; period details including - a portico entry, ceiling medallions, corbel brackets, hardwood floors, ceiling heights in excess of 11 ft., bay windows and a marble fireplace. Wall heaters in each room. World-class location right across from Alamo Square Park, 2 blocks to trendy Divisadero restaurants and shopping, and close to Hayes Valley.\nFeatures:\n- 2 large bedrooms with high ceilings.\n- Excellent natural lighting.\n- Uncovered 2 car tandem parking with outlet available for electric car.\n- Pets may be considered.\n- Shared and landscaped rear yard.\n- Storage.\n- Shared washer/dryer on premises.\nParking will be an addition $300 and comes with an electrical charger.",
+  "tags": [
+   "2BR / 1Ba",
+   "application fee details: Refundable:'//$100 admin holding fee and +/'$29.95 application fee.",
+   "application fee details:",
+   "Refundable:'//$100 admin holding fee and +/'$29.95 application fee.",
+   "broker fee details: Rachel Green 2009341, Licensed Real Estate Realtor LL",
+   "broker fee details:",
+   "Rachel Green 2009341, Licensed Real Estate Realtor LL",
+   "listed by: Rachel Green 2009341, Licensed Real Estate Realtor LL",
+   "listed by:",
+   "Rachel Green 2009341, Licensed Real Estate Realtor LL",
+   "rent period: monthly",
+   "rent period:",
+   "monthly",
+   "cats are OK - purrr",
+   "cats are OK - purrr",
+   "apartment",
+   "apartment",
+   "dogs are OK - wooof",
+   "dogs are OK - wooof",
+   "w/d in unit",
+   "w/d in unit",
+   "off-street parking",
+   "off-street parking"
+  ],
+  "photos": [],
+  "first_seen": "2026-12-05T06:29Z",
+  "pack": "p/515a2b1ad0.json",
+  "photo_count": 7
  }
 }

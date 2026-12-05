@@ -4079,9 +4079,9 @@
   "pack": "p/ceb9cc7a9b.json",
   "photo_count": 22
  },
- "16a5a8d17a": {
-  "id": "16a5a8d17a",
-  "url": "https://www.craigslist.org/view/d/san-francisco-beautiful-2br-1ba/1UsoWqPLCGbXeceEb8kkev",
+ "fedccd4288": {
+  "id": "fedccd4288",
+  "url": "https://www.craigslist.org/view/d/san-francisco-beautiful-2br-1ba/9skCCaKXH73FrhiuCE9tk1",
   "source": "Craigslist",
   "run": "2026-12-05",
   "where": "Bernal Heights",
@@ -4090,15 +4090,15 @@
   "beds": 2.0,
   "baths": 1.0,
   "sqft": null,
-  "title": "Beautiful 2BR/1BA Apartment for Rent in San Francisco",
-  "address": "115-117 Ripley St",
+  "title": "Beautiful 2BR/1BA Apartment for Rent in San Francisco++/**",
+  "address": "115-117 Ripley St near CA 94110",
   "maps": "https://www.google.com/maps/search/?api=1&query=37.744175,-122.412866",
   "lat": 37.744175,
   "lon": -122.412866,
   "commute": "https://www.google.com/maps?saddr=37.744175%2C-122.412866&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/07/2026&time=9%3A45am",
   "commute_to": "1650 65th St, Emeryville",
   "arrive_by": "9:45am",
-  "posted": "2026-12-04",
+  "posted": "2026-12-05",
   "overall": 4,
   "trip": {
    "minutes": 57,
@@ -4124,14 +4124,14 @@
    "level": "low"
   },
   "crime_radius_m": 250,
-  "summary": "Updated two-unit Bernal Heights building with bright, staged bedrooms that have big north-facing windows, downtown views and a view deck, plus a white-cabinet granite kitchen and a refreshed bath. Clean and move-in ready but plain, with wall-to-wall carpet in the bedrooms and a fairly generic flip-style finish.",
-  "pros": "Big windows with downtown views, private deck, two-car garage, laundry, updated kitchen and bath at 115-117 Ripley St.",
-  "cons": "Very likely a scam or bait: the text is a for-sale MLS ad for a vacant two-unit building (watermarked MLS photos) posted as a $1,933 2BR rental with a $100 'holding fee', so do not send money; bedrooms also have wall-to-wall carpet.",
+  "summary": "Photos show a bright, updated Bernal Heights two-unit building with big north-facing windows, downtown views, a white-shaker granite kitchen and a bedroom opening onto a private deck. Bedrooms are carpeted and professionally staged, and the images carry an MLS watermark from a for-sale listing.",
+  "pros": "On paper: sweeping city views, lots of light, updated kitchen and bath, two-car garage, private deck, in-unit laundry.",
+  "cons": "Almost certainly a scam: $1,933 for a 2BR in SF with a refundable '$100 admin holding fee' pitch, text and photos lifted from a for-sale MLS listing of 115-117 Ripley St (a whole two-unit building 'delivered vacant'), mismatched 2BR/1BA vs the 5-bedroom description; mirrors near-identical listing 16a5a8d17a. Do not send money.",
   "scores": {
    "light": 8,
    "condition": 7,
-   "character": 5,
-   "kitchen": 6,
+   "character": 6,
+   "kitchen": 7,
    "bath": 6
   },
   "red_flags": [
@@ -4148,6 +4148,7 @@
   "description": "Superb investment opportunity to purchase a spacious two-unit building with spectacular views and located in a stellar Bernal Heights location! The chic and contemporary facade opens to an inviting entryway leading to two updated units both looking North, and both benefiting from breath-taking downtown views of San Francisco. Delivered VACANT, opens to a large living/dining area with fireplace and direct access to the private deck, wood floors, a wall of windows with ceaseless amounts of cascading natural light, captivating views, along with an updated kitchen creating a highly coveted open floor plan for 21st century lifestyles. This same level has an updated full bathroom, office space, and stairs leading to a flexible room to be used as entertainment space, or one of the two spacious bedrooms with tall ceilings, tucked away with an en-suite bathroom. The lower level presents three bedrooms, two with panoramic views, one with a private deck, all three with ample closet space, two updated bathrooms, and a conveniently-located laundry room.",
   "tags": [
    "2BR / 1Ba",
+   "available now",
    "application fee details: Refundable:'//$100 admin holding fee and +/'$29.95 application fee.",
    "application fee details:",
    "Refundable:'//$100 admin holding fee and +/'$29.95 application fee.",
@@ -4172,6 +4173,8 @@
    "furnished",
    "off-street parking",
    "off-street parking",
+   "no smoking",
+   "no smoking",
    "air conditioning",
    "air conditioning",
    "EV charging",
@@ -4179,7 +4182,13 @@
   ],
   "photos": [],
   "first_seen": "2026-12-05T08:29Z",
-  "pack": "p/16a5a8d17a.json",
+  "also_on": [
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-beautiful-2br-1ba/1UsoWqPLCGbXeceEb8kkev"
+   }
+  ],
+  "pack": "p/fedccd4288.json",
   "photo_count": 5
  }
 }

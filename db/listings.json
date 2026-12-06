@@ -3998,5 +3998,93 @@
   "first_seen": "2026-12-06T00:29Z",
   "pack": "p/86c64fca88.json",
   "photo_count": 6
+ },
+ "38f2af48a1": {
+  "id": "38f2af48a1",
+  "url": "https://www.craigslist.org/view/d/san-francisco-fabulous-two-bedroom-with/mb9rzXE5DnpF8UGsYBpsLt",
+  "source": "Craigslist",
+  "run": "2026-12-06",
+  "where": "Nopa",
+  "tier": "core",
+  "price": 3375,
+  "beds": 2.0,
+  "baths": 1.0,
+  "sqft": null,
+  "title": "FABULOUS TWO BEDROOM WITH GREAT LIGHT -VIEWS",
+  "address": "789-793 Page St",
+  "maps": "https://www.google.com/maps/search/?api=1&query=37.772641,-122.433754",
+  "lat": 37.772641,
+  "lon": -122.433754,
+  "commute": "https://www.google.com/maps?saddr=37.772641%2C-122.433754&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/07/2026&time=9%3A45am",
+  "commute_to": "1650 65th St, Emeryville",
+  "arrive_by": "9:45am",
+  "posted": "2026-12-06",
+  "overall": 5,
+  "trip": {
+   "minutes": 59,
+   "leave": "8:28am",
+   "route": "bus 7 \u2192 BART Red-N \u2192 bus 36",
+   "transfers": 2
+  },
+  "drive": {
+   "minutes": 21,
+   "no_traffic": 20,
+   "miles": 11.6,
+   "leave": "9:24am"
+  },
+  "photo_score": 4,
+  "crime": {
+   "total": 87,
+   "burglary": 11,
+   "car_breakins": 16,
+   "other_theft": 32,
+   "vandalism": 18,
+   "car_theft": 9,
+   "robbery": 1,
+   "level": "medium"
+  },
+  "crime_radius_m": 250,
+  "summary": "Freshly flipped, empty flat with white walls, light LVP floors, picture-rail moulding, a gray shaker kitchen with stainless appliances and a small updated shower-only bath. Light is decent from one street-facing window, but nothing in the photos shows the panoramic hilltop views the text promises, and it reads as a plain, generic renovation.",
+  "pros": "Clean, newly updated kitchen and bath at a low rent, with a parking spot and a landscaped yard.",
+  "cons": "Laundry is coin-op in the building (not in-unit), LVP floors, plain character, and the text (Corona Heights hilltop, 2-unit building, electric stove, views) contradicts the photos (3-unit Page St building, gas stove, street view): likely scam.",
+  "scores": {
+   "light": 6,
+   "condition": 8,
+   "character": 4,
+   "kitchen": 7,
+   "bath": 6
+  },
+  "red_flags": [
+   "vinyl or laminate floors"
+  ],
+  "washer_dryer": "shared",
+  "parking": "other",
+  "outdoor": "shared",
+  "staged": "none",
+  "furniture_in_photos": false,
+  "email": null,
+  "furnished": false,
+  "outside": false,
+  "description": "Lower  Heights Top Floor with Parking and Striking Views\nProperty Address\n789-793 Page St - 7 | San Francisco, CA 94117\nOffered By\nCybus Management |  ROHIT\nDescription\nNestled at the to of the hill on 17th and Clayton (Corona Heights), this top floor unit in a small 2 unit building has been completely updated and is ready for occupancy! This unit is prefect for those who want to live and work in the city, but don't  want to be in the middle of the chaos and values a quiet setting and nice views. This neighborhood is not for those who want everything in walking distance due to the hilltop location.\nThis unit features panoramic views from the large windows in both the bedroom and the open concept living/kitchen area. The kitchen features new quartz countertops, new stainless applainces (refigerator and electric stove) and a breakfast bar overlooking the bright living area. There is brand new LVP flooring throught the entire unit and the bathroom has been updated with a modern vanity, light fixutes and a new toilet. There is a large blacony on the front of the unit perfect for morning coffee that offers even better views all the way to the north bay!\nThis unit comes with parking for one car in the carport and there is coin-op (phone-op) laundry in the building. A cat is negotiable, but dogs will not be considered.\nThis is a rent controlled unit and the lease terms are 12 months. Owner pays water and garbage.\nLiving Area: 15'6 x 9'11\nBedroom: 12 x 10'10\nFeatures Include:\nStiking Views from Living and Bedroom\nNew LVP Flooring Throughout\nMultiple Closets\nBathroom Skylight\nNew Stainless Appliances\nParking Included in Carport\nLaundry in Building\nTop Floor (2 Story Building)\nPlease view the video tour below then text Joan at\nAmenities\nTop Floor\nUpdated Bathroom\nUpdated Kitchen\nParking Included\nLaundry in Building\nPrivate Patio\nBay Views\nNew Stainless Appliances\nBathroom Skylight\nNew LVP Flooring\nDetails\nBeds/Baths: 2BD/1.0BA\nRental Terms\nRent: $3,375.00\nApplication Fee: $42.00\nSecurity Deposit: $3,375.00\nPet Policy\nCats allowed\nDogs not allowed",
+  "tags": [
+   "2BR / 1Ba",
+   "rent period: monthly",
+   "rent period:",
+   "monthly",
+   "cats are OK - purrr",
+   "cats are OK - purrr",
+   "apartment",
+   "apartment",
+   "w/d in unit",
+   "w/d in unit",
+   "off-street parking",
+   "off-street parking",
+   "no smoking",
+   "no smoking"
+  ],
+  "photos": [],
+  "first_seen": "2026-12-06T10:29Z",
+  "pack": "p/38f2af48a1.json",
+  "photo_count": 6
  }
 }

@@ -3412,6 +3412,10 @@
    {
     "source": "Craigslist",
     "url": "https://www.craigslist.org/view/d/san-francisco-top-floor-full-flath-ww/kDQSipcsJQdbL7goWJWReH"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-open-sun-240pm-300pm-top/xiZtvfVo4PtpBdsoNMppBK"
    }
   ],
   "pack": "p/da3e4ec9f2.json",
@@ -3508,103 +3512,6 @@
   "first_seen": "2026-12-05T02:30Z",
   "pack": "p/f585ebe768.json",
   "photo_count": 18
- },
- "ceb9cc7a9b": {
-  "id": "ceb9cc7a9b",
-  "url": "https://www.craigslist.org/view/d/san-francisco-open-sun-130pm-200pm-in/aeXVTkyCbrdnRRiV6oaAbk",
-  "source": "Craigslist",
-  "run": "2026-12-05",
-  "where": "Richmond",
-  "tier": "core",
-  "price": 3495,
-  "beds": 2.0,
-  "baths": 1.0,
-  "sqft": null,
-  "title": "OPEN SUN 1:30pm-2:00pm In-Unit W/D, Great Location! (647 18th Ave)",
-  "address": "647 18th Avenue",
-  "maps": "https://www.google.com/maps/search/?api=1&query=37.775769,-122.476902",
-  "lat": 37.775769,
-  "lon": -122.476902,
-  "commute": "https://www.google.com/maps?saddr=37.775769%2C-122.476902&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/07/2026&time=9%3A45am",
-  "commute_to": "1650 65th St, Emeryville",
-  "arrive_by": "9:45am",
-  "posted": "2026-12-04",
-  "overall": 2,
-  "trip": {
-   "minutes": 78,
-   "leave": "7:39am",
-   "route": "bus 38R \u2192 BART Green-N \u2192 bus 36",
-   "transfers": 2
-  },
-  "drive": {
-   "minutes": 33,
-   "no_traffic": 31,
-   "miles": 14.3,
-   "leave": "9:12am"
-  },
-  "photo_score": 3,
-  "crime": {
-   "total": 16,
-   "burglary": 1,
-   "car_breakins": 5,
-   "other_theft": 5,
-   "vandalism": 2,
-   "car_theft": 2,
-   "robbery": 1,
-   "level": "low"
-  },
-  "crime_radius_m": 250,
-  "summary": "Ground-level unit at street level next to the garage, reached through a utility corridor, with low-feeling ceilings, laminate floors and windows at about eye level. The photos show a cluttered, occupied tenant space with only a glimpse of an oak-cabinet kitchen and no bathroom.",
-  "pros": "In-unit washer/dryer, cheap at $3,495, real windows in the living room, near Golden Gate Park.",
-  "cons": "Garden-level feel under the building, laminate floors, messy occupied photos, no bath or proper kitchen shots, no garage access or outdoor space.",
-  "scores": {
-   "light": 4,
-   "condition": 5,
-   "character": 3,
-   "kitchen": 5,
-   "bath": null
-  },
-  "red_flags": [
-   "basement or garden-level feel",
-   "vinyl or laminate floors"
-  ],
-  "washer_dryer": "in_unit",
-  "parking": "street",
-  "outdoor": "none",
-  "staged": "none",
-  "furniture_in_photos": true,
-  "email": null,
-  "furnished": false,
-  "outside": false,
-  "description": "2BR/1BA Apartment\n* $3,495/month annual lease\n* In-unit Washer/dryer\n* Double sink bathroom\n* Available: January 7th or sooner\nOPEN HOUSE: Sunday (12/6) 1:30pm-2:00pm\nADDRESS: 647 18th Avenue\nSpacious Central Richmond 2BR/1BA apartment. Unit is accessed at ground level from the street. Floors are mixed hardwood and laminate wood, except for bath and laundry area. The open living room and kitchen provides a sense of space while retaining the character of each room. Kitchen features gas stove, refrigerator and lots of storage space that will make organization a breeze. Enjoy the luxury of an in-unit washer and dryer.\nMaster bedroom is sunny and features a floor-to-ceiling window. The second, smaller bedroom, is adjacent to the living room. Spacious bath has a shower stall and features double sink.\nThe building is situated close to the Golden Gate Park. Both Clement Street and Geary Boulevard nearby which has all the shopping and dining opportunities. University of San Francisco is also within reach. Walk Score is 90. Transit Score is 69. Bike score is 87. Many public transportation options are close by, including the N, 5, 29, 31 and 38 bus lines.\nTenant pays a one-time broker's fee.\nEverest Mwamba\nDRE# 01717299\nKenney & Everest Real Estate\nDRE# 01984640\nshow contact info\noffice\nApply at: KenneyandEverest.com\nLeasing and Real Estate: Our Family Business for Over 100 Years.\nThis unit is a rental unit subject to the San Francisco Rent Ordinance, which limits evictions without just cause, and which states that any waiver by a tenant of their rights under the Rent Ordinance is void as contrary to public policy.",
-  "tags": [
-   "2BR / 1Ba",
-   "available jan 7, 2027",
-   "open house: sunday 2026-12-06",
-   "open house:",
-   "sunday 2026-12-06",
-   "rent period: monthly",
-   "rent period:",
-   "monthly",
-   "apartment",
-   "apartment",
-   "w/d in unit",
-   "w/d in unit",
-   "street parking",
-   "street parking",
-   "no smoking",
-   "no smoking"
-  ],
-  "photos": [],
-  "first_seen": "2026-12-04T20:31Z",
-  "also_on": [
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-in-unit-d-great-location/aeXVTkyCbrdnRRiV6oaAbk"
-   }
-  ],
-  "pack": "p/ceb9cc7a9b.json",
-  "photo_count": 22
  },
  "5bbf7da877": {
   "id": "5bbf7da877",
@@ -3999,5 +3906,106 @@
   "first_seen": "2026-12-06T10:29Z",
   "pack": "p/38f2af48a1.json",
   "photo_count": 6
+ },
+ "f83114e634": {
+  "id": "f83114e634",
+  "url": "https://www.craigslist.org/view/d/san-francisco-open-sun-130pm-200pm-in/saJGoELxriuJAu4h3tNGzK",
+  "source": "Craigslist",
+  "run": "2026-12-06",
+  "where": "Richmond",
+  "tier": "core",
+  "price": 3495,
+  "beds": 2.0,
+  "baths": 1.0,
+  "sqft": null,
+  "title": "OPEN SUN 1:30pm-2:00pm In-Unit W/D, Great Location! (647 18th Ave)",
+  "address": "647 18th Avenue",
+  "maps": "https://www.google.com/maps/search/?api=1&query=37.775769,-122.476902",
+  "lat": 37.775769,
+  "lon": -122.476902,
+  "commute": "https://www.google.com/maps?saddr=37.775769%2C-122.476902&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/07/2026&time=9%3A45am",
+  "commute_to": "1650 65th St, Emeryville",
+  "arrive_by": "9:45am",
+  "posted": "2026-12-06",
+  "overall": 3,
+  "trip": {
+   "minutes": 78,
+   "leave": "7:39am",
+   "route": "bus 38R \u2192 BART Green-N \u2192 bus 36",
+   "transfers": 2
+  },
+  "drive": {
+   "minutes": 33,
+   "no_traffic": 31,
+   "miles": 14.3,
+   "leave": "9:12am"
+  },
+  "photo_score": 4,
+  "crime": {
+   "total": 16,
+   "burglary": 1,
+   "car_breakins": 5,
+   "other_theft": 5,
+   "vandalism": 2,
+   "car_theft": 2,
+   "robbery": 1,
+   "level": "low"
+  },
+  "crime_radius_m": 250,
+  "summary": "Ground-level unit entered through a utility hallway beside the building's garage, with a low-ceilinged open living area, grey laminate floors, crown molding and a few mid-size street-facing windows. Photos show a tenant-occupied, cluttered space with a glimpse of an older oak-cabinet kitchen and no bath shots.",
+  "pros": "In-unit W/D, cheap at $3,495, Central Richmond near Clement and GGP, real windows and fresh-ish paint.",
+  "cons": "Garden-level in-law feel behind the garage, laminate floors, low ceilings, dated kitchen, street parking only, no outdoor space, long commute to Emeryville.",
+  "scores": {
+   "light": 5,
+   "condition": 5,
+   "character": 3,
+   "kitchen": 4,
+   "bath": null
+  },
+  "red_flags": [
+   "basement or garden-level feel",
+   "vinyl or laminate floors"
+  ],
+  "washer_dryer": "in_unit",
+  "parking": "street",
+  "outdoor": "unknown",
+  "staged": "none",
+  "furniture_in_photos": true,
+  "email": null,
+  "furnished": false,
+  "outside": false,
+  "description": "2BR/1BA Apartment\n* $3,495/month annual lease\n* In-unit Washer/dryer\n* Double sink bathroom\n* Available: January 7th or sooner\nOPEN HOUSE: Sunday (12/6) 1:30pm-2:00pm\nADDRESS: 647 18th Avenue\nSpacious Central Richmond 2BR/1BA apartment. Unit is accessed at ground level from the street. Floors are mixed hardwood and laminate wood, except for bath and laundry area. The open living room and kitchen provides a sense of space while retaining the character of each room. Kitchen features gas stove, refrigerator and lots of storage space that will make organization a breeze. Enjoy the luxury of an in-unit washer and dryer.\nMaster bedroom is sunny and features a floor-to-ceiling window. The second, smaller bedroom, is adjacent to the living room. Spacious bath has a shower stall and features double sink.\nThe building is situated close to the Golden Gate Park. Both Clement Street and Geary Boulevard nearby which has all the shopping and dining opportunities. University of San Francisco is also within reach. Walk Score is 90. Transit Score is 69. Bike score is 87. Many public transportation options are close by, including the N, 5, 29, 31 and 38 bus lines.\nTenant pays a one-time broker's fee.\nEverest Mwamba\nDRE# 01717299\nKenney & Everest Real Estate\nDRE# 01984640\nshow contact info\noffice\nApply at: KenneyandEverest.com\nLeasing and Real Estate: Our Family Business for Over 100 Years.\nThis unit is a rental unit subject to the San Francisco Rent Ordinance, which limits evictions without just cause, and which states that any waiver by a tenant of their rights under the Rent Ordinance is void as contrary to public policy.",
+  "tags": [
+   "2BR / 1Ba",
+   "available jan 7, 2027",
+   "open house: sunday 2026-12-06",
+   "open house:",
+   "sunday 2026-12-06",
+   "rent period: monthly",
+   "rent period:",
+   "monthly",
+   "apartment",
+   "apartment",
+   "w/d in unit",
+   "w/d in unit",
+   "street parking",
+   "street parking",
+   "no smoking",
+   "no smoking"
+  ],
+  "photos": [],
+  "first_seen": "2026-12-04T20:31Z",
+  "also_on": [
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-open-sun-130pm-200pm-in/aeXVTkyCbrdnRRiV6oaAbk"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-in-unit-d-great-location/aeXVTkyCbrdnRRiV6oaAbk"
+   }
+  ],
+  "pack": "p/f83114e634.json",
+  "photo_count": 22
  }
 }

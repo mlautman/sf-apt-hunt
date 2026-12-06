@@ -3219,6 +3219,10 @@
    {
     "source": "Craigslist",
     "url": "https://www.craigslist.org/view/d/san-francisco-open-sun-315pm-345pm/mszxJfkUDBnNLzvjG2UhiN"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-open-sun-315pm-345pm/d6wJS8U8T5a1EzPYnZusty"
    }
   ]
  },
@@ -3907,97 +3911,6 @@
   ],
   "pack": "p/44fa3d42ae.json",
   "photo_count": 21
- },
- "86c64fca88": {
-  "id": "86c64fca88",
-  "url": "https://www.craigslist.org/view/d/san-francisco-bright-2br-2ba-apartment/tGZGiiAFUmx8gtQZso3p9R",
-  "source": "Craigslist",
-  "run": "2026-12-06",
-  "where": "Sunset District",
-  "tier": "core",
-  "price": 3900,
-  "beds": 2.0,
-  "baths": 2.0,
-  "sqft": null,
-  "title": "Bright 2BR/2BA Apartment Near Ocean Beach \u2013 Hardwood Floors & Parking Availabl",
-  "address": "",
-  "maps": "https://www.google.com/maps/search/?api=1&query=37.7749,-122.4194",
-  "lat": 37.7749,
-  "lon": -122.4194,
-  "commute": "https://www.google.com/maps?saddr=37.7749%2C-122.4194&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/07/2026&time=9%3A45am",
-  "commute_to": "1650 65th St, Emeryville",
-  "arrive_by": "9:45am",
-  "posted": "2026-12-05",
-  "overall": 3,
-  "trip": {
-   "minutes": 45,
-   "leave": "8:34am",
-   "route": "Muni M \u2192 bus F \u2192 bus Shell/Pow",
-   "transfers": 2
-  },
-  "drive": {
-   "minutes": 17,
-   "no_traffic": 17,
-   "miles": 11.0,
-   "leave": "9:27am"
-  },
-  "photo_score": 3,
-  "crime": {
-   "total": 267,
-   "burglary": 31,
-   "car_breakins": 41,
-   "other_theft": 107,
-   "vandalism": 51,
-   "car_theft": 22,
-   "robbery": 15,
-   "level": "high"
-  },
-  "crime_radius_m": 250,
-  "summary": "Photos look like a grab bag from different properties: a beige laminate living room with a pool out the slider, a suburban ranch house with palm trees, an SF backyard cottage, and a freshly painted white unit with engineered wood and recessed lights. The renovated white rooms and updated kitchen are clean but plain, and none of it can be trusted to be the Moraga St unit.",
-  "pros": "Cheap at $3,900 for 2BR/2BA, tags claim in-unit w/d and attached garage, the renovated rooms in photos 3-5 look clean and bright.",
-  "cons": "Likely scam: photos clearly show different properties (pool, South Bay-style ranch house), the text contradicts itself (w/d in unit vs on property, pets OK vs no pets, attached garage vs paid parking), it asks for name and number, the price is well below market, and it is in the Outer Sunset with a long commute to Emeryville.",
-  "scores": {
-   "light": 6,
-   "condition": 6,
-   "character": 4,
-   "kitchen": 6,
-   "bath": null
-  },
-  "red_flags": [
-   "vinyl or laminate floors",
-   "fisheye or heavily edited photos"
-  ],
-  "washer_dryer": "unknown",
-  "parking": "garage",
-  "outdoor": "unknown",
-  "staged": "none",
-  "furniture_in_photos": false,
-  "email": null,
-  "furnished": false,
-  "outside": false,
-  "description": "Bright 2-Bedroom, 2-Bath Home Steps from the Beach in San Francisco's Sunset District\nProperty Address\nMoraga St | San Francisco, CA 94122\nAvailable: Now\nOffered By\nContact | For more information: Share your name and number so we can get back to you\nDescription\nThis bright 2-bedroom, 2-bathroom unit is located steps from the beach, Sunset Dunes, and Noriega St. It features newly polished wood floors, plenty of natural light, and plenty of closet and storage space within the unit. The location is near transportation and shopping, with a 5 to 10 minute drive to San Francisco State University, USF, UCSF, and Golden Gate Park.\nAdditional features include:\n* 2 bedrooms and 2 bathrooms\n* Newly polished wood floors\n* Plenty of natural light\n* Plenty of closet and storage space within the unit\n* Steps from the beach and Sunset Dunes\n* Near transportation and shopping\n* Washer and dryer on property\n* Parking available for an additional fee\n* 12-month lease\n* Non-smoking property\n* No pets\n$3,900 Rent\nContact | For more information: Share your name and number so we can get back to you\nAmenities\nNewly polished wood floors\nPlenty of natural light\nCloset and storage space\nWasher and dryer on property\nParking available (additional fee)\nDetails\nBeds/Baths: 2BD/2.0BA\nSquare Feet: 840\nRental Terms\nRent: $3,900.00\nAvailable: Now\nLease: 12 months\nPet Policy\nCats not allowed\nDogs not allowed\nSmoking Policy\nNon-smoking property",
-  "tags": [
-   "2BR / 2Ba",
-   "rent period: monthly",
-   "rent period:",
-   "monthly",
-   "cats are OK - purrr",
-   "cats are OK - purrr",
-   "apartment",
-   "apartment",
-   "dogs are OK - wooof",
-   "dogs are OK - wooof",
-   "w/d in unit",
-   "w/d in unit",
-   "attached garage",
-   "attached garage",
-   "no smoking",
-   "no smoking"
-  ],
-  "photos": [],
-  "first_seen": "2026-12-06T00:29Z",
-  "pack": "p/86c64fca88.json",
-  "photo_count": 6
  },
  "38f2af48a1": {
   "id": "38f2af48a1",

@@ -25,7 +25,7 @@ Feedback beats the defaults.
 - Dated or ugly interiors are a dealbreaker-level dislike (3 downvotes, round 2). Up to 2 points.
 - Single-family homes over condos/flats: likes a whole house with lots of light (2 upvotes, round 2).
 - Bright, open, larger rooms over plain older flats. (1 round)
-- Renovated, bright, newer-feeling units with garage/deck get upvotes even as flats/condos (round 3, 3 upvotes; round 4 another up). Medium-crime areas get downvoted (round 3).
+- Renovated, bright, newer-feeling units with garage/deck get upvotes even as flats/condos (round 3, 3 upvotes; round 4 another up; round 6 two more ups: Noe Valley cottage, modern Bernal 2br/2ba). Medium-crime areas get downvoted (round 3).
 - Not heavy traditional Victorian decor: dark wood, coffered ceilings. (1 round, one listing)
 
 ## Defaults
@@ -34,6 +34,9 @@ Feedback beats the defaults.
 - Furnished mid-term rentals: show only if they score high on the above, and say so.
 
 ## Feedback log
+### 2026-12-06, round 6 (review page votes)
+- Noe Valley 216 Fair Oaks $5,995 (br-ba-cottage-in-great): up, no note (stand-alone cottage, high crime).
+- Bernal Heights $5,490 (modern-2br-2ba-apt-with): up, no note.
 ### 2026-12-01, round 5 (review page votes)
 - Lower Pac Heights 851 Van Ness $6,000 (rare-story-lower-pac): now down. "scam" (reverses earlier up; he judges it a scam, not a taste dislike).
 ### 2026-11-30, round 4 (review page votes)

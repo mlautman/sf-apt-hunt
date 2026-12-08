@@ -2871,6 +2871,10 @@
    {
     "source": "Craigslist",
     "url": "https://www.craigslist.org/view/d/san-francisco-mission-dolores-heights/cVEuDaLdeMmGMde8oo3SM9"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-walk-to-dolores-park-from/eSHMqYQQNMXRT8rrJvh7Wv"
    }
   ],
   "pack": "p/36dc434850.json",
@@ -3923,5 +3927,99 @@
   "first_seen": "2026-12-08T18:30Z",
   "pack": "p/40f2fb8a00.json",
   "photo_count": 22
+ },
+ "9d66caf702": {
+  "id": "9d66caf702",
+  "url": "https://www.craigslist.org/view/d/san-francisco-walk-to-bart-mission/67ivJXrggE68YG7oCZmkm6",
+  "source": "Craigslist",
+  "run": "2026-12-08",
+  "where": "San Francisco",
+  "tier": "similar",
+  "price": 4495,
+  "beds": 2.0,
+  "baths": 1.0,
+  "sqft": 700,
+  "title": "WALK TO BART, MISSION, SHUTTLES FROM MISSION 2BD 1BA ~ W/D IN UNIT",
+  "address": "3201 23rd St near S. Van Ness",
+  "maps": "https://www.google.com/maps/search/?api=1&query=37.754,-122.4164",
+  "lat": 37.754,
+  "lon": -122.4164,
+  "commute": "https://www.google.com/maps?saddr=37.754%2C-122.4164&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/09/2026&time=9%3A45am",
+  "commute_to": "1650 65th St, Emeryville",
+  "arrive_by": "9:45am",
+  "posted": "2026-12-08",
+  "overall": 7,
+  "trip": {
+   "minutes": 53,
+   "leave": "8:34am",
+   "route": "BART Red-N \u2192 bus 36",
+   "transfers": 1
+  },
+  "drive": {
+   "minutes": 22,
+   "no_traffic": 22,
+   "miles": 11.3,
+   "leave": "9:22am"
+  },
+  "photo_score": 7,
+  "crime": {
+   "total": 162,
+   "burglary": 12,
+   "car_breakins": 15,
+   "other_theft": 72,
+   "vandalism": 23,
+   "car_theft": 21,
+   "robbery": 19,
+   "level": "high"
+  },
+  "crime_radius_m": 250,
+  "summary": "Bright top-floor Edwardian flat with sunny bay windows, inlaid hardwood floors and fresh white paint over original wainscot trim. The kitchen sits along one wall of the living room, and the remodeled bath has dark subway tile, so it feels clean and updated but small at 700 sq ft.",
+  "pros": "Lots of sun from the bay windows, real inlaid hardwood, remodeled kitchen and bath, in-unit W/D, walk to 24th St BART.",
+  "cons": "Small (700 sq ft) with a tiny second bedroom and a kitchen in the living room; no parking or outdoor space; corner of busy S. Van Ness in the Mission.",
+  "scores": {
+   "light": 8,
+   "condition": 8,
+   "character": 7,
+   "kitchen": 7,
+   "bath": 8
+  },
+  "red_flags": [
+   "busy street"
+  ],
+  "washer_dryer": "in_unit",
+  "parking": "street",
+  "outdoor": "unknown",
+  "staged": "none",
+  "furniture_in_photos": false,
+  "email": null,
+  "furnished": false,
+  "outside": false,
+  "description": "Applications accepted in advance to be first in line for this apartment ~ please inquire if interested in this option.\n~ 3201 23RD #302\n~ MISSION\n~ 2BD 1BA\n~ WALK TO 24TH & MISSION BART, MISSION/VALENCIA, SHUTTLE STOPS\n~ DISHWASHER\n~ W/D IN UNIT\n~ REMODELED KITCHEN AND BATHROOM WITH MODERN FIXTURES AND EFFICIENT APPLIANCES\n~ PET FRIENDLY\n~ HARDWOOD FLOORS\n~ WINDOW COVERINGS\n~ RENT CONTROLLED\n~ $4495\n~ GARAGE PARKING NOT AVAILABLE, STREET PARKING ONLY\nMORE INFORMATION ~ REQUEST A VIDEO PREVIEW ~ SCHEDULE A TOUR ~ APPLY IN ADVANCE ~ CALL KEALANI:\nshow contact info\nhttps://www.rentsfnow.com/apartments/rental/3201-23rd-street-302/\nLeasing Agent\nSuzy O\u2019Brien\nDRE #02115485\nhttps://www.rentsfnow.com/meet-our-agents/suzy-obrien/\nThis unit is a rental unit subject to the San Francisco Rent Ordinance, which limits evictions without just cause, and which states that any waiver by a tenant of their rights under the Rent Ordinance is void as contrary to public policy. We are an Equal Opportunity Housing Provider and follow all fair housing laws (U.S.\nHousing and Urban Development, www.hud.gov)",
+  "tags": [
+   "2BR / 1Ba",
+   "700ft 2",
+   "application fee details: $35 Application Fee",
+   "application fee details:",
+   "$35 Application Fee",
+   "rent period: monthly",
+   "rent period:",
+   "monthly",
+   "cats are OK - purrr",
+   "cats are OK - purrr",
+   "apartment",
+   "apartment",
+   "dogs are OK - wooof",
+   "dogs are OK - wooof",
+   "w/d in unit",
+   "w/d in unit",
+   "no parking",
+   "no parking",
+   "no smoking",
+   "no smoking"
+  ],
+  "photos": [],
+  "first_seen": "2026-12-08T22:29Z",
+  "pack": "p/9d66caf702.json",
+  "photo_count": 14
  }
 }

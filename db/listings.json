@@ -1382,87 +1382,6 @@
   "pack": "p/a34f9f30d2.json",
   "photo_count": 38
  },
- "401e8d686b": {
-  "id": "401e8d686b",
-  "url": "https://www.zillow.com/apartments/san-francisco-ca/the-fillmore-center/5XjVzy/",
-  "source": "Zillow",
-  "run": "2026-11-30",
-  "where": "San Francisco",
-  "tier": "similar",
-  "price": 6153,
-  "beds": 2.0,
-  "baths": null,
-  "sqft": null,
-  "title": "The Fillmore Center",
-  "address": "1475 Fillmore St, San Francisco, CA 94115",
-  "maps": "https://www.google.com/maps/search/?api=1&query=37.782693,-122.433222",
-  "lat": 37.782693,
-  "lon": -122.433222,
-  "commute": "https://www.google.com/maps?saddr=37.782693%2C-122.433222&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/01/2026&time=9%3A45am",
-  "commute_to": "1650 65th St, Emeryville",
-  "arrive_by": "9:45am",
-  "posted": null,
-  "overall": 5,
-  "trip": {
-   "error": "no trip found"
-  },
-  "drive": {
-   "minutes": 25,
-   "no_traffic": 23,
-   "miles": 12.1,
-   "leave": "9:20am"
-  },
-  "photo_score": 6,
-  "crime": {
-   "total": 231,
-   "burglary": 9,
-   "car_breakins": 31,
-   "other_theft": 117,
-   "vandalism": 36,
-   "car_theft": 25,
-   "robbery": 13,
-   "level": "high"
-  },
-  "crime_radius_m": 250,
-  "summary": "High-floor units in a 1990 tower with bay windows and wide city views. Clean modern finishes in a staged model unit, but generic big-complex feel with popcorn ceilings.",
-  "pros": "Bright bay windows with views, updated kitchen with quartz, garage parking and courtyards in the building.",
-  "cons": "No laundry mentioned anywhere, 1114-unit complex, vinyl plank floors, staged model photos may not be the unit offered.",
-  "scores": {
-   "light": 8,
-   "condition": 7,
-   "character": 4,
-   "kitchen": 7,
-   "bath": 6
-  },
-  "red_flags": [
-   "vinyl or laminate floors"
-  ],
-  "washer_dryer": "unknown",
-  "parking": "garage",
-  "outdoor": "shared",
-  "staged": "none",
-  "furniture_in_photos": true,
-  "email": null,
-  "furnished": false,
-  "outside": false,
-  "description": "You. Are. Here.\n\nWe are currently offering virtual, live video, and in-person tours of our apartment community. Call us today for more information!The Fillmore Center in San Francisco, California, has studio, one, two, and three-bedroom apartment homes located south of Pacific Heights and just west of Japantown. We are surrounded by a community so diverse it feels like a city within a city with its own unique blend of shops, cafes, and theaters. With San Francisco at your door, commutes aren't difficult. We provide a complimentary shuttle to the financial district and are located near public transportation. World-class shopping, restaurants, and entertainment options stretch out for miles and miles in all directions. When the day is done, you'll enjoy dazzling skyline views of the city and the fog rolling in at night. On our grounds, take pleasure in the tranquility of meticulously landscaped gardens, courtyards, waterfalls, grilling and picnic areas, and convenient access to the state-of-the-art Fitness SF. For your convenience and safety, our amenities include planned activities for residents, hi-speed Internet access, controlled access garage parking, and video intercom entry. Come by and see the Fillmore Center today and experience tranquility and convenience in the middle of our vibrant city. This unit is a rental unit subject to the San Francisco Rent Ordinance, which limits evictions without just cause, and states that any waiver by a tenant of their rights under the Rent Ordinance is void as contrary to public policy. Greystar California, Inc. dba Greystar Corp. License No. 1525765 Broker: Gerard S. Donohue License No. 01265072\n\nFloor plans are artist's rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Please see a representative for details.\n\nOutdoor common areas: Barbecue: Grilling And Social Kitchen Area\nOutdoor common areas: Playground: Outdoor Play Area\nServices & facilities: Pet Park\nParking: Street Parking\nUrban Water Oasis",
-  "tags": [
-   "1114 units",
-   "18 stories",
-   "built in 1990",
-   "parking: street parking"
-  ],
-  "photos": [],
-  "first_seen": "2026-11-28T06:07Z",
-  "also_on": [
-   {
-    "source": "Redfin",
-    "url": "https://www.redfin.com/CA/San-Francisco/The-Fillmore-Center/apartment/110054167"
-   }
-  ],
-  "pack": "p/401e8d686b.json",
-  "photo_count": 46
- },
  "b63b96614e": {
   "id": "b63b96614e",
   "url": "https://www.zillow.com/apartments/san-francisco-ca/2000-post/5XjRNn/",
@@ -4371,5 +4290,105 @@
   "first_seen": "2026-12-09T20:30Z",
   "pack": "p/0a522b434b.json",
   "photo_count": 15
+ },
+ "4237f66895": {
+  "id": "4237f66895",
+  "url": "https://www.craigslist.org/view/d/san-francisco-tmlp-15-mo-rare/6ooViAe5X9oLMNXk5reWbq",
+  "source": "Craigslist",
+  "run": "2026-12-09",
+  "where": "San Francisco",
+  "tier": "similar",
+  "price": 6200,
+  "beds": 2.0,
+  "baths": 2.0,
+  "sqft": 1110,
+  "title": "TMLP 15-mo. | Rare Opportunity: Spacious 2 BR/2 BA w/ Access to it all",
+  "address": "1475 Fillmore Street near OFarrell",
+  "maps": "https://www.google.com/maps/search/?api=1&query=37.78317,-122.432681",
+  "lat": 37.78317,
+  "lon": -122.432681,
+  "commute": "https://www.google.com/maps?saddr=37.78317%2C-122.432681&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/10/2026&time=9%3A45am",
+  "commute_to": "1650 65th St, Emeryville",
+  "arrive_by": "9:45am",
+  "posted": "2026-12-09",
+  "overall": 5,
+  "trip": {
+   "minutes": 56,
+   "leave": "8:31am",
+   "route": "bus 38R \u2192 BART Red-N \u2192 bus 36",
+   "transfers": 2
+  },
+  "drive": {
+   "minutes": 25,
+   "no_traffic": 23,
+   "miles": 12.2,
+   "leave": "9:19am"
+  },
+  "photo_score": 6,
+  "crime": {
+   "total": 242,
+   "burglary": 14,
+   "car_breakins": 35,
+   "other_theft": 121,
+   "vandalism": 31,
+   "car_theft": 25,
+   "robbery": 16,
+   "level": "high"
+  },
+  "crime_radius_m": 250,
+  "summary": "Upper-floor unit in the Fillmore Center high-rise complex with a bright bay-window living room and city views, professionally staged with real furniture. Finishes are clean and recent but generic corporate-rental: vinyl plank floors, tub/shower combos with curtains, and no period character.",
+  "pros": "Bright bay windows with views, in-unit W/D, attached garage, 2BR/2BA at 1110 sq ft, pets OK.",
+  "cons": "Generic big-complex feel with vinyl floors, no kitchen photo, no private outdoor space, Western Addition near Fillmore/O'Farrell has elevated property crime, $6,200 on a 15-month lease.",
+  "scores": {
+   "light": 8,
+   "condition": 7,
+   "character": 3,
+   "kitchen": null,
+   "bath": 6
+  },
+  "red_flags": [
+   "vinyl or laminate floors"
+  ],
+  "washer_dryer": "in_unit",
+  "parking": "garage",
+  "outdoor": "none",
+  "staged": "none",
+  "furniture_in_photos": true,
+  "email": null,
+  "furnished": false,
+  "outside": false,
+  "description": "Need more space without sacrificing location?\nOur popular Valley 2BR floor plan delivers the room you need in one of San Francisco's most desirable neighborhoods.\n\u2728 Apartment Features: \u2022 Spacious two-bedroom layout\n\u2022 Bright living room with oversized windows\n\u2022 Modern kitchen and dining space\n\u2022 Plenty of closet and storage space\n\u2022 Select homes with city or courtyard views\n\u2728 Community Features: \u2022 Fitness center \u2022 Package lockers \u2022 Professional onsite team \u2022 Pet-friendly* \u2022 Controlled-access community\n\ud83d\udccd Walk to Japantown, local restaurants, shopping, and neighborhood parks. Easy access to downtown, public transportation, and major employers.\nThe Fillmore Center combines convenience, comfort, and neighborhood charm in the center of San Francisco.\n\ud83d\udcde Call today to check pricing and availability and schedule your personal tour.\nThe Fillmore Center Apartments\nWhere San Francisco comes together.",
+  "tags": [
+   "2BR / 2Ba",
+   "1110ft 2",
+   "available dec 12",
+   "rent period: monthly",
+   "rent period:",
+   "monthly",
+   "cats are OK - purrr",
+   "cats are OK - purrr",
+   "apartment",
+   "apartment",
+   "dogs are OK - wooof",
+   "dogs are OK - wooof",
+   "w/d in unit",
+   "w/d in unit",
+   "attached garage",
+   "attached garage"
+  ],
+  "photos": [],
+  "first_seen": "2026-11-28T06:07Z",
+  "also_on": [
+   {
+    "source": "Zillow",
+    "url": "https://www.zillow.com/apartments/san-francisco-ca/the-fillmore-center/5XjVzy/"
+   },
+   {
+    "source": "Redfin",
+    "url": "https://www.redfin.com/CA/San-Francisco/The-Fillmore-Center/apartment/110054167"
+   }
+  ],
+  "pack": "p/4237f66895.json",
+  "photo_count": 9
  }
 }

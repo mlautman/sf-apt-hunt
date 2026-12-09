@@ -21,6 +21,8 @@ Feedback beats the defaults.
 - Commute to work in Emeryville, arriving by 9:45am on weekdays. "I put a high premium on a
   shorter commute." Commute minutes weigh heavily once the build computes them.
 
+- No high-crime areas, and no Mission or Van Ness: "No high crime areas. No mission no van ness" (round 7).
+
 ## Leanings (from reactions)
 - Dated or ugly interiors are a dealbreaker-level dislike (3 downvotes, round 2). Up to 2 points.
 - Single-family homes over condos/flats: likes a whole house with lots of light (2 upvotes, round 2).
@@ -34,6 +36,10 @@ Feedback beats the defaults.
 - Furnished mid-term rentals: show only if they score high on the above, and say so.
 
 ## Feedback log
+### 2026-12-09, round 7 (review page votes)
+- Noe Valley $4,595 (gorgeous-updated-noe): up, no note.
+- Mission 3201 23rd St $4,495 (walk-to-bart-mission): down, no note (high crime, Mission).
+- $4,995 top-floor light flat (beautiful-top-floor-light, Mission/Van Ness area): down. "No high crime areas. No mission no van ness"
 ### 2026-12-06, round 6 (review page votes)
 - Noe Valley 216 Fair Oaks $5,995 (br-ba-cottage-in-great): up, no note (stand-alone cottage, high crime).
 - Bernal Heights $5,490 (modern-2br-2ba-apt-with): up, no note.

@@ -168,7 +168,13 @@
   "photos": [],
   "first_seen": "2026-11-27T23:00Z",
   "pack": "p/d554a96bb0.json",
-  "photo_count": 10
+  "photo_count": 10,
+  "also_on": [
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-modern-2br-2ba-apt-with/rch5y4gmATHPPGUoFXn2xF"
+   }
+  ]
  },
  "9522d4e78a": {
   "id": "9522d4e78a",
@@ -4275,5 +4281,95 @@
   "first_seen": "2026-12-09T18:30Z",
   "pack": "p/03bfb6829d.json",
   "photo_count": 22
+ },
+ "0a522b434b": {
+  "id": "0a522b434b",
+  "url": "https://www.craigslist.org/view/d/san-francisco-beautifully-upgraded/8j6JUevz5dzmpUb7u2YfFS",
+  "source": "Craigslist",
+  "run": "2026-12-09",
+  "where": "San Francisco",
+  "tier": "similar",
+  "price": 5530,
+  "beds": 2.0,
+  "baths": 1.0,
+  "sqft": 700,
+  "title": "Beautifully Upgraded 2-Bedroom for the New Year!",
+  "address": "3201 Washington",
+  "maps": "https://www.google.com/maps/search/?api=1&query=37.790119,-122.445934",
+  "lat": 37.790119,
+  "lon": -122.445934,
+  "commute": "https://www.google.com/maps?saddr=37.790119%2C-122.445934&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/10/2026&time=9%3A45am",
+  "commute_to": "1650 65th St, Emeryville",
+  "arrive_by": "9:45am",
+  "posted": "2026-12-09",
+  "overall": 5,
+  "trip": {
+   "minutes": 71,
+   "leave": "8:16am",
+   "route": "bus 1 \u2192 bus 38R \u2192 BART Red-N \u2192 bus 36",
+   "transfers": 3
+  },
+  "drive": {
+   "minutes": 31,
+   "no_traffic": 27,
+   "miles": 13.4,
+   "leave": "9:14am"
+  },
+  "photo_score": 5,
+  "crime": {
+   "total": 47,
+   "burglary": 17,
+   "car_breakins": 4,
+   "other_theft": 15,
+   "vandalism": 7,
+   "car_theft": 4,
+   "level": "low"
+  },
+  "crime_radius_m": 250,
+  "summary": "Updated unit in a 1920s Presidio Heights apartment building: white shaker kitchen with black granite and stainless appliances, and plain beige bedrooms with vinyl plank floors and double-hung windows. Clean and bright enough, but small (700 sq ft) and generic, with a grand lobby that has more character than the unit.",
+  "pros": "Quiet, low-crime Presidio Heights location with an updated kitchen and good windows.",
+  "cons": "The listing says laundry in the building (in-unit W/D and decks are 'select units' only). Also vinyl floors, no bath photo, street parking, and a long commute to Emeryville.",
+  "scores": {
+   "light": 7,
+   "condition": 7,
+   "character": 5,
+   "kitchen": 7,
+   "bath": null
+  },
+  "red_flags": [
+   "vinyl or laminate floors",
+   "fisheye or heavily edited photos"
+  ],
+  "washer_dryer": "shared",
+  "parking": "street",
+  "outdoor": "unknown",
+  "staged": "none",
+  "furniture_in_photos": true,
+  "email": null,
+  "furnished": false,
+  "outside": false,
+  "description": "3201 Washington Street invites you to start your new San Francisco lifestyle. Find yourself embracing an apartment community that is full of endless opportunities for entertainment, and relaxation. Our apartments for rent in San Francisco, give you the perfect combination of comfort at home, and convenience to be out on the town. Here you\u2019ll find stunning features and a spectacular location in the heart of Presidio Heights. Dive into life at a location that is nestled near all of the top local attractions. Our San Francisco apartments for rent will bring you the beauty of nearby scenery, and the convenience of your local neighborhood. Come enjoy the benefits of city life, combined with the rewards of serene apartment living.\nAn affluent neighborhood in northern San Francisco, Presidio Heights offers family-friendly living with luxury apartments and classic urban townhomes for rent. This upscale neighborhood borders Presidio, a 1,500-acre park that\u2019s a major outdoor recreation hub for the city of San Francisco. Discover forests, miles of trails, a golf course, and gorgeous scenic overlooks of the San Francisco Bay.\nAt the park, visit the grassy Crissy Field with views of the Golden Gate Bridge, enjoy the sandy banks of Baker Beach, admire historic homes, explore the Walt Disney Family Museum, see a show at the Palace of Fine Arts Theatre, and visit the historic Fort Point.\nPublic and private schools are available in the area, and the neighborhood is located just north of the University of California San Francisco Laurel Heights campus. Residents have access to public transit through local bus stations and enjoy both walkable and bike-friendly streets.\nMake 3201 Washington Street in San Francisco, CA your home, and join our community today.\nCall Now:\nshow contact info\nFeatures\n-Private Entrance\n-Large Walk-In Closets*\n-Elegant Wood Cabinets*\n-Stainless Steel Appliances\n-Full Size In-Unit Washers & Dryers*\n-Dishwasher\n-Disposal\n-Gorgeous Granite Countertops & Breakfast Bar*\n-Large Private Decks*\n-Hardwood Floors\n-Furnishing Options Available\n*Only in Select Units\nCommunity Features\n-Great Neighborhood\n-Professional Management\n-Online Rental Payment\n-Controlled Access\nOffice Hours\nMonday \u2013 Sunday:\n(9:00 am \u2013 6:00 pm) Property Management\nLeasing Office\nThe Pinnacle at Nob Hill\n899 Pine St., San Francisco, CA 94108\nCommunity Address-\n3201 Washington Street\nSan Francisco, CA 94115",
+  "tags": [
+   "2BR / 1Ba",
+   "700ft 2",
+   "available jan 4, 2027",
+   "rent period: monthly",
+   "rent period:",
+   "monthly",
+   "cats are OK - purrr",
+   "cats are OK - purrr",
+   "apartment",
+   "apartment",
+   "laundry in bldg",
+   "laundry in bldg",
+   "street parking",
+   "street parking",
+   "no smoking",
+   "no smoking"
+  ],
+  "photos": [],
+  "first_seen": "2026-12-09T20:30Z",
+  "pack": "p/0a522b434b.json",
+  "photo_count": 15
  }
 }

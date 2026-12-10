@@ -2939,96 +2939,6 @@
   "pack": "p/9ed32c82bd.json",
   "photo_count": 20
  },
- "c006dff431": {
-  "id": "c006dff431",
-  "url": "https://www.craigslist.org/view/d/san-francisco-1395-golden-gatesteiner/aabaByGmCKSx6hvJiXMT6N",
-  "source": "Craigslist",
-  "run": "2026-12-08",
-  "where": "San Francisco",
-  "tier": "similar",
-  "price": 6300,
-  "beds": 2.0,
-  "baths": 1.0,
-  "sqft": 893,
-  "title": "1395 Golden Gate@Steiner/W+D In Unit/Parking/Nr. Alamo Sq. Park+Shops",
-  "address": "1395 Golden Gate Ave. near Steiner",
-  "maps": "https://www.google.com/maps/search/?api=1&query=37.779364,-122.433529",
-  "lat": 37.779364,
-  "lon": -122.433529,
-  "commute": "https://www.google.com/maps?saddr=37.779364%2C-122.433529&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/09/2026&time=9%3A45am",
-  "commute_to": "1650 65th St, Emeryville",
-  "arrive_by": "9:45am",
-  "posted": "2026-12-07",
-  "overall": 4,
-  "trip": {
-   "minutes": 62,
-   "leave": "8:25am",
-   "route": "bus 22 \u2192 Muni L \u2192 BART Red-N \u2192 bus 36",
-   "transfers": 3
-  },
-  "drive": {
-   "minutes": 24,
-   "no_traffic": 22,
-   "miles": 11.5,
-   "leave": "9:20am"
-  },
-  "photo_score": 5,
-  "crime": {
-   "total": 110,
-   "burglary": 14,
-   "car_breakins": 7,
-   "other_theft": 53,
-   "vandalism": 18,
-   "car_theft": 13,
-   "robbery": 5,
-   "level": "high"
-  },
-  "crime_radius_m": 250,
-  "summary": "Ground-floor unit (#105) in an older Western Addition apartment building, freshly painted white with new laminate/vinyl plank floors, a sleek white quartz kitchen and a simple updated bath. Front rooms get decent sun but the rooms are plain and modest, with radiators and side windows facing neighboring walls.",
-  "pros": "Updated kitchen and bath, stacked W/D in unit, rent controlled, garage parking available.",
-  "cons": "$6,300 for 893 sq ft with plank-vinyl floors, no outdoor space, parking $350/mo and not guaranteed, first floor on busy Golden Gate Ave.",
-  "scores": {
-   "light": 7,
-   "condition": 7,
-   "character": 4,
-   "kitchen": 7,
-   "bath": 7
-  },
-  "red_flags": [
-   "vinyl or laminate floors",
-   "busy street"
-  ],
-  "washer_dryer": "in_unit",
-  "parking": "garage",
-  "outdoor": "unknown",
-  "staged": "none",
-  "furniture_in_photos": false,
-  "email": null,
-  "furnished": false,
-  "outside": false,
-  "description": "Text me for fastest response:\nshow contact info\nDetails\n- Building: 1395 Golden Gate Ave. #105\n- Neighborhood:\n- Rent Controlled\n- 12 Month Lease\n- $1,000 deposit with approved credit\n-Ask about our other listings\nVIRTUAL TOUR: https://my.matterport.com/show/?m=sFoTe9KGBL5\n*** PARKING: $350/month MOTORCYCLE: $125 ***\nAmenities\n* Cable Ready\n* Efficient Appliances\n* Range\n* Refrigerator\n* Washer/Dryer: In Unit\n* Window Covering\n* Dishwasher\nCheck out the website for more units:\nhttps://www.brickandtimber.com/\nContact me directly to view any of our available units!\nThis unit is a rental unit subject to the San Francisco Rent Ordinance, which limits evictions without just cause, and which states that any waiver by a tenant of their rights under the Rent Ordinance is void as contrary to public policy.\nBrick+Timber\nKyla Karch\nBRE 01436033\n*Please note that while we strive to accommodate parking needs, parking spaces are limited and offered on a first-come, first-served basis. As such, parking within the complex cannot be guaranteed. Alternative parking options may be available at a nearby location. We encourage prospective residents to consider this prior to making their leasing decisions.",
-  "tags": [
-   "2BR / 1Ba",
-   "893ft 2",
-   "rent period: monthly",
-   "rent period:",
-   "monthly",
-   "cats are OK - purrr",
-   "cats are OK - purrr",
-   "apartment",
-   "apartment",
-   "dogs are OK - wooof",
-   "dogs are OK - wooof",
-   "w/d in unit",
-   "w/d in unit",
-   "off-street parking",
-   "off-street parking"
-  ],
-  "photos": [],
-  "first_seen": "2026-12-08T06:29Z",
-  "pack": "p/c006dff431.json",
-  "photo_count": 9
- },
  "f8ca20da42": {
   "id": "f8ca20da42",
   "url": "https://www.craigslist.org/view/d/san-francisco-updated-2br-1ba-laundry/2thxbfHEDMX4BoX5wDhqfu",
@@ -4187,132 +4097,6 @@
   "pack": "p/4237f66895.json",
   "photo_count": 9
  },
- "4f07b1fbd4": {
-  "id": "4f07b1fbd4",
-  "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/gBpJNpRKnrTJ7CxfQgkBY2",
-  "source": "Craigslist",
-  "run": "2026-12-10",
-  "where": "Cole Valley",
-  "tier": "core",
-  "price": 6300,
-  "beds": 2.0,
-  "baths": 2.0,
-  "sqft": null,
-  "title": "Very Spacious Bright 2BR/2BA Laundry In Unit Close To Buena Vista Park",
-  "address": "1040 Ashbury",
-  "maps": "https://www.google.com/maps/search/?api=1&query=37.763992,-122.44625",
-  "lat": 37.763992,
-  "lon": -122.44625,
-  "commute": "https://www.google.com/maps?saddr=37.763992%2C-122.44625&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/11/2026&time=9%3A45am",
-  "commute_to": "1650 65th St, Emeryville",
-  "arrive_by": "9:45am",
-  "posted": "2026-12-09",
-  "overall": 8,
-  "trip": {
-   "minutes": 61,
-   "leave": "8:26am",
-   "route": "bus 37 \u2192 Muni L \u2192 BART Red-N \u2192 bus 36",
-   "transfers": 3
-  },
-  "drive": {
-   "minutes": 27,
-   "no_traffic": 25,
-   "miles": 12.8,
-   "leave": "9:18am"
-  },
-  "photo_score": 7,
-  "crime": {
-   "total": 46,
-   "burglary": 10,
-   "other_theft": 12,
-   "car_breakins": 14,
-   "vandalism": 4,
-   "car_theft": 6,
-   "level": "low"
-  },
-  "crime_radius_m": 250,
-  "summary": "Bright mid-century 2BR/2BA at 1040 Ashbury #1 with big view windows, white-brick fireplace and refinished oak hardwood, newly redone white shaker kitchen with marble hex backsplash. Simple and clean rather than characterful; the bathroom is basic white with marble hex floor and the rear bedrooms are shadier.",
-  "pros": "Lots of light and big view windows, real hardwood, updated kitchen with in-unit washer-dryer combo, 2 full baths, pet-friendly, rent-controlled.",
-  "cons": "Same unit Mike rated 'nice' (round 1) then 'mid, it could be fine, but' (round 2), now relisted $400 lower at $6,300; no parking or outdoor space, compact combo washer in kitchen, plain bath, Ashbury Heights/Haight-adjacent area where he flagged medium crime. Price is at market, Matterport-style photos are real, no scam signs.",
-  "scores": {
-   "light": 8,
-   "condition": 7,
-   "character": 6,
-   "kitchen": 7,
-   "bath": 6
-  },
-  "red_flags": [],
-  "washer_dryer": "in_unit",
-  "parking": "none",
-  "outdoor": "none",
-  "staged": "none",
-  "furniture_in_photos": false,
-  "email": null,
-  "furnished": false,
-  "outside": false,
-  "description": "1040 Ashbury St #1, San Francisco, CA 94117\nFor the fastest response, text Pieter at\nshow contact info\ntoday to schedule an in-person tour!\n- Reduced $1,000 security deposit with approved credit\nTake a virtual tour: https://my.matterport.com/show/?m=tYihex59NGz\nUnit 1 Features:\n- 2 bedroom 2 bathroom unit\n- Laundry in unit\n- Hard wood floors, no carpet\n- Plenty of cabinet space in the kitchen\nClose to Buena Vista Park\nAdditional Information\n- 12-month lease term, then month-to-month\n- Rent-controlled building\n- Provided unfurnished\n- Pet-friendly, up to 70 Lbs per pet ask about our aggressive breed list for dogs: pet rent for a 25$/cat and 50$/dog\n- Utilities are not included in the monthly rent\n*square footage is estimated*\nFollow our Instagram: @brickandtimber for similar listings.\nContact:\nPieter Vos, DRE# 02213247\nAgent Phone:\nshow contact info\nFor inquiries, you may also call our office at\nshow contact info\nBrick + Timber, Inc\nwww.rentbt.com",
-  "tags": [
-   "2BR / 2Ba",
-   "available now",
-   "rent period: monthly",
-   "rent period:",
-   "monthly",
-   "cats are OK - purrr",
-   "cats are OK - purrr",
-   "apartment",
-   "apartment",
-   "dogs are OK - wooof",
-   "dogs are OK - wooof",
-   "w/d in unit",
-   "w/d in unit",
-   "no parking",
-   "no parking",
-   "no smoking",
-   "no smoking"
-  ],
-  "photos": [],
-  "first_seen": "2026-11-28T20:30Z",
-  "also_on": [
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/sUSbR8Nh7nx3UbqPfGj7vn"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/qzTpej1L2R5uiwycUcN12Q"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-1040-ashburydowney-2ba-wd/mZea4AmGt22itbT6m7vGMg"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/7rjHszyYqoL27BLRJMT4y7"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/4Sc2zodkNhwkQHmp34HhYf"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/pTE7sTKd9oNKtpjJp9NgtA"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/tNusa9RvQLbchnDjS1w73L"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-1040-ashbury-gorgeous-2x2/qFDLTka8zSv9KpkQN5x7pU"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-1040-ashburydowney-2ba-wd/3TXfBs7YVrJdnJExcdGTLp"
-   }
-  ],
-  "pack": "p/4f07b1fbd4.json",
-  "photo_count": 23
- },
  "4d0d064bc3": {
   "id": "4d0d064bc3",
   "url": "https://www.craigslist.org/view/d/san-francisco-open-thu-615pm-645pm-in/rjDqGzqLX4cyZHtzEDPu6F",
@@ -4409,5 +4193,233 @@
   ],
   "pack": "p/4d0d064bc3.json",
   "photo_count": 22
+ },
+ "ed75b292cc": {
+  "id": "ed75b292cc",
+  "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/oDFA5WYDbKB6U1bv2dHyUC",
+  "source": "Craigslist",
+  "run": "2026-12-10",
+  "where": "Cole Valley",
+  "tier": "core",
+  "price": 6300,
+  "beds": 2.0,
+  "baths": 2.0,
+  "sqft": null,
+  "title": "Very Spacious Bright 2BR/2BA Laundry In Unit Close To Buena Vista Park",
+  "address": "1040 Ashbury",
+  "maps": "https://www.google.com/maps/search/?api=1&query=37.763992,-122.44625",
+  "lat": 37.763992,
+  "lon": -122.44625,
+  "commute": "https://www.google.com/maps?saddr=37.763992%2C-122.44625&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/11/2026&time=9%3A45am",
+  "commute_to": "1650 65th St, Emeryville",
+  "arrive_by": "9:45am",
+  "posted": "2026-12-09",
+  "overall": 8,
+  "trip": {
+   "minutes": 61,
+   "leave": "8:26am",
+   "route": "bus 37 \u2192 Muni L \u2192 BART Red-N \u2192 bus 36",
+   "transfers": 3
+  },
+  "drive": {
+   "minutes": 27,
+   "no_traffic": 25,
+   "miles": 12.8,
+   "leave": "9:18am"
+  },
+  "photo_score": 7,
+  "crime": {
+   "total": 46,
+   "burglary": 10,
+   "other_theft": 12,
+   "car_breakins": 14,
+   "vandalism": 4,
+   "car_theft": 6,
+   "level": "low"
+  },
+  "crime_radius_m": 250,
+  "summary": "Bright, freshly refreshed mid-century 2BR/2BA at 1040 Ashbury with big view windows, a white-brick fireplace and refinished oak floors throughout. Clean white Shaker kitchen with hex-marble backsplash, gas range and a washer/dryer combo, plus simply updated baths.",
+  "pros": "Big bright living room with views, real hardwood, renovated kitchen, in-unit laundry, 2 full baths.",
+  "cons": "No parking or outdoor space; plain boxy mid-century rooms, back bedrooms face a hillside; Mike called this unit 'mid, it could be fine' in round 2.",
+  "scores": {
+   "light": 8,
+   "condition": 8,
+   "character": 6,
+   "kitchen": 8,
+   "bath": 7
+  },
+  "red_flags": [],
+  "washer_dryer": "in_unit",
+  "parking": "none",
+  "outdoor": "none",
+  "staged": "none",
+  "furniture_in_photos": false,
+  "email": null,
+  "furnished": false,
+  "outside": false,
+  "description": "1040 Ashbury St #1, San Francisco, CA 94117\nFor the fastest response, text Pieter at\nshow contact info\ntoday to schedule an in-person tour!\n- Reduced $1,000 security deposit with approved credit\nTake a virtual tour: https://my.matterport.com/show/?m=tYihex59NGz\nUnit 1 Features:\n- 2 bedroom 2 bathroom unit\n- Laundry in unit\n- Hard wood floors, no carpet\n- Plenty of cabinet space in the kitchen\nClose to Buena Vista Park\nAdditional Information\n- 12-month lease term, then month-to-month\n- Rent-controlled building\n- Provided unfurnished\n- Pet-friendly, up to 70 Lbs per pet ask about our aggressive breed list for dogs: pet rent for a 25$/cat and 50$/dog\n- Utilities are not included in the monthly rent\n*square footage is estimated*\nFollow our Instagram: @brickandtimber for similar listings.\nContact:\nPieter Vos, DRE# 02213247\nAgent Phone:\nshow contact info\nFor inquiries, you may also call our office at\nshow contact info\nBrick + Timber, Inc\nwww.rentbt.com",
+  "tags": [
+   "2BR / 2Ba",
+   "available now",
+   "rent period: monthly",
+   "rent period:",
+   "monthly",
+   "cats are OK - purrr",
+   "cats are OK - purrr",
+   "apartment",
+   "apartment",
+   "dogs are OK - wooof",
+   "dogs are OK - wooof",
+   "w/d in unit",
+   "w/d in unit",
+   "no parking",
+   "no parking",
+   "no smoking",
+   "no smoking"
+  ],
+  "photos": [],
+  "first_seen": "2026-11-28T20:30Z",
+  "also_on": [
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/gBpJNpRKnrTJ7CxfQgkBY2"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/sUSbR8Nh7nx3UbqPfGj7vn"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/qzTpej1L2R5uiwycUcN12Q"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-1040-ashburydowney-2ba-wd/mZea4AmGt22itbT6m7vGMg"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/7rjHszyYqoL27BLRJMT4y7"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/4Sc2zodkNhwkQHmp34HhYf"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/pTE7sTKd9oNKtpjJp9NgtA"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/tNusa9RvQLbchnDjS1w73L"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-1040-ashbury-gorgeous-2x2/qFDLTka8zSv9KpkQN5x7pU"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-1040-ashburydowney-2ba-wd/3TXfBs7YVrJdnJExcdGTLp"
+   }
+  ],
+  "pack": "p/ed75b292cc.json",
+  "photo_count": 23
+ },
+ "f17ca49ba3": {
+  "id": "f17ca49ba3",
+  "url": "https://www.craigslist.org/view/d/san-francisco-new-renovation-updated/ci6cfsPbk9HpndSCpEefqX",
+  "source": "Craigslist",
+  "run": "2026-12-10",
+  "where": "San Francisco",
+  "tier": "core",
+  "price": 6300,
+  "beds": 2.0,
+  "baths": 1.0,
+  "sqft": 841,
+  "title": "New Renovation Updated 2BR/1BA Laundry In Unit Close To Alamo Square",
+  "address": "1395 Golden Gate",
+  "maps": "https://www.google.com/maps/search/?api=1&query=37.779364,-122.433529",
+  "lat": 37.779364,
+  "lon": -122.433529,
+  "commute": "https://www.google.com/maps?saddr=37.779364%2C-122.433529&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/11/2026&time=9%3A45am",
+  "commute_to": "1650 65th St, Emeryville",
+  "arrive_by": "9:45am",
+  "posted": "2026-12-09",
+  "overall": 5,
+  "trip": {
+   "minutes": 62,
+   "leave": "8:25am",
+   "route": "bus 22 \u2192 Muni L \u2192 BART Red-N \u2192 bus 36",
+   "transfers": 3
+  },
+  "drive": {
+   "minutes": 23,
+   "no_traffic": 21,
+   "miles": 12.0,
+   "leave": "9:22am"
+  },
+  "photo_score": 6,
+  "crime": {
+   "total": 110,
+   "burglary": 14,
+   "car_breakins": 7,
+   "other_theft": 53,
+   "vandalism": 18,
+   "car_theft": 13,
+   "robbery": 5,
+   "level": "high"
+  },
+  "crime_radius_m": 250,
+  "summary": "Newly renovated 2BR/1BA in a prewar building at 1395 Golden Gate #105 near Alamo Square, with crown molding, radiators, French doors and sunny corner windows. Sleek flat-panel white kitchen with quartz counters and a fresh bath, but floors are new vinyl plank and some windows look onto a light well or neighboring towers.",
+  "pros": "Crisp full renovation, modern quartz kitchen, sunny living room, in-unit laundry.",
+  "cons": "Vinyl plank floors, low-floor unit facing apartment towers and a light well, one bath, no parking or outdoor space at $6,300.",
+  "scores": {
+   "light": 7,
+   "condition": 8,
+   "character": 5,
+   "kitchen": 8,
+   "bath": 7
+  },
+  "red_flags": [
+   "vinyl or laminate floors"
+  ],
+  "washer_dryer": "in_unit",
+  "parking": "none",
+  "outdoor": "none",
+  "staged": "none",
+  "furniture_in_photos": false,
+  "email": null,
+  "furnished": false,
+  "outside": false,
+  "description": "1395 Golden Gate - 105, San Francisco, CA 94117\nFor the fastest response, text Pieter at\nshow contact info\ntoday to schedule an in-person tour! Please include the address in your message.\nSPECIAL OFFERS:\n- Reduced $1,000 security deposit with approved credit\nTake a virtual tour: https://my.matterport.com/show/?m=sFoTe9KGBL5\nAbout Unit 105:\n- Updated 2 bedroom unit\n- Laundry in unit\nAdditional Information\n- 12-month lease term, then month-to-month\n- Rent-controlled building\n- Provided unfurnished\n- Pet-friendly, up to 70 Lbs per pet ask about our aggressive breed list for dogs: pet rent for a 25$/cat and 50$/dog\n- Utilities are not included in the monthly rent\n*square footage is estimated*\nFollow our Instagram: @brickandtimber for similar listings.\nContact:\nPieter Vos, DRE# 02213247\nAgent Phone:\nshow contact info\nFor inquiries, you may also call our office at\nshow contact info\nBrick + Timber, Inc\nwww.rentbt.com",
+  "tags": [
+   "2BR / 1Ba",
+   "841ft 2",
+   "available now",
+   "rent period: monthly",
+   "rent period:",
+   "monthly",
+   "cats are OK - purrr",
+   "cats are OK - purrr",
+   "apartment",
+   "apartment",
+   "dogs are OK - wooof",
+   "dogs are OK - wooof",
+   "w/d in unit",
+   "w/d in unit",
+   "no parking",
+   "no parking",
+   "no smoking",
+   "no smoking"
+  ],
+  "photos": [],
+  "first_seen": "2026-12-08T06:29Z",
+  "also_on": [
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-1395-golden-gatesteiner/aabaByGmCKSx6hvJiXMT6N"
+   }
+  ],
+  "pack": "p/f17ca49ba3.json",
+  "photo_count": 7
  }
 }

@@ -2806,7 +2806,13 @@
   "photos": [],
   "first_seen": "2026-12-08T18:30Z",
   "pack": "p/bdbbaf3a12.json",
-  "photo_count": 10
+  "photo_count": 10,
+  "also_on": [
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-bedroom-office-2-decks/8Ak2JeDLpfFKPiguvPo8E1"
+   }
+  ]
  },
  "9d66caf702": {
   "id": "9d66caf702",
@@ -4230,5 +4236,94 @@
   "first_seen": "2026-12-10T18:31Z",
   "pack": "p/059848dd00.json",
   "photo_count": 22
+ },
+ "fb5ee097e4": {
+  "id": "fb5ee097e4",
+  "url": "https://www.craigslist.org/view/d/san-francisco-newly-updated-full-floor/83FjSZWeiDeef447hau7nV",
+  "source": "Craigslist",
+  "run": "2026-12-10",
+  "where": "Central Richmond",
+  "tier": "core",
+  "price": 6495,
+  "beds": 3.0,
+  "baths": 2.0,
+  "sqft": null,
+  "title": "Newly Updated Full-Floor Flat in Central Richmond!!!",
+  "address": "349B 25th Avenue near Clement Street",
+  "maps": "https://www.google.com/maps/search/?api=1&query=37.782972,-122.484944",
+  "lat": 37.782972,
+  "lon": -122.484944,
+  "commute": "https://www.google.com/maps?saddr=37.782972%2C-122.484944&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/11/2026&time=9%3A45am",
+  "commute_to": "1650 65th St, Emeryville",
+  "arrive_by": "9:45am",
+  "posted": "2026-12-10",
+  "overall": 5,
+  "trip": {
+   "minutes": 75,
+   "leave": "7:42am",
+   "route": "bus 38R \u2192 BART Green-N \u2192 bus 36",
+   "transfers": 2
+  },
+  "drive": {
+   "minutes": 36,
+   "no_traffic": 34,
+   "miles": 15.2,
+   "leave": "9:08am"
+  },
+  "photo_score": 6,
+  "crime": {
+   "total": 26,
+   "burglary": 13,
+   "car_breakins": 1,
+   "other_theft": 5,
+   "vandalism": 3,
+   "car_theft": 4,
+   "level": "low"
+  },
+  "crime_radius_m": 250,
+  "summary": "A clean, freshly painted 2000s-era full-floor flat with light oak floors, recessed lighting and a bay-window living room that gets good sun. It feels bright and well kept but plain, with a honey-oak and granite island kitchen that reads a bit dated.",
+  "pros": "In-unit W/D, attached garage parking, bright rooms with hardwood throughout, 3BR/2BA.",
+  "cons": "Builder-grade look with dated oak/granite kitchen, no bath photos, wide-angle photos, no outdoor space shown, Central Richmond is a long commute to Emeryville at $6,495.",
+  "scores": {
+   "light": 7,
+   "condition": 7,
+   "character": 5,
+   "kitchen": 6,
+   "bath": null
+  },
+  "red_flags": [
+   "fisheye or heavily edited photos"
+  ],
+  "washer_dryer": "in_unit",
+  "parking": "garage",
+  "outdoor": "unknown",
+  "staged": "none",
+  "furniture_in_photos": false,
+  "email": null,
+  "furnished": false,
+  "outside": false,
+  "description": "Newly Updated Full-Floor Flat in Central Richmond | 349B 25th Ave\nProperty Address\n349 25th Ave  - B | San Francisco, CA 94121\nAvailable: Now\nOffered By\nThe Housing Guild Management Co. |\nshow contact info\nDescription\nExperience classic San Francisco charm paired with modern updates in this bright, spacious full-floor flat. Freshly painted throughout, the home features soaring ceilings, gleaming hardwood floors, and an open living and dining layout ideal for entertaining or working from home.\nFlat Highlights\n\u2022\tExpansive Layout: Full-floor living with generous bedrooms, abundant natural light, and dedicated living and dining areas.\n\u2022\tUpdated Eat-In Kitchen: Plenty of space for casual dining, outfitted with all stainless steel appliances, stylish tile countertops, and easy-to-maintain flooring.\n\u2022\tModernized Bathrooms: Refreshed with contemporary vanities, updated fixtures, and tiled floors and showers.\n\u2022\tGenerous Storage: Abundant closet space throughout, including two large closets and a spacious walk-in closet in the primary bedroom.\n\u2022\tEveryday Convenience: In-unit washer and dryer.\nThe Neighborhood (Central Richmond) Located on a desirable, tree-lined block between Clement and California Streets, 349B 25th Avenue puts the best of the Richmond District right outside your door:\n\u2022\tParks & Outdoors: Minutes from Golden Gate Park, Baker Beach, China Beach, and the coastal trails at Lands End.\n\u2022\tDining & Errands: A short stroll to vibrant cafes, bakeries, local markets, and diverse restaurants along Clement Street and Geary Boulevard.\n\u2022\tEasy Commuting: Convenient access to major Muni lines (1 California, 38/38R Geary, 29 Sunset) for quick trips downtown or across the city.\nLease Terms & Details\n\u2022\tRent: $6,495/ month\n\u2022\tSecurity Deposit: $[Insert Deposit Amount]\n\u2022\tAvailability: Immediately\n\u2022\tLease Duration: 12-month minimum\n\u2022\tUtilities: Garbage included; tenant pays PG&E, water and internet\n\u2022\tParking: One space included\n\u2022\tPets: Sorry, no pets\n94 Walk Score \u201cWalker\u2019s Paradise\u201d Daily errands do not require a car.\n90 Transit Score \u201cRider\u2019s Paradise\u201d Daily errands do not require a car.\n74 Bike Score \u201cVery Bikeable\u201d Very steep hills, excellent bike lanes.\nFair Housing and Non-Discrimination: We adhere strictly to the Fair Housing Act and all applicable fair housing guidelines. This means that all applicants will be considered equally, regardless of race, color, religion, national origin, sex, familial status, disability, or any other protected characteristic.\nStaging and Representation: Any staging, whether physical or virtual, is intended solely for illustrative purposes. The actual unit may differ slightly in terms of furniture, decor, and layout. Pictures/images may have been digitally modified.  The unit will be delivered vacant unless otherwise specified in the lease agreement.\nSan Francisco Rent Ordinance: This rental unit is subject to the San Francisco Rent Ordinance, which provides tenants with significant protections. This ordinance limits evictions to specific \"just causes\" and prohibits landlords from demanding excessive rent increases. Additionally, the Rent Ordinance states that any attempt by a tenant to waive their rights under the ordinance is considered invalid and unenforceable. This ensures that tenants are aware of and can fully exercise their rights under the law.\nAdditional Considerations: While not explicitly mentioned in the provided text, it's important to remember that other laws and regulations may apply to the tenancy, such as local building codes, health and safety regulations, and security deposit laws. It's advisable for both landlords and tenants to familiarize themselves with these additional requirements to ensure a smooth and compliant tenancy.\nRenter\u2019s Insurance: Renter\u2019s insurance is required.  If renter\u2019s insurance is not placed by each tenant, an automatic $15 monthly charge will be added for Landlord Liability Insurance.\nSmoke-Free Environment: This unit and the entire building maintain a strict smoke-free policy, promoting a clean and healthy living environment for all residents.\nRental Terms and Conditions\nLease Duration: The initial lease term for this unit is 1 year.\nSecurity Deposit: A security deposit equivalent to one month\u2019s rent is required. This deposit will be held throughout the tenancy and will be used to cover any damages beyond normal wear and tear, unpaid rent, or other breaches of the lease agreement.\nPet Policy: No pets.\nViewing the Unit: To schedule a viewing or inquire further about this unit, please contact Erston Pearcy at\nshow contact info\n. Erston Pearcy is a licensed real estate agent (Lic. #01398768) and can provide you with all the necessary information.\nPlease visit www.housingguild.com for other available rentals\nAmenities\nFull Floor Flat\nAll stainless steel appliances\nFully Updated Kitchen\nParking Included\nIn-Unit Laundry\nGorgeous hardwood floors\nDetails\nBeds/Baths: 3BD/2.0BA\nRental Terms\nRent: $6,495.00\nAvailable: Now\nApplication Fee: $56.00\nSecurity Deposit: $6,495.00\nPet Policy\nCats not allowed\nDogs not allowed",
+  "tags": [
+   "3BR / 2Ba",
+   "available now",
+   "application fee details: 56.00",
+   "application fee details:",
+   "56.00",
+   "rent period: monthly",
+   "rent period:",
+   "monthly",
+   "condo",
+   "condo",
+   "w/d in unit",
+   "w/d in unit",
+   "attached garage",
+   "attached garage",
+   "no smoking",
+   "no smoking"
+  ],
+  "photos": [],
+  "first_seen": "2026-12-10T22:29Z",
+  "pack": "p/fb5ee097e4.json",
+  "photo_count": 14
  }
 }

@@ -2389,128 +2389,6 @@
   "pack": "p/f585ebe768.json",
   "photo_count": 18
  },
- "b5f7a279f1": {
-  "id": "b5f7a279f1",
-  "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/sUSbR8Nh7nx3UbqPfGj7vn",
-  "source": "Craigslist",
-  "run": "2026-12-07",
-  "where": "Cole Valley",
-  "tier": "core",
-  "price": 6700,
-  "beds": 2.0,
-  "baths": 2.0,
-  "sqft": null,
-  "title": "Very Spacious Bright 2BR/2BA Laundry In Unit Close To Buena Vista Park",
-  "address": "1040 Ashbury",
-  "maps": "https://www.google.com/maps/search/?api=1&query=37.763992,-122.44625",
-  "lat": 37.763992,
-  "lon": -122.44625,
-  "commute": "https://www.google.com/maps?saddr=37.763992%2C-122.44625&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/08/2026&time=9%3A45am",
-  "commute_to": "1650 65th St, Emeryville",
-  "arrive_by": "9:45am",
-  "posted": "2026-12-07",
-  "overall": 8,
-  "trip": {
-   "minutes": 61,
-   "leave": "8:26am",
-   "route": "bus 37 \u2192 Muni L \u2192 BART Red-N \u2192 bus 36",
-   "transfers": 3
-  },
-  "drive": {
-   "minutes": 26,
-   "no_traffic": 25,
-   "miles": 12.8,
-   "leave": "9:18am"
-  },
-  "photo_score": 7,
-  "crime": {
-   "total": 49,
-   "burglary": 10,
-   "other_theft": 14,
-   "car_breakins": 14,
-   "vandalism": 5,
-   "car_theft": 6,
-   "level": "low"
-  },
-  "crime_radius_m": 250,
-  "summary": "Bright, upper-floor mid-century flat at 1040 Ashbury with big view windows, real hardwood throughout and a white-brick fireplace. Freshly painted with a new white shaker kitchen and hex-marble tile; clean and airy but fairly plain, with flush-mount lights and no period detail.",
-  "pros": "Large sunny living room with views, real hardwood, renovated kitchen, 2 full baths, washer/dryer in the kitchen.",
-  "cons": "No parking or outdoor space, plain rental finishes and a small combo washer-dryer; Mike rated this same unit 'nice' then 'mid'.",
-  "scores": {
-   "light": 8,
-   "condition": 8,
-   "character": 6,
-   "kitchen": 7,
-   "bath": 6
-  },
-  "red_flags": [],
-  "washer_dryer": "in_unit",
-  "parking": "none",
-  "outdoor": "none",
-  "staged": "none",
-  "furniture_in_photos": false,
-  "email": null,
-  "furnished": false,
-  "outside": false,
-  "description": "1040 Ashbury St #1, San Francisco, CA 94117\nFor the fastest response, text Pieter at\nshow contact info\ntoday to schedule an in-person tour!\n- Reduced $1,000 security deposit with approved credit\nTake a virtual tour: https://my.matterport.com/show/?m=tYihex59NGz\nUnit 1 Features:\n- 2 bedroom 2 bathroom unit\n- Laundry in unit\n- Hard wood floors, no carpet\n- Plenty of cabinet space in the kitchen\nClose to Buena Vista Park\nAdditional Information\n- 12-month lease term, then month-to-month\n- Rent-controlled building\n- Provided unfurnished\n- Pet-friendly, up to 70 Lbs per pet ask about our aggressive breed list for dogs: pet rent for a 25$/cat and 50$/dog\n- Utilities are not included in the monthly rent\n*square footage is estimated*\nFollow our Instagram: @brickandtimber for similar listings.\nContact:\nPieter Vos, DRE# 02213247\nAgent Phone:\nshow contact info\nFor inquiries, you may also call our office at\nshow contact info\nBrick + Timber, Inc\nwww.rentbt.com",
-  "tags": [
-   "2BR / 2Ba",
-   "available now",
-   "rent period: monthly",
-   "rent period:",
-   "monthly",
-   "cats are OK - purrr",
-   "cats are OK - purrr",
-   "apartment",
-   "apartment",
-   "dogs are OK - wooof",
-   "dogs are OK - wooof",
-   "w/d in unit",
-   "w/d in unit",
-   "no parking",
-   "no parking",
-   "no smoking",
-   "no smoking"
-  ],
-  "photos": [],
-  "first_seen": "2026-11-28T20:30Z",
-  "also_on": [
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/qzTpej1L2R5uiwycUcN12Q"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-1040-ashburydowney-2ba-wd/mZea4AmGt22itbT6m7vGMg"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/7rjHszyYqoL27BLRJMT4y7"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/4Sc2zodkNhwkQHmp34HhYf"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/pTE7sTKd9oNKtpjJp9NgtA"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/tNusa9RvQLbchnDjS1w73L"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-1040-ashbury-gorgeous-2x2/qFDLTka8zSv9KpkQN5x7pU"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-1040-ashburydowney-2ba-wd/3TXfBs7YVrJdnJExcdGTLp"
-   }
-  ],
-  "pack": "p/b5f7a279f1.json",
-  "photo_count": 23
- },
  "36dc434850": {
   "id": "36dc434850",
   "url": "https://www.craigslist.org/view/d/san-francisco-mission-dolores-heights/eTwjXiuYeQ55DwxeNUHaWt",
@@ -4111,95 +3989,13 @@
   "photos": [],
   "first_seen": "2026-12-09T18:30Z",
   "pack": "p/efa24251a4.json",
-  "photo_count": 16
- },
- "03bfb6829d": {
-  "id": "03bfb6829d",
-  "url": "https://www.craigslist.org/view/d/san-francisco-in-unit-d-great-location/rjDqGzqLX4cyZHtzEDPu6F",
-  "source": "Craigslist",
-  "run": "2026-12-09",
-  "where": "Central Richmond",
-  "tier": "core",
-  "price": 3495,
-  "beds": 2.0,
-  "baths": 1.0,
-  "sqft": null,
-  "title": "In-Unit W/D, Great Location! (647 18th Ave)",
-  "address": "647 18th Avenue",
-  "maps": "https://www.google.com/maps/search/?api=1&query=37.775769,-122.476902",
-  "lat": 37.775769,
-  "lon": -122.476902,
-  "commute": "https://www.google.com/maps?saddr=37.775769%2C-122.476902&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/10/2026&time=9%3A45am",
-  "commute_to": "1650 65th St, Emeryville",
-  "arrive_by": "9:45am",
-  "posted": "2026-12-09",
-  "overall": 2,
-  "trip": {
-   "minutes": 79,
-   "leave": "8:08am",
-   "route": "bus 31 \u2192 BART Red-N \u2192 bus 36",
-   "transfers": 2
-  },
-  "drive": {
-   "minutes": 33,
-   "no_traffic": 31,
-   "miles": 14.3,
-   "leave": "9:12am"
-  },
-  "photo_score": 3,
-  "crime": {
-   "total": 16,
-   "burglary": 1,
-   "car_breakins": 5,
-   "other_theft": 5,
-   "vandalism": 2,
-   "car_theft": 2,
-   "robbery": 1,
-   "level": "low"
-  },
-  "crime_radius_m": 250,
-  "summary": "Ground-level unit entered through a utility corridor beside the garage of a Central Richmond building, with low-ish ceilings and gray laminate floors. Photos show a cluttered occupied living room with blinds-covered windows; the kitchen and bath are barely or not shown.",
-  "pros": "In-unit washer/dryer and a low $3,495 rent near Golden Gate Park.",
-  "cons": "Garden-level feel behind the garage, laminate floors, limited light, cluttered tenant-occupied photos, no bath photo.",
-  "scores": {
-   "light": 4,
-   "condition": 5,
-   "character": 3,
-   "kitchen": 5,
-   "bath": null
-  },
-  "red_flags": [
-   "basement or garden-level feel",
-   "vinyl or laminate floors"
-  ],
-  "washer_dryer": "in_unit",
-  "parking": "street",
-  "outdoor": "none",
-  "staged": "none",
-  "furniture_in_photos": true,
-  "email": null,
-  "furnished": false,
-  "outside": false,
-  "description": "2BR/1BA Apartment\n* $3,495/month annual lease\n* In-unit Washer/dryer\n* Double sink bathroom\n* Available: January 7th or sooner\nOPEN HOUSE: Please call\nshow contact info\nADDRESS: 647 18th Avenue\nSpacious Central Richmond 2BR/1BA apartment. Unit is accessed at ground level from the street. Floors are mixed hardwood and laminate wood, except for bath and laundry area. The open living room and kitchen provides a sense of space while retaining the character of each room. Kitchen features gas stove, refrigerator and lots of storage space that will make organization a breeze. Enjoy the luxury of an in-unit washer and dryer.\nMaster bedroom is sunny and features a floor-to-ceiling window. The second, smaller bedroom, is adjacent to the living room. Spacious bath has a shower stall and features double sink.\nThe building is situated close to the Golden Gate Park. Both Clement Street and Geary Boulevard nearby which has all the shopping and dining opportunities. University of San Francisco is also within reach. Walk Score is 90. Transit Score is 69. Bike score is 87. Many public transportation options are close by, including the N, 5, 29, 31 and 38 bus lines.\nTenant pays a one-time broker's fee.\nEverest Mwamba\nDRE# 01717299\nKenney & Everest Real Estate\nDRE# 01984640\nshow contact info\noffice\nApply at: KenneyandEverest.com\nLeasing and Real Estate: Our Family Business for Over 100 Years.\nThis unit is a rental unit subject to the San Francisco Rent Ordinance, which limits evictions without just cause, and which states that any waiver by a tenant of their rights under the Rent Ordinance is void as contrary to public policy.",
-  "tags": [
-   "2BR / 1Ba",
-   "available jan 7, 2027",
-   "rent period: monthly",
-   "rent period:",
-   "monthly",
-   "apartment",
-   "apartment",
-   "w/d in unit",
-   "w/d in unit",
-   "street parking",
-   "street parking",
-   "no smoking",
-   "no smoking"
-  ],
-  "photos": [],
-  "first_seen": "2026-12-09T18:30Z",
-  "pack": "p/03bfb6829d.json",
-  "photo_count": 22
+  "photo_count": 16,
+  "also_on": [
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-open-thu-700pm-730pm-full/2S9jSx3GY8amrJyZNcGo5e"
+   }
+  ]
  },
  "0a522b434b": {
   "id": "0a522b434b",
@@ -4390,5 +4186,228 @@
   ],
   "pack": "p/4237f66895.json",
   "photo_count": 9
+ },
+ "4f07b1fbd4": {
+  "id": "4f07b1fbd4",
+  "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/gBpJNpRKnrTJ7CxfQgkBY2",
+  "source": "Craigslist",
+  "run": "2026-12-10",
+  "where": "Cole Valley",
+  "tier": "core",
+  "price": 6300,
+  "beds": 2.0,
+  "baths": 2.0,
+  "sqft": null,
+  "title": "Very Spacious Bright 2BR/2BA Laundry In Unit Close To Buena Vista Park",
+  "address": "1040 Ashbury",
+  "maps": "https://www.google.com/maps/search/?api=1&query=37.763992,-122.44625",
+  "lat": 37.763992,
+  "lon": -122.44625,
+  "commute": "https://www.google.com/maps?saddr=37.763992%2C-122.44625&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/11/2026&time=9%3A45am",
+  "commute_to": "1650 65th St, Emeryville",
+  "arrive_by": "9:45am",
+  "posted": "2026-12-09",
+  "overall": 8,
+  "trip": {
+   "minutes": 61,
+   "leave": "8:26am",
+   "route": "bus 37 \u2192 Muni L \u2192 BART Red-N \u2192 bus 36",
+   "transfers": 3
+  },
+  "drive": {
+   "minutes": 27,
+   "no_traffic": 25,
+   "miles": 12.8,
+   "leave": "9:18am"
+  },
+  "photo_score": 7,
+  "crime": {
+   "total": 46,
+   "burglary": 10,
+   "other_theft": 12,
+   "car_breakins": 14,
+   "vandalism": 4,
+   "car_theft": 6,
+   "level": "low"
+  },
+  "crime_radius_m": 250,
+  "summary": "Bright mid-century 2BR/2BA at 1040 Ashbury #1 with big view windows, white-brick fireplace and refinished oak hardwood, newly redone white shaker kitchen with marble hex backsplash. Simple and clean rather than characterful; the bathroom is basic white with marble hex floor and the rear bedrooms are shadier.",
+  "pros": "Lots of light and big view windows, real hardwood, updated kitchen with in-unit washer-dryer combo, 2 full baths, pet-friendly, rent-controlled.",
+  "cons": "Same unit Mike rated 'nice' (round 1) then 'mid, it could be fine, but' (round 2), now relisted $400 lower at $6,300; no parking or outdoor space, compact combo washer in kitchen, plain bath, Ashbury Heights/Haight-adjacent area where he flagged medium crime. Price is at market, Matterport-style photos are real, no scam signs.",
+  "scores": {
+   "light": 8,
+   "condition": 7,
+   "character": 6,
+   "kitchen": 7,
+   "bath": 6
+  },
+  "red_flags": [],
+  "washer_dryer": "in_unit",
+  "parking": "none",
+  "outdoor": "none",
+  "staged": "none",
+  "furniture_in_photos": false,
+  "email": null,
+  "furnished": false,
+  "outside": false,
+  "description": "1040 Ashbury St #1, San Francisco, CA 94117\nFor the fastest response, text Pieter at\nshow contact info\ntoday to schedule an in-person tour!\n- Reduced $1,000 security deposit with approved credit\nTake a virtual tour: https://my.matterport.com/show/?m=tYihex59NGz\nUnit 1 Features:\n- 2 bedroom 2 bathroom unit\n- Laundry in unit\n- Hard wood floors, no carpet\n- Plenty of cabinet space in the kitchen\nClose to Buena Vista Park\nAdditional Information\n- 12-month lease term, then month-to-month\n- Rent-controlled building\n- Provided unfurnished\n- Pet-friendly, up to 70 Lbs per pet ask about our aggressive breed list for dogs: pet rent for a 25$/cat and 50$/dog\n- Utilities are not included in the monthly rent\n*square footage is estimated*\nFollow our Instagram: @brickandtimber for similar listings.\nContact:\nPieter Vos, DRE# 02213247\nAgent Phone:\nshow contact info\nFor inquiries, you may also call our office at\nshow contact info\nBrick + Timber, Inc\nwww.rentbt.com",
+  "tags": [
+   "2BR / 2Ba",
+   "available now",
+   "rent period: monthly",
+   "rent period:",
+   "monthly",
+   "cats are OK - purrr",
+   "cats are OK - purrr",
+   "apartment",
+   "apartment",
+   "dogs are OK - wooof",
+   "dogs are OK - wooof",
+   "w/d in unit",
+   "w/d in unit",
+   "no parking",
+   "no parking",
+   "no smoking",
+   "no smoking"
+  ],
+  "photos": [],
+  "first_seen": "2026-11-28T20:30Z",
+  "also_on": [
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/sUSbR8Nh7nx3UbqPfGj7vn"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/qzTpej1L2R5uiwycUcN12Q"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-1040-ashburydowney-2ba-wd/mZea4AmGt22itbT6m7vGMg"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/7rjHszyYqoL27BLRJMT4y7"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/4Sc2zodkNhwkQHmp34HhYf"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/pTE7sTKd9oNKtpjJp9NgtA"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/tNusa9RvQLbchnDjS1w73L"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-1040-ashbury-gorgeous-2x2/qFDLTka8zSv9KpkQN5x7pU"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-1040-ashburydowney-2ba-wd/3TXfBs7YVrJdnJExcdGTLp"
+   }
+  ],
+  "pack": "p/4f07b1fbd4.json",
+  "photo_count": 23
+ },
+ "4d0d064bc3": {
+  "id": "4d0d064bc3",
+  "url": "https://www.craigslist.org/view/d/san-francisco-open-thu-615pm-645pm-in/rjDqGzqLX4cyZHtzEDPu6F",
+  "source": "Craigslist",
+  "run": "2026-12-10",
+  "where": "Richmond",
+  "tier": "core",
+  "price": 3495,
+  "beds": 2.0,
+  "baths": 1.0,
+  "sqft": null,
+  "title": "OPEN THU 6:15pm-6:45pm. In-Unit W/D, Great Location! (647 18th Ave)",
+  "address": "647 18th Avenue",
+  "maps": "https://www.google.com/maps/search/?api=1&query=37.775769,-122.476902",
+  "lat": 37.775769,
+  "lon": -122.476902,
+  "commute": "https://www.google.com/maps?saddr=37.775769%2C-122.476902&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/11/2026&time=9%3A45am",
+  "commute_to": "1650 65th St, Emeryville",
+  "arrive_by": "9:45am",
+  "posted": "2026-12-09",
+  "overall": 2,
+  "trip": {
+   "minutes": 79,
+   "leave": "8:08am",
+   "route": "bus 31 \u2192 BART Red-N \u2192 bus 36",
+   "transfers": 2
+  },
+  "drive": {
+   "minutes": 33,
+   "no_traffic": 31,
+   "miles": 14.3,
+   "leave": "9:12am"
+  },
+  "photo_score": 3,
+  "crime": {
+   "total": 16,
+   "burglary": 1,
+   "car_breakins": 5,
+   "other_theft": 5,
+   "vandalism": 2,
+   "car_theft": 2,
+   "robbery": 1,
+   "level": "low"
+  },
+  "crime_radius_m": 250,
+  "summary": "Ground-level unit tucked behind the garage of a Central Richmond two-flat, entered through a utility hallway past meters; interior is a low-ceilinged open living room with gray laminate, small windows with blinds and a current tenant's clutter. Kitchen (oak cabinets) and bedroom are only glimpsed and the bath is not shown.",
+  "pros": "In-unit washer/dryer, open living/kitchen plan, good Richmond location near GGP and Clement.",
+  "cons": "Ground-floor in-law feel with low ceilings and smallish windows, laminate floors, occupied/cluttered photos, no kitchen or bath shots, street parking (garage not included). Price $3,495 is well below the area 2BR norm, but it fits a ground-level unit from a licensed broker; half the photos are building exteriors, so not a strong scam sign.",
+  "scores": {
+   "light": 4,
+   "condition": 5,
+   "character": 3,
+   "kitchen": 4,
+   "bath": null
+  },
+  "red_flags": [
+   "basement or garden-level feel",
+   "vinyl or laminate floors"
+  ],
+  "washer_dryer": "in_unit",
+  "parking": "street",
+  "outdoor": "none",
+  "staged": "none",
+  "furniture_in_photos": true,
+  "email": null,
+  "furnished": false,
+  "outside": false,
+  "description": "2BR/1BA Apartment\n* $3,495/month annual lease\n* In-unit Washer/dryer\n* Double sink bathroom\n* Available: January 7th or sooner\nOPEN HOUSE: Thursday (12/10) 6:15pm-6:45pm\nADDRESS: 647 18th Avenue\nSpacious Central Richmond 2BR/1BA apartment. Unit is accessed at ground level from the street. Floors are mixed hardwood and laminate wood, except for bath and laundry area. The open living room and kitchen provides a sense of space while retaining the character of each room. Kitchen features gas stove, refrigerator and lots of storage space that will make organization a breeze. Enjoy the luxury of an in-unit washer and dryer.\nMaster bedroom is sunny and features a floor-to-ceiling window. The second, smaller bedroom, is adjacent to the living room. Spacious bath has a shower stall and features double sink.\nThe building is situated close to the Golden Gate Park. Both Clement Street and Geary Boulevard nearby which has all the shopping and dining opportunities. University of San Francisco is also within reach. Walk Score is 90. Transit Score is 69. Bike score is 87. Many public transportation options are close by, including the N, 5, 29, 31 and 38 bus lines.\nTenant pays a one-time broker's fee.\nEverest Mwamba\nDRE# 01717299\nKenney & Everest Real Estate\nDRE# 01984640\nshow contact info\noffice\nApply at: KenneyandEverest.com\nLeasing and Real Estate: Our Family Business for Over 100 Years.\nThis unit is a rental unit subject to the San Francisco Rent Ordinance, which limits evictions without just cause, and which states that any waiver by a tenant of their rights under the Rent Ordinance is void as contrary to public policy.",
+  "tags": [
+   "2BR / 1Ba",
+   "available jan 7, 2027",
+   "open house: thursday 2026-12-10",
+   "open house:",
+   "thursday 2026-12-10",
+   "rent period: monthly",
+   "rent period:",
+   "monthly",
+   "apartment",
+   "apartment",
+   "w/d in unit",
+   "w/d in unit",
+   "street parking",
+   "street parking",
+   "no smoking",
+   "no smoking"
+  ],
+  "photos": [],
+  "first_seen": "2026-12-09T18:30Z",
+  "also_on": [
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-in-unit-d-great-location/rjDqGzqLX4cyZHtzEDPu6F"
+   }
+  ],
+  "pack": "p/4d0d064bc3.json",
+  "photo_count": 22
  }
 }

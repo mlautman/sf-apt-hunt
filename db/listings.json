@@ -3360,106 +3360,6 @@
   "pack": "p/0a522b434b.json",
   "photo_count": 15
  },
- "4237f66895": {
-  "id": "4237f66895",
-  "url": "https://www.craigslist.org/view/d/san-francisco-tmlp-15-mo-rare/6ooViAe5X9oLMNXk5reWbq",
-  "source": "Craigslist",
-  "run": "2026-12-09",
-  "where": "San Francisco",
-  "tier": "similar",
-  "price": 6200,
-  "beds": 2.0,
-  "baths": 2.0,
-  "sqft": 1110,
-  "title": "TMLP 15-mo. | Rare Opportunity: Spacious 2 BR/2 BA w/ Access to it all",
-  "address": "1475 Fillmore Street near OFarrell",
-  "maps": "https://www.google.com/maps/search/?api=1&query=37.78317,-122.432681",
-  "lat": 37.78317,
-  "lon": -122.432681,
-  "commute": "https://www.google.com/maps?saddr=37.78317%2C-122.432681&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/10/2026&time=9%3A45am",
-  "commute_to": "1650 65th St, Emeryville",
-  "arrive_by": "9:45am",
-  "posted": "2026-12-09",
-  "overall": 5,
-  "trip": {
-   "minutes": 56,
-   "leave": "8:31am",
-   "route": "bus 38R \u2192 BART Red-N \u2192 bus 36",
-   "transfers": 2
-  },
-  "drive": {
-   "minutes": 25,
-   "no_traffic": 23,
-   "miles": 12.2,
-   "leave": "9:19am"
-  },
-  "photo_score": 6,
-  "crime": {
-   "total": 242,
-   "burglary": 14,
-   "car_breakins": 35,
-   "other_theft": 121,
-   "vandalism": 31,
-   "car_theft": 25,
-   "robbery": 16,
-   "level": "high"
-  },
-  "crime_radius_m": 250,
-  "summary": "Upper-floor unit in the Fillmore Center high-rise complex with a bright bay-window living room and city views, professionally staged with real furniture. Finishes are clean and recent but generic corporate-rental: vinyl plank floors, tub/shower combos with curtains, and no period character.",
-  "pros": "Bright bay windows with views, in-unit W/D, attached garage, 2BR/2BA at 1110 sq ft, pets OK.",
-  "cons": "Generic big-complex feel with vinyl floors, no kitchen photo, no private outdoor space, Western Addition near Fillmore/O'Farrell has elevated property crime, $6,200 on a 15-month lease.",
-  "scores": {
-   "light": 8,
-   "condition": 7,
-   "character": 3,
-   "kitchen": null,
-   "bath": 6
-  },
-  "red_flags": [
-   "vinyl or laminate floors"
-  ],
-  "washer_dryer": "in_unit",
-  "parking": "garage",
-  "outdoor": "none",
-  "staged": "none",
-  "furniture_in_photos": true,
-  "email": null,
-  "furnished": false,
-  "outside": false,
-  "description": "Need more space without sacrificing location?\nOur popular Valley 2BR floor plan delivers the room you need in one of San Francisco's most desirable neighborhoods.\n\u2728 Apartment Features: \u2022 Spacious two-bedroom layout\n\u2022 Bright living room with oversized windows\n\u2022 Modern kitchen and dining space\n\u2022 Plenty of closet and storage space\n\u2022 Select homes with city or courtyard views\n\u2728 Community Features: \u2022 Fitness center \u2022 Package lockers \u2022 Professional onsite team \u2022 Pet-friendly* \u2022 Controlled-access community\n\ud83d\udccd Walk to Japantown, local restaurants, shopping, and neighborhood parks. Easy access to downtown, public transportation, and major employers.\nThe Fillmore Center combines convenience, comfort, and neighborhood charm in the center of San Francisco.\n\ud83d\udcde Call today to check pricing and availability and schedule your personal tour.\nThe Fillmore Center Apartments\nWhere San Francisco comes together.",
-  "tags": [
-   "2BR / 2Ba",
-   "1110ft 2",
-   "available dec 12",
-   "rent period: monthly",
-   "rent period:",
-   "monthly",
-   "cats are OK - purrr",
-   "cats are OK - purrr",
-   "apartment",
-   "apartment",
-   "dogs are OK - wooof",
-   "dogs are OK - wooof",
-   "w/d in unit",
-   "w/d in unit",
-   "attached garage",
-   "attached garage"
-  ],
-  "photos": [],
-  "first_seen": "2026-11-28T06:07Z",
-  "also_on": [
-   {
-    "source": "Zillow",
-    "url": "https://www.zillow.com/apartments/san-francisco-ca/the-fillmore-center/5XjVzy/"
-   },
-   {
-    "source": "Redfin",
-    "url": "https://www.redfin.com/CA/San-Francisco/The-Fillmore-Center/apartment/110054167"
-   }
-  ],
-  "pack": "p/4237f66895.json",
-  "photo_count": 9
- },
  "ed75b292cc": {
   "id": "ed75b292cc",
   "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/oDFA5WYDbKB6U1bv2dHyUC",
@@ -3589,6 +3489,10 @@
    {
     "source": "Craigslist",
     "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/j4CcRDjzZkUigVPBvmVP4X"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/gWNX89dur3744a6sYy32DK"
    }
   ],
   "pack": "p/ed75b292cc.json",
@@ -4415,7 +4319,13 @@
   "photos": [],
   "first_seen": "2026-12-11T00:30Z",
   "pack": "p/ac529a5b06.json",
-  "photo_count": 9
+  "photo_count": 9,
+  "also_on": [
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-gorgeous-bed-bath-1724-sq/p6sSbuH3mcfYvisX6nszoC"
+   }
+  ]
  },
  "e3dab0f843": {
   "id": "e3dab0f843",
@@ -4513,5 +4423,195 @@
   "first_seen": "2026-12-11T00:30Z",
   "pack": "p/e3dab0f843.json",
   "photo_count": 9
+ },
+ "30406a9447": {
+  "id": "30406a9447",
+  "url": "https://www.craigslist.org/view/d/san-francisco-fairmont-heights-peaked/9w23Bhd4R78v88HSJdAK9k",
+  "source": "Craigslist",
+  "run": "2026-12-11",
+  "where": "San Francisco",
+  "tier": "similar",
+  "price": 5900,
+  "beds": 2.0,
+  "baths": 2.0,
+  "sqft": 1280,
+  "title": "Fairmont Heights Peaked-Roof Victorian, Bay Bridge House",
+  "address": "183 Randall St",
+  "maps": "https://www.google.com/maps/search/?api=1&query=37.739668,-122.427652",
+  "lat": 37.739668,
+  "lon": -122.427652,
+  "commute": "https://www.google.com/maps?saddr=37.739668%2C-122.427652&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/14/2026&time=9%3A45am",
+  "commute_to": "1650 65th St, Emeryville",
+  "arrive_by": "9:45am",
+  "posted": "2026-12-10",
+  "overall": 8,
+  "trip": {
+   "minutes": 60,
+   "leave": "7:57am",
+   "route": "bus 36 \u2192 BART Green-N \u2192 bus 36",
+   "transfers": 2
+  },
+  "drive": {
+   "minutes": 27,
+   "no_traffic": 22,
+   "miles": 15.0,
+   "leave": "9:18am"
+  },
+  "photo_score": 7,
+  "crime": {
+   "total": 26,
+   "burglary": 6,
+   "car_breakins": 7,
+   "other_theft": 5,
+   "vandalism": 6,
+   "car_theft": 2,
+   "level": "low"
+  },
+  "crime_radius_m": 250,
+  "summary": "A 1909 Fairmount Heights Victorian with a crisp white interior: a long hardwood hall, a modern high-gloss white kitchen with a Bertazzoni range and peninsula, and a renovated tiled half bath. It feels bright and updated rather than heavy-Victorian, and comes with a view deck, a fenced yard and a garage.",
+  "pros": "Renovated single-family house with a garage plus driveway, a panoramic deck and yard, W/D, and a Bay Bridge-side location for the commute.",
+  "cons": "Photos are SFARMLS sale photos with staging, and the text matches the 7fd8ff14f0 template: verify it is not a scam. Kitchen has plank laminate or vinyl; laundry is in the basement; the main bath is not shown.",
+  "scores": {
+   "light": 7,
+   "condition": 8,
+   "character": 7,
+   "kitchen": 8,
+   "bath": 7
+  },
+  "red_flags": [
+   "vinyl or laminate floors"
+  ],
+  "washer_dryer": "in_unit",
+  "parking": "garage",
+  "outdoor": "private",
+  "staged": "none",
+  "furniture_in_photos": true,
+  "email": null,
+  "furnished": false,
+  "outside": false,
+  "description": "Available January 9. $5,900 security deposit returned at move-out provided there is no damage. Minimum 12-month lease (multi-year terms welcomed and renewable), with pet inquiries reviewed individually.\nFraming panoramic views of the Bay, Bay Bridge, hills, and downtown San Francisco skyline, this 1909 peaked-roof Victorian sits in Fairmont Heights (Walk Score 93) right between Glen Park Village, Cortland Avenue, and 24th Street. Beyond the entry, oak hardwood floors, intricate period moldings, and glass French doors introduce a sunlit bay-window living room with built-in shelving and an elegant marble-faced hearth, connecting to a main-level dining area and a newly remodeled quartz kitchen with top-of-the-line cabinetry, pantry storage, and dishwasher.\nThe main level houses two spacious bedrooms \u2014 a primary suite with closet and renovated marble/tile ensuite half bath, plus a second skyline-view bedroom \u2014 alongside a fully updated marble-and-tile main bathroom. Upstairs adds an undeveloped attic space opening onto a spacious panoramic-view deck, while interior stairs lead down to a full basement featuring a 180-square-foot bonus area, storage, washer/dryer laundry, and a one-car garage with opener plus tandem driveway space (two parking spaces total) and a fenced backyard on a 1,751-square-foot lot. Central heating included.\nOwnership takes care of water, sewer, and garbage; residents set up and pay their own gas, electricity, and internet accounts. Qualifying requires a 590+ credit rating, verifiable landlord references, documented gross household earnings of three times the monthly rent, and active renter's insurance throughout tenancy.\nTo book a one-on-one tour, call or text Devin at\nshow contact info\nor reply via email; messages are answered within hours to one business day.",
+  "tags": [
+   "2BR / 2Ba",
+   "1280ft 2",
+   "available jan 9, 2027",
+   "application fee details: $31",
+   "application fee details:",
+   "$31",
+   "rent period: monthly",
+   "rent period:",
+   "monthly",
+   "cats are OK - purrr",
+   "cats are OK - purrr",
+   "house",
+   "house",
+   "dogs are OK - wooof",
+   "dogs are OK - wooof",
+   "w/d in unit",
+   "w/d in unit",
+   "detached garage",
+   "detached garage",
+   "no smoking",
+   "no smoking",
+   "air conditioning",
+   "air conditioning"
+  ],
+  "photos": [],
+  "first_seen": "2026-12-11T02:30Z",
+  "pack": "p/30406a9447.json",
+  "photo_count": 10
+ },
+ "7fd8ff14f0": {
+  "id": "7fd8ff14f0",
+  "url": "https://www.craigslist.org/view/d/san-francisco-dolores-heights-edwardian/pwtX5nvJBTgdt8LW4JiR3p",
+  "source": "Craigslist",
+  "run": "2026-12-11",
+  "where": "San Francisco",
+  "tier": "core",
+  "price": 6000,
+  "beds": 2.0,
+  "baths": 2.0,
+  "sqft": 1862,
+  "title": "Dolores \u2014 Heights \u2014 1909 Edwardian Residence",
+  "address": "3622 21st St",
+  "maps": "https://www.google.com/maps/search/?api=1&query=37.756464,-122.428391",
+  "lat": 37.756464,
+  "lon": -122.428391,
+  "commute": "https://www.google.com/maps?saddr=37.756464%2C-122.428391&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/14/2026&time=9%3A45am",
+  "commute_to": "1650 65th St, Emeryville",
+  "arrive_by": "9:45am",
+  "posted": "2026-12-10",
+  "overall": 4,
+  "trip": {
+   "minutes": 61,
+   "leave": "8:26am",
+   "route": "bus 24 \u2192 Muni L \u2192 BART Red-N \u2192 bus 36",
+   "transfers": 3
+  },
+  "drive": {
+   "minutes": 24,
+   "no_traffic": 23,
+   "miles": 12.1,
+   "leave": "9:21am"
+  },
+  "photo_score": 3,
+  "crime": {
+   "total": 40,
+   "burglary": 4,
+   "car_breakins": 7,
+   "other_theft": 17,
+   "vandalism": 5,
+   "car_theft": 7,
+   "level": "low"
+  },
+  "crime_radius_m": 250,
+  "summary": "A 1909 Dolores Heights Edwardian with real period bones: fireplaces, built-in shelves, a box-beam coffered dining ceiling, wainscoting and stained glass. It is heavily dated, with worn floors, dark and yellow walls, and an original 1960s-70s wood kitchen.",
+  "pros": "Big house with lots of character, an attached two-car garage, a terrace and garden, and good windows.",
+  "cons": "The text says 'no laundry hookups on-site' (despite the W/D checkbox); dated, ugly kitchen; heavy traditional Victorian decor; it sits right by the Mission; sale photos reused under a scam-like template.",
+  "scores": {
+   "light": 7,
+   "condition": 3,
+   "character": 8,
+   "kitchen": 2,
+   "bath": 4
+  },
+  "red_flags": [],
+  "washer_dryer": "none",
+  "parking": "garage",
+  "outdoor": "private",
+  "staged": "none",
+  "furniture_in_photos": false,
+  "email": null,
+  "furnished": false,
+  "outside": false,
+  "description": "Ready for move-in starting January 1. Monthly rent is $6,000, paired with a $6,000 security deposit returned in full at lease end provided there is no damage. Minimum 12-month lease (multi-year terms welcomed and renewable), with pet inquiries reviewed individually.\nPerched on a hillside lot in prime Dolores Heights just steps from Dolores Park, MUNI Metro, and the Valencia and 24th Street corridors, this 1909 gable-front Edwardian delivers 1,862 square feet across two primary living levels plus a full lower basement. A formal entry opens into double-parlor living and formal dining rooms with wood floors, dual fireplaces, coved living-room ceilings, and box-beam dining-room detailing, flowing into an open-concept butcher-block kitchen (breakfast area, freestanding refrigerator, dishwasher) and a view-filled family room with a full-width deck framing downtown San Francisco and city-light views.\nUpstairs features two spacious bedrooms alongside a classic split bath with dual vanity, shower stall, tub, and window, plus a second full bath. Downstairs adds substantial storage, bonus and workshop space, direct garden access on a 2,848-square-foot lot, central heating, and an attached two-car side-by-side garage with interior access (note: no laundry hookups on-site).\nWater, sewer, and garbage service are included; residents set up and pay their own gas, electricity, and internet accounts. Qualifying requires a 600+ credit rating, verifiable landlord references, documented gross income of three times the monthly rent, and active renter's insurance for the duration of tenancy.\nTo book a one-on-one tour, call or text Wendy at\nshow contact info\nor reply via email; messages are answered within hours to one business day.",
+  "tags": [
+   "2BR / 2Ba",
+   "1862ft 2",
+   "available jan 1, 2027",
+   "application fee details: $100",
+   "application fee details:",
+   "$100",
+   "rent period: monthly",
+   "rent period:",
+   "monthly",
+   "cats are OK - purrr",
+   "cats are OK - purrr",
+   "house",
+   "house",
+   "dogs are OK - wooof",
+   "dogs are OK - wooof",
+   "w/d in unit",
+   "w/d in unit",
+   "attached garage",
+   "attached garage",
+   "no smoking",
+   "no smoking",
+   "air conditioning",
+   "air conditioning"
+  ],
+  "photos": [],
+  "first_seen": "2026-12-11T02:30Z",
+  "pack": "p/7fd8ff14f0.json",
+  "photo_count": 10
  }
 }

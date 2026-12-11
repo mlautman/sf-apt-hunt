@@ -36,6 +36,8 @@ Feedback beats the defaults.
 - Furnished mid-term rentals: show only if they score high on the above, and say so.
 
 ## Feedback log
+### 2026-12-11, round 8 (review page votes)
+- Nopa 1478 Grove St $3,395 (two-bedroom-apartment): up, no note (bright remodeled top-floor flat; I flagged it as a possible scam for price).
 ### 2026-12-09, round 7 (review page votes)
 - Noe Valley $4,595 (gorgeous-updated-noe): up, no note.
 - Mission 3201 23rd St $4,495 (walk-to-bart-mission): down, no note (high crime, Mission).

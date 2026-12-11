@@ -3591,6 +3591,10 @@
    {
     "source": "Craigslist",
     "url": "https://www.craigslist.org/view/d/san-francisco-1395-golden-gatesteiner/aabaByGmCKSx6hvJiXMT6N"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-1395-golden-gatesteiner/jdq2kEVC7rPMYwbTMGGWXk"
    }
   ],
   "pack": "p/f17ca49ba3.json",
@@ -4613,5 +4617,97 @@
   "first_seen": "2026-12-11T02:30Z",
   "pack": "p/7fd8ff14f0.json",
   "photo_count": 10
+ },
+ "bdbc44cabc": {
+  "id": "bdbc44cabc",
+  "url": "https://www.craigslist.org/view/d/san-francisco-two-bedroom-apartment/bhgtLNgDymwydsMH9aqXpy",
+  "source": "Craigslist",
+  "run": "2026-12-11",
+  "where": "Nopa",
+  "tier": "core",
+  "price": 3395,
+  "beds": 2.0,
+  "baths": 2.0,
+  "sqft": null,
+  "title": "Two Bedroom Apartment Available in Alamo Square!",
+  "address": "1351 Masonic Ave",
+  "maps": "https://www.google.com/maps/search/?api=1&query=37.768336,-122.444915",
+  "lat": 37.768336,
+  "lon": -122.444915,
+  "commute": "https://www.google.com/maps?saddr=37.768336%2C-122.444915&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/14/2026&time=9%3A45am",
+  "commute_to": "1650 65th St, Emeryville",
+  "arrive_by": "9:45am",
+  "posted": "2026-12-10",
+  "overall": 6,
+  "trip": {
+   "minutes": 64,
+   "leave": "8:23am",
+   "route": "bus 37 \u2192 Muni L \u2192 BART Red-N \u2192 bus 36",
+   "transfers": 3
+  },
+  "drive": {
+   "minutes": 26,
+   "no_traffic": 24,
+   "miles": 12.0,
+   "leave": "9:18am"
+  },
+  "photo_score": 6,
+  "crime": {
+   "total": 68,
+   "burglary": 8,
+   "car_breakins": 11,
+   "other_theft": 22,
+   "vandalism": 18,
+   "car_theft": 7,
+   "robbery": 2,
+   "level": "medium"
+  },
+  "crime_radius_m": 250,
+  "summary": "Freshly painted Edwardian flat with a bright bay-window front room, refinished hardwood and simple crown/picture-rail trim. Kitchen and bath are newly redone in a generic white-shaker-and-quartz rental style with LVT floors.",
+  "pros": "In-unit W/D, bright bay windows, clean renovated kitchen and bath, off-street parking, very low rent at $3,395.",
+  "cons": "On busy Masonic near the Haight (medium-crime area), listing says 1 bath despite 2BA header, exterior shot looks AI-edited, no outdoor space shown, plain builder-grade finishes.",
+  "scores": {
+   "light": 7,
+   "condition": 8,
+   "character": 6,
+   "kitchen": 7,
+   "bath": 7
+  },
+  "red_flags": [
+   "vinyl or laminate floors",
+   "fisheye or heavily edited photos",
+   "busy street"
+  ],
+  "washer_dryer": "in_unit",
+  "parking": "other",
+  "outdoor": "unknown",
+  "staged": "none",
+  "furniture_in_photos": false,
+  "email": null,
+  "furnished": false,
+  "outside": false,
+  "description": "Two Bedroom Apartment Available in Alamo Square!\nProperty Address\n1351 Masonic Ave | San Francisco, CA 94117\nAvailable: Now\nOffered By\nAnchor Realty, Inc.\nDescription\n1351 Masonic Ave\nTwo bedroom apartment available in Alamo Square! This apartment combines classic San Francisco charm with modern updates. Blending timeless architectural character with a fresh, contemporary feel, this inviting home features elegant decorative wall paneling, beautiful trim details, decorative fireplace, and bay windows.\nThe updated kitchen is both stylish and functional, featuring quartz countertops, stainless steel appliances, a dishwasher, and ample cabinet and counter space. New LVT flooring throughout, renovated bathroom, and washer and dryer in unit!\nLocated in the sought-after NOPA neighborhood near Alamo Square, Hayes Valley, and the Panhandle, you\u2019ll enjoy easy access to an incredible selection of neighborhood cafes, boutique shops, restaurants, parks, and local favorites. Convenient public transportation makes getting around the city easy.\n1 year lease required. Water and garbage included in rent.\nRent: $3395.00\nDeposit: $3395.00\n**This unit is a rental unit subject to the San Francisco Rent Ordinance, which limits evictions without just cause, and which states that any waiver by a tenant of their rights under the Rent Ordinance is void as contrary to public policy.\nDRE # 01208661\nAmenities\nin-unit laundry\nDetails\nBeds/Baths: 2BD/1.0BA\nRental Terms\nRent: $3,395.00\nAvailable: Now\nApplication Fee: $40.00\nSecurity Deposit: $3,395.00\nPet Policy\nCats not allowed\nDogs not allowed",
+  "tags": [
+   "2BR / 2Ba",
+   "rent period: monthly",
+   "rent period:",
+   "monthly",
+   "cats are OK - purrr",
+   "cats are OK - purrr",
+   "apartment",
+   "apartment",
+   "dogs are OK - wooof",
+   "dogs are OK - wooof",
+   "w/d in unit",
+   "w/d in unit",
+   "off-street parking",
+   "off-street parking",
+   "no smoking",
+   "no smoking"
+  ],
+  "photos": [],
+  "first_seen": "2026-12-11T08:29Z",
+  "pack": "p/bdbc44cabc.json",
+  "photo_count": 5
  }
 }

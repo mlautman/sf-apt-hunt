@@ -36,6 +36,9 @@ Feedback beats the defaults.
 - Furnished mid-term rentals: show only if they score high on the above, and say so.
 
 ## Feedback log
+### 2026-12-13, round 9 (review page votes)
+- Lower Pac Heights 3014 Pine St $5,900 (full-floor-2br-15ba): down. "Scam flagged from removal" (scam judgment, not taste).
+- Noe Valley 780 Elizabeth St $6,200 (3br-2ba-ev-ready-car): down. "Scam flagged for removal" (scam judgment, not taste; matches my scam flag).
 ### 2026-12-11, round 8 (review page votes)
 - Nopa 1478 Grove St $3,395 (two-bedroom-apartment): up, no note (bright remodeled top-floor flat; I flagged it as a possible scam for price).
 ### 2026-12-09, round 7 (review page votes)

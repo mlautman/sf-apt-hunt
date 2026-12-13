@@ -4715,5 +4715,91 @@
   "first_seen": "2026-12-13T04:29Z",
   "pack": "p/e9373723d2.json",
   "photo_count": 8
+ },
+ "49c7e7c303": {
+  "id": "49c7e7c303",
+  "url": "https://www.craigslist.org/view/d/san-francisco-well-maintained-two-bed/j9hGzZuNSnUpcBExwEExap",
+  "source": "Craigslist",
+  "run": "2026-12-13",
+  "where": "San Francisco",
+  "tier": "similar",
+  "price": 1650,
+  "beds": 2.0,
+  "baths": 1.0,
+  "sqft": null,
+  "title": "Well-maintained two bed one bath",
+  "address": "",
+  "maps": "https://www.google.com/maps/search/?api=1&query=37.7509,-122.4153",
+  "lat": 37.7509,
+  "lon": -122.4153,
+  "commute": "https://www.google.com/maps?saddr=37.7509%2C-122.4153&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/14/2026&time=9%3A45am",
+  "commute_to": "1650 65th St, Emeryville",
+  "arrive_by": "9:45am",
+  "posted": "2026-12-12",
+  "overall": 2,
+  "trip": {
+   "minutes": 54,
+   "leave": "8:33am",
+   "route": "BART Red-N \u2192 bus 36",
+   "transfers": 1
+  },
+  "drive": {
+   "minutes": 22,
+   "no_traffic": 20,
+   "miles": 12.4,
+   "leave": "9:22am"
+  },
+  "photo_score": 2,
+  "crime": {
+   "total": 109,
+   "burglary": 12,
+   "other_theft": 27,
+   "car_breakins": 17,
+   "vandalism": 27,
+   "car_theft": 15,
+   "robbery": 11,
+   "level": "high"
+  },
+  "crime_radius_m": 250,
+  "summary": "Ground-floor unit with olive-green walls, shiny red laminate floors, a tiled open kitchen/living space with honey oak cabinets and a builder-grade tiled tub. The bedrooms have small high windows looking out at parked cars at ground level, which reads as a below-grade, dim unit.",
+  "pros": "Claims in-unit full-size W/D, one parking spot, storage locker and dishwasher.",
+  "cons": "Basement/garden-level feel with small grade-level windows (firm-rule no), dated finishes, no neighborhood stated; $1,650 for a SF 2br with 'send your number' contact and the same photos reposted under three ids looks like a scam.",
+  "scores": {
+   "light": 3,
+   "condition": 4,
+   "character": 2,
+   "kitchen": 4,
+   "bath": 5
+  },
+  "red_flags": [
+   "basement or garden-level feel",
+   "vinyl or laminate floors",
+   "heavily edited photos"
+  ],
+  "washer_dryer": "in_unit",
+  "parking": "other",
+  "outdoor": "unknown",
+  "staged": "none",
+  "furniture_in_photos": false,
+  "email": null,
+  "furnished": false,
+  "outside": false,
+  "description": "FOR TEXT/CALL: Send your number.\nUnit professionally managed by AJRTS Residential\nContact person: Shirleen\nUNIT FEATURES:\n\u2022 Un-furnished 2 bedroom and 1 bathroom\n\u2022 Vouchers welcome\n\u2022 Approx. 800 sqft\n\u2022 Hot water included\n\u2022 1 Parking spot included\n\u2022 1 storage locker included\n\u2022 Fridge, Stove, Dishwasher, Microwave, Garburator, Full-Size Washer & Dryer in unit\nRENTAL TERMS & CONDITIONS:\n\u2022 $1650/ month\n\u2022 Minimum 1 year fixed term, month to month after that\n\u2022 Credit check - good credit history required\n\u2022 Previous Landlord & Work References required\n\u2022 OK PET - No Need to negotiat.\n\u2022 NO SMOKERS\n\u2022 limited Parties OK. No Drugs.\n\u2022 NO Moving fee\nAMENITIES:\n\u2022 Clean and well-maintained ground-floor apartment featuring two bedrooms, one bathroom, a separate storage room with a window, an open kitchen and a spacious living area.\nFor Please Call Send your number.",
+  "tags": [
+   "2BR / 1Ba",
+   "rent period: monthly",
+   "rent period:",
+   "monthly",
+   "apartment",
+   "apartment",
+   "w/d in unit",
+   "w/d in unit",
+   "off-street parking",
+   "off-street parking"
+  ],
+  "photos": [],
+  "first_seen": "2026-12-13T06:29Z",
+  "pack": "p/49c7e7c303.json",
+  "photo_count": 5
  }
 }

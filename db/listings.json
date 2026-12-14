@@ -5354,6 +5354,12 @@
   "photos": [],
   "first_seen": "2026-12-14T08:30Z",
   "pack": "p/b54cc3d360.json",
-  "photo_count": 7
+  "photo_count": 7,
+  "also_on": [
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-featuring-bedrooms-one/bKsu9bCLDf35R9veettBXb"
+   }
+  ]
  }
 }

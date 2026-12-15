@@ -79,7 +79,13 @@
   "photos": [],
   "first_seen": "2026-11-27T23:00Z",
   "pack": "p/8855d72540.json",
-  "photo_count": 24
+  "photo_count": 24,
+  "also_on": [
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-bedrooms-and-bathrooms/wTrSwpvNkuiHVWXuo8ZkLy"
+   }
+  ]
  },
  "9522d4e78a": {
   "id": "9522d4e78a",

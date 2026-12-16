@@ -2321,7 +2321,13 @@
   "photos": [],
   "first_seen": "2026-12-08T22:29Z",
   "pack": "p/9d66caf702.json",
-  "photo_count": 14
+  "photo_count": 14,
+  "also_on": [
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-sunny-mission-district/cWQfUgW4DUDpiqDYdNEyGL"
+   }
+  ]
  },
  "20b0e1e99f": {
   "id": "20b0e1e99f",
@@ -4892,5 +4898,183 @@
   "first_seen": "2026-12-16T06:30Z",
   "pack": "p/239a7ee3c9.json",
   "photo_count": 7
+ },
+ "8323d8d92f": {
+  "id": "8323d8d92f",
+  "url": "https://www.craigslist.org/view/d/san-francisco-beautiful-2br-in-nopa/uwhwXL3jJiJzAapRuQCh1c",
+  "source": "Craigslist",
+  "run": "2026-12-16",
+  "where": "Nopa",
+  "tier": "core",
+  "price": 4695,
+  "beds": 2.0,
+  "baths": 1.0,
+  "sqft": null,
+  "title": "Beautiful 2BR in NOPA | Washer/Dryer + Stainless Steel Kitchen!",
+  "address": "312 Baker #314A",
+  "maps": "https://www.google.com/maps/search/?api=1&query=37.773749,-122.440945",
+  "lat": 37.773749,
+  "lon": -122.440945,
+  "commute": "https://www.google.com/maps?saddr=37.773749%2C-122.440945&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/17/2026&time=9%3A45am",
+  "commute_to": "1650 65th St, Emeryville",
+  "arrive_by": "9:45am",
+  "posted": "2026-12-15",
+  "overall": 7,
+  "trip": {
+   "minutes": 65,
+   "leave": "7:52am",
+   "route": "bus 5 \u2192 BART Green-N \u2192 bus 36",
+   "transfers": 2
+  },
+  "drive": {
+   "minutes": 22,
+   "no_traffic": 21,
+   "miles": 12.0,
+   "leave": "9:22am"
+  },
+  "photo_score": 6,
+  "crime": {
+   "total": 62,
+   "burglary": 10,
+   "car_breakins": 11,
+   "other_theft": 21,
+   "vandalism": 10,
+   "car_theft": 9,
+   "robbery": 1,
+   "level": "medium"
+  },
+  "crime_radius_m": 250,
+  "summary": "Small (549 sq ft) refreshed NOPA flat with bay windows and window seats, a decorative mantel, and a compact white-shaker kitchen with stainless appliances. Clean and reasonably bright, but plank laminate floors and popcorn ceilings make it feel like a generic rental update.",
+  "pros": "Washer/dryer in the unit (seen in photos), updated kitchen, good bay-window light, rent-controlled, pets OK.",
+  "cons": "Tiny for a 2BR, with laminate floors, textured ceilings, no bath photo and no parking.",
+  "scores": {
+   "light": 7,
+   "condition": 7,
+   "character": 5,
+   "kitchen": 7,
+   "bath": null
+  },
+  "red_flags": [
+   "vinyl or laminate floors"
+  ],
+  "washer_dryer": "in_unit",
+  "parking": "none",
+  "outdoor": "unknown",
+  "staged": "none",
+  "furniture_in_photos": false,
+  "email": null,
+  "furnished": false,
+  "outside": false,
+  "description": "312 Baker St, San Francisco, CA 94117 | 549 Sq Ft\nPlease call or email with the following information:\n-NAME\n-PHONE NUMBER\n-EMAIL\nPETS\nDogs Welcome\nCats Welcome\nPets under 40 lbs allowed\nPet rent- Cats $50mnth/Dogs $75mnth\nCOMMUNITY\nAmazon Lockers\nCovered Parking\nElevator\nGarage\nHigh Speed Internet\nLaundry Facilities\nPublic Transportation\nRecycling\nRent Controlled\nAPARTMENT AMENITIES\nCable Ready\nDishwasher\nEfficient Appliances\nGas Range\nHardwood Floors\nLarge Closets\nMicrowave\nRefrigerator\nWasher/Dryer in Apartment\nWindow Covering\nRESOURCES\nFor other available apartments, visit http://cl.rentsfnow.com\nAll applications are transferable and only one application for all the RentSFNow apartments is required\nThis unit is a rental unit subject to the San Francisco Rent Ordinance, which limits evictions without just cause, and which states that any waiver by a tenant of their rights under the Rent Ordinance is void as contrary to public policy.\nWe are an Equal Opportunity Housing Provider and follow all fair housing laws (U.S. Housing and Urban Development, www.hud.gov)\nSimon |\nshow contact info\n| RentSFNow",
+  "tags": [
+   "2BR / 1Ba",
+   "rent period: monthly",
+   "rent period:",
+   "monthly",
+   "cats are OK - purrr",
+   "cats are OK - purrr",
+   "apartment",
+   "apartment",
+   "dogs are OK - wooof",
+   "dogs are OK - wooof",
+   "w/d in unit",
+   "w/d in unit",
+   "no parking",
+   "no parking",
+   "no smoking",
+   "no smoking"
+  ],
+  "photos": [],
+  "first_seen": "2026-12-16T08:30Z",
+  "pack": "p/8323d8d92f.json",
+  "photo_count": 14
+ },
+ "4f656dcc00": {
+  "id": "4f656dcc00",
+  "url": "https://www.craigslist.org/view/d/san-francisco-newly-renovated-bed-bath/jqJpc2MS2kSRvz9Dj3x3ws",
+  "source": "Craigslist",
+  "run": "2026-12-16",
+  "where": "Nopa",
+  "tier": "core",
+  "price": 3495,
+  "beds": 2.0,
+  "baths": 1.0,
+  "sqft": 1036,
+  "title": "Newly renovated 2 Bed/ 1 Bath Apartment!",
+  "address": "771 Buena Vista Ave",
+  "maps": "https://www.google.com/maps/search/?api=1&query=37.768542,-122.443502",
+  "lat": 37.768542,
+  "lon": -122.443502,
+  "commute": "https://www.google.com/maps?saddr=37.768542%2C-122.443502&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/17/2026&time=9%3A45am",
+  "commute_to": "1650 65th St, Emeryville",
+  "arrive_by": "9:45am",
+  "posted": "2026-12-15",
+  "overall": 6,
+  "trip": {
+   "minutes": 64,
+   "leave": "8:23am",
+   "route": "bus 37 \u2192 Muni L \u2192 BART Red-N \u2192 bus 36",
+   "transfers": 3
+  },
+  "drive": {
+   "minutes": 24,
+   "no_traffic": 23,
+   "miles": 12.3,
+   "leave": "9:21am"
+  },
+  "photo_score": 6,
+  "crime": {
+   "total": 56,
+   "burglary": 6,
+   "car_breakins": 7,
+   "other_theft": 19,
+   "vandalism": 18,
+   "car_theft": 4,
+   "robbery": 2,
+   "level": "medium"
+  },
+  "crime_radius_m": 250,
+  "summary": "Bright, freshly painted Queen Anne Victorian flat with dark hardwood, white painted coffered ceilings, built-ins and a sunny galley kitchen with granite and a Viking fridge. Classic period character with a crisp white update, plus a shared garden out back.",
+  "pros": "Light-filled corner unit with real period detail, updated kitchen and bath, Buena Vista Park views, 1,036 sq ft for $3,495.",
+  "cons": "Laundry conflicts (tag says in-unit, description says 'Laundry in building'); the exterior looks AI-generated and the interiors are MLS sale photos, and the price is very low for the size, so check for a scam.",
+  "scores": {
+   "light": 8,
+   "condition": 8,
+   "character": 9,
+   "kitchen": 8,
+   "bath": 7
+  },
+  "red_flags": [
+   "fisheye or heavily edited photos"
+  ],
+  "washer_dryer": "unknown",
+  "parking": "other",
+  "outdoor": "shared",
+  "staged": "none",
+  "furniture_in_photos": true,
+  "email": null,
+  "furnished": false,
+  "outside": false,
+  "description": "Newly renovated 2 Bed/ 1 Bath Apartment!\nProperty Address\n771 Buena Vista Ave | San Francisco, CA 94117\nAvailable: 12/30/2026\nOffered By\nElevation Property Management |  ROHIT\nDescription\nBright and spacious 2BR apartment in a beautiful Queen Anne Victorian.\n* Updated kitchen with granite counters and new appliances\n* Split bath, plus an extra vanity in one of the bedrooms\n* Two decorative fireplaces\n* Freshly painted\n* Great views, overlooks the Buena Vista\n* Corner unit with lots of windows and light\n* Laundry in building\n* Extra storage available\nWalk Score: 95 (Daily errands do not require a car)\nTransit Score: 79 (Transit is convenient for most trips)\nBike Score: 94 (Mostly flat, excellent bike lanes)\nDetails\nBeds/Baths: 2BD/1.0BA\nSquare Feet: 1,036\nRental Terms\nRent: $3,495.00\nAvailable: 12/30/2026\nApplication Fee: $35.00\nSecurity Deposit: $3,495.00",
+  "tags": [
+   "2BR / 1Ba",
+   "1036ft 2",
+   "available dec 30",
+   "rent period: monthly",
+   "rent period:",
+   "monthly",
+   "apartment",
+   "apartment",
+   "w/d in unit",
+   "w/d in unit",
+   "off-street parking",
+   "off-street parking",
+   "no smoking",
+   "no smoking"
+  ],
+  "photos": [],
+  "first_seen": "2026-12-16T08:30Z",
+  "pack": "p/4f656dcc00.json",
+  "photo_count": 6
  }
 }

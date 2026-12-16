@@ -3664,84 +3664,6 @@
   "pack": "p/147b782fee.json",
   "photo_count": 20
  },
- "32d81ddd1b": {
-  "id": "32d81ddd1b",
-  "url": "https://www.redfin.com/CA/San-Francisco/500-Stanyan-St-94117/apartment/1659891",
-  "source": "Redfin",
-  "run": "2026-12-14",
-  "where": "San Francisco",
-  "tier": "core",
-  "price": 6100,
-  "beds": 2.0,
-  "baths": 1.0,
-  "sqft": null,
-  "title": "500 Stanyan Street - 500 Stanyan St, San Francisco, CA, 94117",
-  "address": "500 Stanyan Street - 500 Stanyan St, San Francisco, CA, 94117",
-  "maps": "https://www.google.com/maps/search/?api=1&query=37.7727497,-122.4539831",
-  "lat": 37.7727497,
-  "lon": -122.4539831,
-  "commute": "https://www.google.com/maps?saddr=37.7727497%2C-122.4539831&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/15/2026&time=9%3A45am",
-  "commute_to": "1650 65th St, Emeryville",
-  "arrive_by": "9:45am",
-  "posted": null,
-  "overall": 6,
-  "trip": {
-   "minutes": 72,
-   "leave": "8:15am",
-   "route": "bus 7 \u2192 BART Red-N \u2192 bus 36",
-   "transfers": 2
-  },
-  "drive": {
-   "minutes": 26,
-   "no_traffic": 25,
-   "miles": 12.8,
-   "leave": "9:18am"
-  },
-  "photo_score": 5,
-  "crime": {
-   "total": 41,
-   "burglary": 8,
-   "car_breakins": 5,
-   "other_theft": 18,
-   "vandalism": 6,
-   "car_theft": 4,
-   "level": "low"
-  },
-  "crime_radius_m": 250,
-  "summary": "Pre-war blue-and-gold apartment building at Stanyan and Hayes with a grand marble lobby; the unit has refinished hardwood, crown molding and a bay-windowed living room looking into trees. It reads as a plain, freshly painted older flat with a small galley kitchen and a bedroom whose single window faces a light well.",
-  "pros": "Bay windows with tree views, real hardwood and period moldings, handsome building next to Golden Gate Park and the Panhandle.",
-  "cons": "Listing text is empty: W/D unconfirmed (floor plan shows a laundry closet, but it is an illustrative 1BR plan for a listing billed as 2BR), parking and outdoor space unknown; only two unit photos, no bath photo; busy Stanyan corner on the Haight edge (medium crime, downvoted before); plain older flat at $6,100.",
-  "scores": {
-   "light": 6,
-   "condition": 6,
-   "character": 7,
-   "kitchen": 5,
-   "bath": null
-  },
-  "red_flags": [
-   "busy street"
-  ],
-  "washer_dryer": "unknown",
-  "parking": "unknown",
-  "outdoor": "unknown",
-  "staged": "none",
-  "furniture_in_photos": false,
-  "email": null,
-  "furnished": false,
-  "outside": false,
-  "description": " | ",
-  "tags": [],
-  "photos": [],
-  "first_seen": "2026-11-28T06:13Z",
-  "also_on": [
-   {
-    "source": "Zillow",
-    "url": "https://www.zillow.com/apartments/san-francisco-ca/500-stanyan-street/5XjtPV/"
-   }
-  ],
-  "pack": "p/32d81ddd1b.json",
-  "photo_count": 100
- },
  "5b6536f117": {
   "id": "5b6536f117",
   "url": "https://www.craigslist.org/view/d/san-francisco-spacious-bedroom-bath/bULGPm7HjwqkEGTv4kwXYa",
@@ -5077,14 +4999,14 @@
   "pack": "p/4f656dcc00.json",
   "photo_count": 6
  },
- "9e2b729141": {
-  "id": "9e2b729141",
-  "url": "https://www.craigslist.org/view/d/san-francisco-elegant-bed-bath-move-in/i158LAqyT3NHCK6L867WsB",
+ "e0926cbaad": {
+  "id": "e0926cbaad",
+  "url": "https://www.craigslist.org/view/d/san-francisco-elegant-bed-bath-move-in/aaRuQEQxkZ5uimugLReoeA",
   "source": "Craigslist",
   "run": "2026-12-16",
   "where": "Noe Valley",
   "tier": "core",
-  "price": 990,
+  "price": 1000,
   "beds": 4.0,
   "baths": 2.0,
   "sqft": 1735,
@@ -5120,15 +5042,15 @@
    "level": "low"
   },
   "crime_radius_m": 250,
-  "summary": "Classic white Noe Valley Victorian single-family house with a sunny parlor, wide-plank hardwood, an ornate white fireplace mantel and plaster ceiling medallions. The big butcher-block kitchen with a skylight is bright but has dated honey-oak cabinets, and the lower level holds a family room with wet bar plus a laundry room with washer and dryer.",
-  "pros": "Whole house in Noe Valley with lots of light, real period details, washer/dryer shown in photos, off-street parking, and a private deck with hot tub per the text.",
-  "cons": "The $990 price for a 4br house is almost surely a scam or bad data (text-me-your-number contact, holding fee, MLS-style photos, and a similar Elizabeth St listing was flagged as a scam in round 9); the kitchen's honey oak looks dated, the text mentions dark wood wainscoting, and the lower level has laminate floors and exposed ducts.",
+  "summary": "Whole Victorian house in Noe Valley with a sunny parlor, ornate plaster ceilings, a fireplace and wide-plank hardwood. The kitchen keeps honey oak cabinets and a vintage Wedgwood stove, and the lower level is a utilitarian laundry/family area with exposed ducts.",
+  "pros": "Single-family house with real period character, bright front room, updated walk-in shower, private deck with hot tub.",
+  "cons": "Dated oak kitchen and basement-feel lower level; $1,000 for a 4br house plus 'text me your number' is almost certainly a scam (same house as 1c87db3b87).",
   "scores": {
-   "light": 8,
+   "light": 7,
    "condition": 6,
    "character": 8,
    "kitchen": 6,
-   "bath": 7
+   "bath": 8
   },
   "red_flags": [
    "vinyl or laminate floors"
@@ -5145,7 +5067,6 @@
   "tags": [
    "4BR / 2Ba",
    "1735ft 2",
-   "available now",
    "open house dates:",
    "wednesday 2026-12-16",
    "wednesday 2026-12-16",
@@ -5178,7 +5099,295 @@
   ],
   "photos": [],
   "first_seen": "2026-12-16T10:29Z",
-  "pack": "p/9e2b729141.json",
-  "photo_count": 8
+  "also_on": [
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-elegant-bed-bath-move-in/i158LAqyT3NHCK6L867WsB"
+   }
+  ],
+  "pack": "p/e0926cbaad.json",
+  "photo_count": 7
+ },
+ "1c87db3b87": {
+  "id": "1c87db3b87",
+  "url": "https://www.craigslist.org/view/d/san-francisco-victorian-charm-meets/cCdy1WMA721LW6KpWuNt9o",
+  "source": "Craigslist",
+  "run": "2026-12-16",
+  "where": "Noe Valley",
+  "tier": "core",
+  "price": 1800,
+  "beds": 4.0,
+  "baths": 2.0,
+  "sqft": 1578,
+  "title": "Victorian Charm Meets Modern Comfort in Noe Valley",
+  "address": "",
+  "maps": "https://www.google.com/maps/search/?api=1&query=37.7587,-122.433",
+  "lat": 37.7587,
+  "lon": -122.433,
+  "commute": "https://www.google.com/maps?saddr=37.7587%2C-122.433&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/17/2026&time=9%3A45am",
+  "commute_to": "1650 65th St, Emeryville",
+  "arrive_by": "9:45am",
+  "posted": "2026-12-16",
+  "overall": 8,
+  "trip": {
+   "minutes": 56,
+   "leave": "8:31am",
+   "route": "bus 24 \u2192 Muni L \u2192 BART Red-N \u2192 bus 36",
+   "transfers": 3
+  },
+  "drive": {
+   "minutes": 23,
+   "no_traffic": 23,
+   "miles": 12.0,
+   "leave": "9:21am"
+  },
+  "photo_score": 7,
+  "crime": {
+   "total": 36,
+   "burglary": 9,
+   "car_breakins": 8,
+   "other_theft": 10,
+   "vandalism": 7,
+   "robbery": 2,
+   "level": "low"
+  },
+  "crime_radius_m": 250,
+  "summary": "Same 860 Elizabeth St Victorian: a bay-windowed parlor with ornate plaster, fireplace and glowing hardwood. The oak-and-butcher-block kitchen is dated but roomy, and the shown bath is a plain beige stall-shower room.",
+  "pros": "Whole house in Noe Valley with bay-window light, period details, in-unit W/D and a private deck.",
+  "cons": "Dated kitchen and plain second bath; $1,800 for a 4br house with the same 'text me' broker text is almost certainly a scam (duplicate of e0926cbaad).",
+  "scores": {
+   "light": 8,
+   "condition": 6,
+   "character": 8,
+   "kitchen": 6,
+   "bath": 5
+  },
+  "red_flags": [],
+  "washer_dryer": "in_unit",
+  "parking": "other",
+  "outdoor": "private",
+  "staged": "none",
+  "furniture_in_photos": false,
+  "email": null,
+  "furnished": false,
+  "outside": false,
+  "description": "Victorian Charm Meets Modern Comfort in Noe Valley\n\nThis classic white Victorian on Elizabeth Street greets you with a\ngabled facade, bay windows, a coral front door, and a wisteria-draped\npergola shading the tiled front stairway. Inside, original character\nshines through dark wood wainscoting, paneled doors, a stained-glass\nbuilt-in cabinet, and ornate plaster crown molding above wide-plank\nhardwood floors. The kitchen pairs honey oak cabinetry with a vintage\nenamel Wedgwood stove and stainless refrigerator for a blend of\nold-world charm and function. A finished lower level offers a flexible\nfamily room with a wet bar and maple cabinetry, while an airy upper\nbedroom features a vaulted ceiling, skylight, and parquet flooring.\nThe light-filled sunroom opens to a wood deck with a private hot tub,\nframed by mature greenery for added privacy. A tiled walk-in shower\nand pedestal sink complete the classic bath. Schedule a showing to\nexperience this Noe Valley gem in person.\n\nThe tenant shall be responsible for all utility, including water, gas, electricity, internet, and cable services. Smoking is strictly prohibited anywhere on the premises.\nPlease text me your phone number, and I'll reach out to you with further information.",
+  "tags": [
+   "4BR / 2Ba",
+   "1578ft 2",
+   "available now",
+   "application fee details: Refundable:'//$100 admin holding fee and +/'$29.95 application fee.",
+   "application fee details:",
+   "Refundable:'//$100 admin holding fee and +/'$29.95 application fee.",
+   "broker fee details: Rachel Green 2009341, Licensed Real Estate Realtor LL",
+   "broker fee details:",
+   "Rachel Green 2009341, Licensed Real Estate Realtor LL",
+   "listed by: Rachel Green 2009341, Licensed Real Estate Realtor LL",
+   "listed by:",
+   "Rachel Green 2009341, Licensed Real Estate Realtor LL",
+   "rent period: monthly",
+   "rent period:",
+   "monthly",
+   "cats are OK - purrr",
+   "cats are OK - purrr",
+   "house",
+   "house",
+   "dogs are OK - wooof",
+   "dogs are OK - wooof",
+   "w/d in unit",
+   "w/d in unit",
+   "off-street parking",
+   "off-street parking"
+  ],
+  "photos": [],
+  "first_seen": "2026-12-16T12:30Z",
+  "pack": "p/1c87db3b87.json",
+  "photo_count": 4
+ },
+ "4e198d46c8": {
+  "id": "4e198d46c8",
+  "url": "https://www.rent.com/apartment/500-stanyan-street-san-francisco-ca-lc6159966",
+  "source": "Rent.com",
+  "run": "2026-12-16",
+  "where": "San Francisco",
+  "tier": "core",
+  "price": 6100,
+  "beds": 2.0,
+  "baths": 1.0,
+  "sqft": null,
+  "title": "500 Stanyan Street",
+  "address": "500 Stanyan St, San Francisco, CA 94117",
+  "maps": "https://www.google.com/maps/search/?api=1&query=37.7727497,-122.4539831",
+  "lat": 37.7727497,
+  "lon": -122.4539831,
+  "commute": "https://www.google.com/maps?saddr=37.7727497%2C-122.4539831&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/17/2026&time=9%3A45am",
+  "commute_to": "1650 65th St, Emeryville",
+  "arrive_by": "9:45am",
+  "posted": null,
+  "overall": 6,
+  "trip": {
+   "minutes": 72,
+   "leave": "8:15am",
+   "route": "bus 7 \u2192 BART Red-N \u2192 bus 36",
+   "transfers": 2
+  },
+  "drive": {
+   "minutes": 26,
+   "no_traffic": 25,
+   "miles": 12.8,
+   "leave": "9:19am"
+  },
+  "photo_score": 5,
+  "crime": {
+   "total": 41,
+   "burglary": 8,
+   "car_breakins": 5,
+   "other_theft": 18,
+   "vandalism": 6,
+   "car_theft": 4,
+   "level": "low"
+  },
+  "crime_radius_m": 250,
+  "summary": "Upper-floor unit in an older corner apartment building on Stanyan by the Panhandle, with bay windows, hardwood and lots of sun. Finishes are plain rental-grade, with a dated white-appliance kitchen and a classic marble-tiled tub bath.",
+  "pros": "Very bright with bay windows, park views and hardwood floors at a believable price.",
+  "cons": "Text says common-area laundry (floor plan lists W/D, unclear), dated kitchen, no outdoor space, busy Stanyan/Hayes corner, condo-style building.",
+  "scores": {
+   "light": 8,
+   "condition": 6,
+   "character": 6,
+   "kitchen": 4,
+   "bath": 6
+  },
+  "red_flags": [
+   "busy street"
+  ],
+  "washer_dryer": "unknown",
+  "parking": "unknown",
+  "outdoor": "none",
+  "staged": "none",
+  "furniture_in_photos": false,
+  "email": null,
+  "furnished": false,
+  "outside": false,
+  "description": "Welcome to 500 Stanyan Apartments, a pet-friendly, smoke-free apartment building offering modern convenience in San Francisco's sought-after Panhandle neighborhood. This secure-access residence features gated entry, security cameras, intercom access, and common area laundry for everyday ease. Inside, high ceilings and expansive windows provide abundant natural light, complementing spacious layouts designed for comfort. The kitchen is outfitted with modern appliances, sleek countertops, and ample storage, while the large living areas and well-sized bedrooms create a functional and inviting home. Residents enjoy an online payment portal, maintenance support, and resident services for seamless urban living. Just steps from Golden Gate Park and Divisadero Apartments, with easy access to public transportation, this location puts top dining, markets, and city attractions within reach.\n\nAdditional Storage\nBicycle storage\nDishwasher\nDryer\nElevator\nGated entry\nLaundry\nOnline Payment Portal\nOversized Closets\nPet Friendly\nResident Support Service\nView\nWasher\nFloor plan 2 Bedroom 1 Bath: Additional Storage, Dishwasher, Dryer, View, Washer, Walk-in Closet",
+  "tags": [
+   "1\u20132 Beds",
+   "1 Bath",
+   "585\u2013758 Sqft",
+   "pet friendly",
+   "dishwasher",
+   "elevator"
+  ],
+  "photos": [],
+  "first_seen": "2026-11-28T06:13Z",
+  "also_on": [
+   {
+    "source": "Redfin",
+    "url": "https://www.redfin.com/CA/San-Francisco/500-Stanyan-St-94117/apartment/1659891"
+   },
+   {
+    "source": "Zillow",
+    "url": "https://www.zillow.com/apartments/san-francisco-ca/500-stanyan-street/5XjtPV/"
+   }
+  ],
+  "pack": "p/4e198d46c8.json",
+  "photo_count": 50
+ },
+ "946b693446": {
+  "id": "946b693446",
+  "url": "https://www.craigslist.org/view/d/san-francisco-welcome-to-th-avenue/m6dPZKngticipGGqh575eG",
+  "source": "Craigslist",
+  "run": "2026-12-16",
+  "where": "Sunset District",
+  "tier": "core",
+  "price": 1600,
+  "beds": 3.0,
+  "baths": 1.5,
+  "sqft": 1167,
+  "title": "Welcome to 1309 6th Avenue a spacious and updated full-floor flat",
+  "address": "",
+  "maps": "https://www.google.com/maps/search/?api=1&query=37.7593,-122.4836",
+  "lat": 37.7593,
+  "lon": -122.4836,
+  "commute": "https://www.google.com/maps?saddr=37.7593%2C-122.4836&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/17/2026&time=9%3A45am",
+  "commute_to": "1650 65th St, Emeryville",
+  "arrive_by": "9:45am",
+  "posted": "2026-12-16",
+  "overall": 4,
+  "trip": {
+   "minutes": 79,
+   "leave": "7:38am",
+   "route": "Muni N \u2192 BART Green-N \u2192 bus 36",
+   "transfers": 2
+  },
+  "drive": {
+   "minutes": 34,
+   "no_traffic": 32,
+   "miles": 14.9,
+   "leave": "9:11am"
+  },
+  "photo_score": 5,
+  "crime": {
+   "total": 27,
+   "burglary": 3,
+   "other_theft": 8,
+   "car_breakins": 6,
+   "vandalism": 6,
+   "car_theft": 4,
+   "level": "low"
+  },
+  "crime_radius_m": 250,
+  "summary": "Full-floor flat in a stucco Mediterranean building on 6th Ave in the Inner Sunset, freshly painted white with new light plank floors and French doors. Only a corner of the kitchen with dark cabinets and a half-bath toilet are shown, so it reads as a basic refresh of an older flat.",
+  "pros": "Clean refreshed white interior, full-floor layout, in-unit W/D and off-street parking claimed.",
+  "cons": "LVP floors, dated dark kitchen cabinets, few photos; $1,600 for a 3br with another agency's watermarked photos and 'text me' text is almost certainly a scam.",
+  "scores": {
+   "light": 6,
+   "condition": 6,
+   "character": 5,
+   "kitchen": 4,
+   "bath": 5
+  },
+  "red_flags": [
+   "vinyl or laminate floors"
+  ],
+  "washer_dryer": "in_unit",
+  "parking": "other",
+  "outdoor": "unknown",
+  "staged": "none",
+  "furniture_in_photos": false,
+  "email": null,
+  "furnished": false,
+  "outside": false,
+  "description": "Welcome to 1309 6th Avenue a spacious and updated full-floor flat in San Francisco's vibrant Sunset District. This 3-bedroom, 1.25-bath flat offers a bright and functional layout ideal for comfortable city living.\n\nThe flat features a combined living and dining area with large windows that flood the space with natural light. The updated kitchen is just steps away and comes equipped with modern countertops, quality appliances, and custom cabinetry perfect for cooking and entertaining.\nPlease text me your phone number, and I'll reach out to you with further information.",
+  "tags": [
+   "3BR / 1.5Ba",
+   "1167ft 2",
+   "application fee details: Refundable:'//$100 admin holding fee and +/'$29.95 application fee.",
+   "application fee details:",
+   "Refundable:'//$100 admin holding fee and +/'$29.95 application fee.",
+   "broker fee details: Rachel Green 2009341, Licensed Real Estate Realtor LL",
+   "broker fee details:",
+   "Rachel Green 2009341, Licensed Real Estate Realtor LL",
+   "listed by: Rachel Green 2009341, Licensed Real Estate Realtor LL",
+   "listed by:",
+   "Rachel Green 2009341, Licensed Real Estate Realtor LL",
+   "rent period: monthly",
+   "rent period:",
+   "monthly",
+   "cats are OK - purrr",
+   "cats are OK - purrr",
+   "house",
+   "house",
+   "dogs are OK - wooof",
+   "dogs are OK - wooof",
+   "w/d in unit",
+   "w/d in unit",
+   "off-street parking",
+   "off-street parking"
+  ],
+  "photos": [],
+  "first_seen": "2026-12-16T12:30Z",
+  "pack": "p/946b693446.json",
+  "photo_count": 5
  }
 }

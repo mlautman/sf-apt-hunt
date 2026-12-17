@@ -1872,98 +1872,6 @@
   "pack": "p/ad1b4e7f13.json",
   "photo_count": 17
  },
- "f585ebe768": {
-  "id": "f585ebe768",
-  "url": "https://www.craigslist.org/view/d/san-francisco-mid-floor-sun-drenched/kBR2TB2n5ygrKgq5Ld5tpQ",
-  "source": "Craigslist",
-  "run": "2026-12-05",
-  "where": "Outer Sunset",
-  "tier": "core",
-  "price": 5495,
-  "beds": 2.0,
-  "baths": 1.0,
-  "sqft": 1461,
-  "title": "Mid Floor, Sun-Drenched Updated 2-Bedroom Unit on Bustling Taraval Str",
-  "address": "Taraval St near 24th Ave",
-  "maps": "https://www.google.com/maps/search/?api=1&query=37.742814,-122.48105",
-  "lat": 37.742814,
-  "lon": -122.48105,
-  "commute": "https://www.google.com/maps?saddr=37.742814%2C-122.48105&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/07/2026&time=9%3A45am",
-  "commute_to": "1650 65th St, Emeryville",
-  "arrive_by": "9:45am",
-  "posted": "2026-12-04",
-  "overall": 3,
-  "trip": {
-   "minutes": 66,
-   "leave": "8:21am",
-   "route": "Muni L \u2192 BART Red-N \u2192 bus 36",
-   "transfers": 2
-  },
-  "drive": {
-   "minutes": 36,
-   "no_traffic": 31,
-   "miles": 19.2,
-   "leave": "9:09am"
-  },
-  "photo_score": 4,
-  "crime": {
-   "total": 18,
-   "burglary": 3,
-   "car_breakins": 3,
-   "other_theft": 5,
-   "vandalism": 4,
-   "car_theft": 2,
-   "robbery": 1,
-   "level": "low"
-  },
-  "crime_radius_m": 250,
-  "summary": "Mediterranean-style flat on Taraval with a big living room: three arched windows, parquet floors, a carved fireplace and plaster crown molding. The kitchen (honey-oak cabinets, white appliances, laminate counters) and the original mint-green tile bath with a pink tub are dated.",
-  "pros": "Lots of light, real period character, large rooms, sunroom, in-unit washer/dryer, on the L-Taraval line.",
-  "cons": "Dated kitchen and bath, Outer Sunset on busy Taraval with a long Emeryville commute; the description matches the Outer Sunset listing Mike downvoted as 'ugly dated' in round 2.",
-  "scores": {
-   "light": 8,
-   "condition": 4,
-   "character": 8,
-   "kitchen": 3,
-   "bath": 3
-  },
-  "red_flags": [
-   "fisheye or heavily edited photos",
-   "busy street"
-  ],
-  "washer_dryer": "in_unit",
-  "parking": "street",
-  "outdoor": "none",
-  "staged": "none",
-  "furniture_in_photos": false,
-  "email": null,
-  "furnished": false,
-  "outside": false,
-  "description": "Discover the best of the Outer Sunset in this charming, mid-floor unit located right on Taraval Street. Flooded with natural light, this spacious 2-bedroom apartment features a versatile bonus sunroom\u2014an ideal sanctuary for a bright home office, a vibrant art studio, or a peaceful reading nook overlooking the neighborhood.\nThe location is a commuter\u2019s and explorer\u2019s dream. Situated directly on the L-Taraval line, you have a seamless connection to downtown San Francisco right at your doorstep. You are steps away from the diverse culinary gems and local boutiques of the Taraval corridor, while the refreshing salt air of Ocean Beach and the lush trails of Golden Gate Park are just minutes away.\nUnit Features:\n\u2022 Mid Floor: Updated with natural light.\n\u2022 2 Bedrooms\n\u2022 1 Sun Room: Perfect bonus space for a bright home office or reading nook.\n\u2022 1 Bathroom: Convenient layout with separate bath and toilet areas.\n\u2022 Washer/dryer are in the unit\n\u2022 Street-parking only\nLease Terms:\nTenant is responsible for all utilities (water, PG&E, trash). Must have good credit, and 3x rent income. 1 yr lease minimum. No Smoking. House-trained pet with good landlord reference.\nPlease contact Keith Ye to schedule a showing, preferably via text at\nshow contact info\n.",
-  "tags": [
-   "2BR / 1Ba",
-   "1461ft 2",
-   "broker fee details: No application fee",
-   "broker fee details:",
-   "No application fee",
-   "listed by: Luminor Real Estate, DRE License: 02241060",
-   "listed by:",
-   "Luminor Real Estate, DRE License: 02241060",
-   "rent period: monthly",
-   "rent period:",
-   "monthly",
-   "apartment",
-   "apartment",
-   "w/d in unit",
-   "w/d in unit",
-   "street parking",
-   "street parking"
-  ],
-  "photos": [],
-  "first_seen": "2026-12-05T02:30Z",
-  "pack": "p/f585ebe768.json",
-  "photo_count": 18
- },
  "a0ef1344f2": {
   "id": "a0ef1344f2",
   "url": "https://www.craigslist.org/view/d/san-francisco-sunny-top-floor-2br-2ba/fxgdvgM3Xv2RFGFxh1xdKc",
@@ -2599,148 +2507,6 @@
   "first_seen": "2026-12-09T20:30Z",
   "pack": "p/0a522b434b.json",
   "photo_count": 15
- },
- "ed75b292cc": {
-  "id": "ed75b292cc",
-  "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/oDFA5WYDbKB6U1bv2dHyUC",
-  "source": "Craigslist",
-  "run": "2026-12-10",
-  "where": "Cole Valley",
-  "tier": "core",
-  "price": 6300,
-  "beds": 2.0,
-  "baths": 2.0,
-  "sqft": null,
-  "title": "Very Spacious Bright 2BR/2BA Laundry In Unit Close To Buena Vista Park",
-  "address": "1040 Ashbury",
-  "maps": "https://www.google.com/maps/search/?api=1&query=37.763992,-122.44625",
-  "lat": 37.763992,
-  "lon": -122.44625,
-  "commute": "https://www.google.com/maps?saddr=37.763992%2C-122.44625&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/11/2026&time=9%3A45am",
-  "commute_to": "1650 65th St, Emeryville",
-  "arrive_by": "9:45am",
-  "posted": "2026-12-09",
-  "overall": 8,
-  "trip": {
-   "minutes": 61,
-   "leave": "8:26am",
-   "route": "bus 37 \u2192 Muni L \u2192 BART Red-N \u2192 bus 36",
-   "transfers": 3
-  },
-  "drive": {
-   "minutes": 27,
-   "no_traffic": 25,
-   "miles": 12.8,
-   "leave": "9:18am"
-  },
-  "photo_score": 7,
-  "crime": {
-   "total": 46,
-   "burglary": 10,
-   "other_theft": 12,
-   "car_breakins": 14,
-   "vandalism": 4,
-   "car_theft": 6,
-   "level": "low"
-  },
-  "crime_radius_m": 250,
-  "summary": "Bright, freshly refreshed mid-century 2BR/2BA at 1040 Ashbury with big view windows, a white-brick fireplace and refinished oak floors throughout. Clean white Shaker kitchen with hex-marble backsplash, gas range and a washer/dryer combo, plus simply updated baths.",
-  "pros": "Big bright living room with views, real hardwood, renovated kitchen, in-unit laundry, 2 full baths.",
-  "cons": "No parking or outdoor space; plain boxy mid-century rooms, back bedrooms face a hillside; Mike called this unit 'mid, it could be fine' in round 2.",
-  "scores": {
-   "light": 8,
-   "condition": 8,
-   "character": 6,
-   "kitchen": 8,
-   "bath": 7
-  },
-  "red_flags": [],
-  "washer_dryer": "in_unit",
-  "parking": "none",
-  "outdoor": "none",
-  "staged": "none",
-  "furniture_in_photos": false,
-  "email": null,
-  "furnished": false,
-  "outside": false,
-  "description": "1040 Ashbury St #1, San Francisco, CA 94117\nFor the fastest response, text Pieter at\nshow contact info\ntoday to schedule an in-person tour!\n- Reduced $1,000 security deposit with approved credit\nTake a virtual tour: https://my.matterport.com/show/?m=tYihex59NGz\nUnit 1 Features:\n- 2 bedroom 2 bathroom unit\n- Laundry in unit\n- Hard wood floors, no carpet\n- Plenty of cabinet space in the kitchen\nClose to Buena Vista Park\nAdditional Information\n- 12-month lease term, then month-to-month\n- Rent-controlled building\n- Provided unfurnished\n- Pet-friendly, up to 70 Lbs per pet ask about our aggressive breed list for dogs: pet rent for a 25$/cat and 50$/dog\n- Utilities are not included in the monthly rent\n*square footage is estimated*\nFollow our Instagram: @brickandtimber for similar listings.\nContact:\nPieter Vos, DRE# 02213247\nAgent Phone:\nshow contact info\nFor inquiries, you may also call our office at\nshow contact info\nBrick + Timber, Inc\nwww.rentbt.com",
-  "tags": [
-   "2BR / 2Ba",
-   "available now",
-   "rent period: monthly",
-   "rent period:",
-   "monthly",
-   "cats are OK - purrr",
-   "cats are OK - purrr",
-   "apartment",
-   "apartment",
-   "dogs are OK - wooof",
-   "dogs are OK - wooof",
-   "w/d in unit",
-   "w/d in unit",
-   "no parking",
-   "no parking",
-   "no smoking",
-   "no smoking"
-  ],
-  "photos": [],
-  "first_seen": "2026-11-28T20:30Z",
-  "also_on": [
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/gBpJNpRKnrTJ7CxfQgkBY2"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/sUSbR8Nh7nx3UbqPfGj7vn"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/qzTpej1L2R5uiwycUcN12Q"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-1040-ashburydowney-2ba-wd/mZea4AmGt22itbT6m7vGMg"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/7rjHszyYqoL27BLRJMT4y7"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/4Sc2zodkNhwkQHmp34HhYf"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/pTE7sTKd9oNKtpjJp9NgtA"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/tNusa9RvQLbchnDjS1w73L"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-1040-ashbury-gorgeous-2x2/qFDLTka8zSv9KpkQN5x7pU"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-1040-ashburydowney-2ba-wd/3TXfBs7YVrJdnJExcdGTLp"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/j4CcRDjzZkUigVPBvmVP4X"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/gWNX89dur3744a6sYy32DK"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-1040-ashburydowney-2ba-wd/a3GYph5PzhC41MwiZrXq8a"
-   }
-  ],
-  "pack": "p/ed75b292cc.json",
-  "photo_count": 23
  },
  "f17ca49ba3": {
   "id": "f17ca49ba3",
@@ -3393,99 +3159,6 @@
   "pack": "p/71256c4517.json",
   "photo_count": 10
  },
- "a5c09a70f6": {
-  "id": "a5c09a70f6",
-  "url": "https://www.craigslist.org/view/d/san-francisco-78-buchananhermann/iNwsEThqaPTWbWUv6hS5ZS",
-  "source": "Craigslist",
-  "run": "2026-12-13",
-  "where": "Duboce Triangle",
-  "tier": "similar",
-  "price": 6940,
-  "beds": 2.0,
-  "baths": 1.0,
-  "sqft": 903,
-  "title": "78 Buchanan@Hermann/Parking/W+D In Unit/Nr. Whole Foods+Safeway+MUNI!",
-  "address": "78 Buchanan St. near Hermann",
-  "maps": "https://www.google.com/maps/search/?api=1&query=37.77044,-122.426683",
-  "lat": 37.77044,
-  "lon": -122.426683,
-  "commute": "https://www.google.com/maps?saddr=37.77044%2C-122.426683&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/14/2026&time=9%3A45am",
-  "commute_to": "1650 65th St, Emeryville",
-  "arrive_by": "9:45am",
-  "posted": "2026-12-13",
-  "overall": 6,
-  "trip": {
-   "minutes": 53,
-   "leave": "8:26am",
-   "route": "Muni M \u2192 bus F \u2192 bus Shell/Pow",
-   "transfers": 2
-  },
-  "drive": {
-   "minutes": 19,
-   "no_traffic": 18,
-   "miles": 11.2,
-   "leave": "9:26am"
-  },
-  "photo_score": 6,
-  "crime": {
-   "total": 226,
-   "burglary": 22,
-   "car_breakins": 20,
-   "other_theft": 133,
-   "vandalism": 28,
-   "car_theft": 8,
-   "robbery": 15,
-   "level": "high"
-  },
-  "crime_radius_m": 250,
-  "summary": "Bright upper-floor Duboce Triangle flat with bay windows, refinished honey hardwood and fresh white walls. Kitchen is newly redone in white shaker with subway tile and quartz-look counters, but the rest is a plain older rent-controlled flat with radiators and no bath shown.",
-  "pros": "In-unit W/D, lots of light from bay windows, updated kitchen, off-street parking available.",
-  "cons": "Pricey at $6,940 for 903 sq ft; parking extra $400 (subcompact only); no outdoor space or bath photo; plain older flat near Market/Church with more petty crime.",
-  "scores": {
-   "light": 8,
-   "condition": 7,
-   "character": 7,
-   "kitchen": 7,
-   "bath": null
-  },
-  "red_flags": [],
-  "washer_dryer": "in_unit",
-  "parking": "garage",
-  "outdoor": "none",
-  "staged": "none",
-  "furniture_in_photos": false,
-  "email": null,
-  "furnished": false,
-  "outside": false,
-  "description": "Text me for fastest response:\nshow contact info\nDetails\n- Building: 78 Buchanan St. #406\n- Neighborhood: Duboce Triangle\n- Rent Controlled\n- 12 Month Lease\n- $1,000 deposit with approved credit\n-Ask about our other listings\nVIRTUAL TOUR: https://my.matterport.com/show/?m=5xarGJVJoad\n*** PARKING (Subcompact Only): $400/month MOTORCYCLE: $300/month***\nAmenities\n* Cable Ready\n* Efficient Appliances\n* Range\n* Refrigerator\n* Washer/Dryer: In Unit\n* Window Covering\n* Dishwasher\nCheck out the website for more units:\nhttps://www.brickandtimber.com/\nContact me directly to view any of our available units!\nThis unit is a rental unit subject to the San Francisco Rent Ordinance, which limits evictions without just cause, and which states that any waiver by a tenant of their rights under the Rent Ordinance is void as contrary to public policy.\nBrick+Timber\nBRE 01436033",
-  "tags": [
-   "2BR / 1Ba",
-   "903ft 2",
-   "rent period: monthly",
-   "rent period:",
-   "monthly",
-   "cats are OK - purrr",
-   "cats are OK - purrr",
-   "apartment",
-   "apartment",
-   "dogs are OK - wooof",
-   "dogs are OK - wooof",
-   "w/d in unit",
-   "w/d in unit",
-   "off-street parking",
-   "off-street parking"
-  ],
-  "photos": [],
-  "first_seen": "2026-12-08T16:30Z",
-  "also_on": [
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-updated-2br-1ba-laundry/2thxbfHEDMX4BoX5wDhqfu"
-   }
-  ],
-  "pack": "p/a5c09a70f6.json",
-  "photo_count": 18
- },
  "bf4387f3c9": {
   "id": "bf4387f3c9",
   "url": "https://www.craigslist.org/view/d/san-francisco-stylish-2br-in-unit/jeMKUkSLyV514hXwJzNYCr",
@@ -4137,6 +3810,10 @@
    {
     "source": "Craigslist",
     "url": "https://www.craigslist.org/view/d/san-francisco-level-homepet/qBHPrJLyL7vJnqr1pQuAxt"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-open-thu-645pm-715pm/qBHPrJLyL7vJnqr1pQuAxt"
    }
   ],
   "pack": "p/eac279dc8e.json",
@@ -4688,5 +4365,237 @@
   "first_seen": "2026-12-16T22:29Z",
   "pack": "p/f82e8b8fac.json",
   "photo_count": 19
+ },
+ "602098db25": {
+  "id": "602098db25",
+  "url": "https://www.craigslist.org/view/d/san-francisco-1040-ashburydowney-2ba-wd/qZ6vqB1EhXejoYXD8cEQ9q",
+  "source": "Craigslist",
+  "run": "2026-12-17",
+  "where": "Ashbury Heights",
+  "tier": "similar",
+  "price": 6300,
+  "beds": 2.0,
+  "baths": 2.0,
+  "sqft": 900,
+  "title": "1040 Ashbury@Downey/2BA/W+D In Unit/Very Spacious Layout/Backyard View",
+  "address": "1040 Ashbury St. near Downey",
+  "maps": "https://www.google.com/maps/search/?api=1&query=37.763992,-122.44625",
+  "lat": 37.763992,
+  "lon": -122.44625,
+  "commute": "https://www.google.com/maps?saddr=37.763992%2C-122.44625&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/18/2026&time=9%3A45am",
+  "commute_to": "1650 65th St, Emeryville",
+  "arrive_by": "9:45am",
+  "posted": "2026-12-16",
+  "overall": 8,
+  "trip": {
+   "minutes": 61,
+   "leave": "8:26am",
+   "route": "bus 37 \u2192 Muni L \u2192 BART Red-N \u2192 bus 36",
+   "transfers": 3
+  },
+  "drive": {
+   "minutes": 26,
+   "no_traffic": 25,
+   "miles": 12.8,
+   "leave": "9:18am"
+  },
+  "photo_score": 7,
+  "crime": {
+   "total": 46,
+   "burglary": 10,
+   "other_theft": 12,
+   "car_breakins": 14,
+   "vandalism": 4,
+   "car_theft": 6,
+   "level": "low"
+  },
+  "crime_radius_m": 250,
+  "summary": "Bright mid-century flat in Ashbury Heights with big picture windows, view of rooftops and hills, fresh light oak floors and a white-brick corner fireplace. The renovated kitchen has white shaker cabinets, marble hex backsplash and stainless appliances, giving a clean, open, airy feel.",
+  "pros": "Very bright and open with large windows, refreshed floors and kitchen, 2 full baths, rent controlled.",
+  "cons": "Street parking only, no private outdoor space, washer is a compact combo unit in the kitchen, no bath photos, Haight-area crime Mike has flagged; he called this unit 'nice' then 'mid' in earlier rounds.",
+  "scores": {
+   "light": 9,
+   "condition": 8,
+   "character": 6,
+   "kitchen": 7,
+   "bath": null
+  },
+  "red_flags": [],
+  "washer_dryer": "in_unit",
+  "parking": "street",
+  "outdoor": "none",
+  "staged": "none",
+  "furniture_in_photos": false,
+  "email": null,
+  "furnished": false,
+  "outside": false,
+  "description": "Text me for fastest response:\nshow contact info\nDetails\n- Building: 1040 Ashbury St. #1\n- Neighborhood: Ashbury Heights\n- Rent Controlled\n- 12 Month Lease\n- $1,000 deposit with approved credit\n-Ask about our other listings\nVIRTUAL TOUR: https://my.matterport.com/show/?m=tYihex59NGz\n*** No garage parking available; Street parking only. ***\nAmenities\n* Cable Ready\n* Efficient Appliances\n* Range\n* Refrigerator\n* Washer/Dryer: In Unit\n* Window Covering\n* Dishwasher\nCheck out the website for more units:\nhttps://www.brickandtimber.com/\nContact me directly to view any of our available units!\nThis unit is a rental unit subject to the San Francisco Rent Ordinance, which limits evictions without just cause, and which states that any waiver by a tenant of their rights under the Rent Ordinance is void as contrary to public policy.\nBrick+Timber\nKyla Karch\nBRE 01436033",
+  "tags": [
+   "2BR / 2Ba",
+   "900ft 2",
+   "rent period: monthly",
+   "rent period:",
+   "monthly",
+   "cats are OK - purrr",
+   "cats are OK - purrr",
+   "apartment",
+   "apartment",
+   "dogs are OK - wooof",
+   "dogs are OK - wooof",
+   "w/d in unit",
+   "w/d in unit",
+   "no parking",
+   "no parking"
+  ],
+  "photos": [],
+  "first_seen": "2026-11-28T20:30Z",
+  "also_on": [
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/oDFA5WYDbKB6U1bv2dHyUC"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/gBpJNpRKnrTJ7CxfQgkBY2"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/sUSbR8Nh7nx3UbqPfGj7vn"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/qzTpej1L2R5uiwycUcN12Q"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-1040-ashburydowney-2ba-wd/mZea4AmGt22itbT6m7vGMg"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/7rjHszyYqoL27BLRJMT4y7"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/4Sc2zodkNhwkQHmp34HhYf"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/pTE7sTKd9oNKtpjJp9NgtA"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/tNusa9RvQLbchnDjS1w73L"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-1040-ashbury-gorgeous-2x2/qFDLTka8zSv9KpkQN5x7pU"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-1040-ashburydowney-2ba-wd/3TXfBs7YVrJdnJExcdGTLp"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/j4CcRDjzZkUigVPBvmVP4X"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/gWNX89dur3744a6sYy32DK"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-1040-ashburydowney-2ba-wd/a3GYph5PzhC41MwiZrXq8a"
+   }
+  ],
+  "pack": "p/602098db25.json",
+  "photo_count": 21
+ },
+ "01ba70966d": {
+  "id": "01ba70966d",
+  "url": "https://www.craigslist.org/view/d/san-francisco-78-buchananhermann/dzpANxbr8sLkSoUYiBMa2T",
+  "source": "Craigslist",
+  "run": "2026-12-17",
+  "where": "Duboce Triangle",
+  "tier": "similar",
+  "price": 6940,
+  "beds": 2.0,
+  "baths": 1.0,
+  "sqft": 903,
+  "title": "78 Buchanan@Hermann/Parking/W+D In Unit/Nr. Whole Foods+Safeway+MUNI!",
+  "address": "78 Buchanan St. near Hermann",
+  "maps": "https://www.google.com/maps/search/?api=1&query=37.77044,-122.426683",
+  "lat": 37.77044,
+  "lon": -122.426683,
+  "commute": "https://www.google.com/maps?saddr=37.77044%2C-122.426683&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/18/2026&time=9%3A45am",
+  "commute_to": "1650 65th St, Emeryville",
+  "arrive_by": "9:45am",
+  "posted": "2026-12-16",
+  "overall": 6,
+  "trip": {
+   "minutes": 53,
+   "leave": "8:26am",
+   "route": "Muni M \u2192 bus F \u2192 bus Shell/Pow",
+   "transfers": 2
+  },
+  "drive": {
+   "minutes": 19,
+   "no_traffic": 18,
+   "miles": 11.2,
+   "leave": "9:26am"
+  },
+  "photo_score": 6,
+  "crime": {
+   "total": 224,
+   "burglary": 22,
+   "car_breakins": 20,
+   "other_theft": 130,
+   "vandalism": 29,
+   "car_theft": 8,
+   "robbery": 15,
+   "level": "high"
+  },
+  "crime_radius_m": 250,
+  "summary": "Upper-floor unit in an older Duboce Triangle apartment building with bay windows, refinished oak floors, radiators and a built-in sideboard. Freshly painted and bright, with a compact white shaker kitchen, though the views are mostly of neighboring buildings.",
+  "pros": "Bright corner bays, clean refreshed finishes, in-unit W/D, walk to Whole Foods, Safeway and MUNI.",
+  "cons": "Pricey at $6,940 for 2br/1ba, parking is subcompact-only at $400/month, electric coil stove, no outdoor space, no bath photo, near Market St close to the Mission/Van Ness areas Mike avoids.",
+  "scores": {
+   "light": 8,
+   "condition": 7,
+   "character": 6,
+   "kitchen": 6,
+   "bath": null
+  },
+  "red_flags": [],
+  "washer_dryer": "in_unit",
+  "parking": "other",
+  "outdoor": "none",
+  "staged": "none",
+  "furniture_in_photos": false,
+  "email": null,
+  "furnished": false,
+  "outside": false,
+  "description": "Text me for fastest response:\nshow contact info\nDetails\n- Building: 78 Buchanan St. #406\n- Neighborhood: Duboce Triangle\n- Rent Controlled\n- 12 Month Lease\n- $1,000 deposit with approved credit\n-Ask about our other listings\nVIRTUAL TOUR: https://my.matterport.com/show/?m=5xarGJVJoad\n*** PARKING (Subcompact Only): $400/month MOTORCYCLE: $300/month***\nAmenities\n* Cable Ready\n* Efficient Appliances\n* Range\n* Refrigerator\n* Washer/Dryer: In Unit\n* Window Covering\n* Dishwasher\nCheck out the website for more units:\nhttps://www.brickandtimber.com/\nContact me directly to view any of our available units!\nThis unit is a rental unit subject to the San Francisco Rent Ordinance, which limits evictions without just cause, and which states that any waiver by a tenant of their rights under the Rent Ordinance is void as contrary to public policy.\nBrick+Timber\nBRE 01436033",
+  "tags": [
+   "2BR / 1Ba",
+   "903ft 2",
+   "available dec 22",
+   "rent period: monthly",
+   "rent period:",
+   "monthly",
+   "cats are OK - purrr",
+   "cats are OK - purrr",
+   "apartment",
+   "apartment",
+   "dogs are OK - wooof",
+   "dogs are OK - wooof",
+   "w/d in unit",
+   "w/d in unit",
+   "off-street parking",
+   "off-street parking"
+  ],
+  "photos": [],
+  "first_seen": "2026-12-17T00:30Z",
+  "pack": "p/01ba70966d.json",
+  "photo_count": 18
  }
 }

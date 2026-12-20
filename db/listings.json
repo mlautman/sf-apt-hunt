@@ -4592,95 +4592,6 @@
   "pack": "p/91a3b3be34.json",
   "photo_count": 13
  },
- "aa294e615a": {
-  "id": "aa294e615a",
-  "url": "https://www.craigslist.org/view/d/san-francisco-open-sun-1250pm-120pmtop/t95Xu4LJL6XiC6As42pNyx",
-  "source": "Craigslist",
-  "run": "2026-12-20",
-  "where": "Richmond",
-  "tier": "core",
-  "price": 6495,
-  "beds": 3.0,
-  "baths": 2.0,
-  "sqft": null,
-  "title": "OPEN SUN 12:50pm-1:20pm.Top Flr Full Flat,H/W(340 22nd Avenue)",
-  "address": "340 22nd Avenue",
-  "maps": "https://www.google.com/maps/search/?api=1&query=37.781371,-122.481601",
-  "lat": 37.781371,
-  "lon": -122.481601,
-  "commute": "https://www.google.com/maps?saddr=37.781371%2C-122.481601&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/21/2026&time=9%3A45am",
-  "commute_to": "1650 65th St, Emeryville",
-  "arrive_by": "9:45am",
-  "posted": "2026-12-19",
-  "overall": 5,
-  "trip": {
-   "minutes": 73,
-   "leave": "7:44am",
-   "route": "bus 38R \u2192 BART Green-N \u2192 bus 36",
-   "transfers": 2
-  },
-  "drive": {
-   "minutes": 35,
-   "no_traffic": 33,
-   "miles": 14.9,
-   "leave": "9:09am"
-  },
-  "photo_score": 6,
-  "crime": {
-   "total": 29,
-   "burglary": 6,
-   "car_breakins": 6,
-   "other_theft": 7,
-   "vandalism": 6,
-   "car_theft": 4,
-   "level": "low"
-  },
-  "crime_radius_m": 250,
-  "summary": "A top-floor 3br/2ba Central Richmond flat in mid-renovation, with all-white rooms, picture rails, dark plank floors and a new white shaker kitchen with marble-look counters. It reads bright and clean but plain, and the photos still show plastic-wrapped windows and an unfinished bath.",
-  "pros": "Top floor with many windows and skylights, a new kitchen, W/D provided and a walkable spot by Clement and Geary.",
-  "cons": "$6,495 plus a broker fee for a flat with only street parking and no outdoor space, laminate-look floors, unfinished-work photos and a long commute from the Richmond.",
-  "scores": {
-   "light": 7,
-   "condition": 7,
-   "character": 5,
-   "kitchen": 7,
-   "bath": 5
-  },
-  "red_flags": [
-   "vinyl or laminate floors"
-  ],
-  "washer_dryer": "in_unit",
-  "parking": "street",
-  "outdoor": "none",
-  "staged": "none",
-  "furniture_in_photos": false,
-  "email": null,
-  "furnished": false,
-  "outside": false,
-  "description": "Top, 3rd Floor 3BR/2BA Full Flat\n* $6,495/month annual lease\n* Washer and dryer\n* Skylights\n* Available: Now\nOPEN HOUSE: Sunday (12/20) 12:50pm-1:20pm\nADDRESS: 340 22nd Avenue\nTop, third floor full flat in the Central Richmond. Floors are hardwood except in baths, heat is via forced air, and flat is with bright with many windows. Open living room is near the back of the flat with the galley kitchen at the back. Washer and dryer will be provided. Kitchen's all stainless appliances include gas stove, dishwasher and microwave. Master bedroom has its own bath, which has shower-over-tub with sliding glass doors, and a skylight. It needs an armoire to hang clothing. Second bedroom has two standard closets, and third bedroom has a wall closet with sliding doors. Shared bath has shower-over-tub with sliding glass doors and a skylight as well.\nBuilding is on 22nd Avenue between Clement Street and Geary Boulevard in Little Russia. It's just half-a-block to the middle of the shopping and dining districts on Clement and Geary. Walk Score is 97, Transit Score is 70. 1 California and 38 Geary bus lines are half-a-block away as well, and line 29, which connects to the N-Judah MUNI, is only 3.5 blocks away.\nTenant pays a one-time broker's fee.\nEverest Mwamba\nDRE# 01717299\nKenney & Everest Real Estate, Inc.\nDRE# 01984640\nshow contact info\noffice\nApply at KenneyandEverest.com\nLeasing and Real Estate: Our Family Business for Over 100 Years.\nThis unit is a rental unit subject to the San Francisco Rent Ordinance, which limits evictions without just cause, and which states that any waiver by a tenant of their rights under the Rent Ordinance is void as contrary to public policy.",
-  "tags": [
-   "3BR / 2Ba",
-   "available now",
-   "open house: sunday 2026-12-20",
-   "open house:",
-   "sunday 2026-12-20",
-   "rent period: monthly",
-   "rent period:",
-   "monthly",
-   "apartment",
-   "apartment",
-   "w/d in unit",
-   "w/d in unit",
-   "street parking",
-   "street parking",
-   "no smoking",
-   "no smoking"
-  ],
-  "photos": [],
-  "first_seen": "2026-12-20T04:30Z",
-  "pack": "p/aa294e615a.json",
-  "photo_count": 17
- },
  "21abddecf8": {
   "id": "21abddecf8",
   "url": "https://www.craigslist.org/view/d/san-francisco-exceptional-2br-1ba/eUHtyPErS4Td8uxjiPh7kp",
@@ -4879,5 +4790,100 @@
   "first_seen": "2026-12-20T08:29Z",
   "pack": "p/8854198500.json",
   "photo_count": 6
+ },
+ "f684ea9ca6": {
+  "id": "f684ea9ca6",
+  "url": "https://www.craigslist.org/view/d/san-francisco-open-sun-1250pm-120pmtop/2U3T496soyNZrS7gLGrSQg",
+  "source": "Craigslist",
+  "run": "2026-12-20",
+  "where": "Richmond",
+  "tier": "core",
+  "price": 6495,
+  "beds": 3.0,
+  "baths": 2.0,
+  "sqft": null,
+  "title": "OPEN SUN 12:50pm-1:20pm.Top Flr Full Flat,H/W(340 22nd Avenue)",
+  "address": "340 22nd Avenue",
+  "maps": "https://www.google.com/maps/search/?api=1&query=37.781371,-122.481601",
+  "lat": 37.781371,
+  "lon": -122.481601,
+  "commute": "https://www.google.com/maps?saddr=37.781371%2C-122.481601&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/21/2026&time=9%3A45am",
+  "commute_to": "1650 65th St, Emeryville",
+  "arrive_by": "9:45am",
+  "posted": "2026-12-20",
+  "overall": 5,
+  "trip": {
+   "minutes": 73,
+   "leave": "7:44am",
+   "route": "bus 38R \u2192 BART Green-N \u2192 bus 36",
+   "transfers": 2
+  },
+  "drive": {
+   "minutes": 35,
+   "no_traffic": 33,
+   "miles": 14.9,
+   "leave": "9:09am"
+  },
+  "photo_score": 6,
+  "crime": {
+   "total": 29,
+   "burglary": 6,
+   "car_breakins": 6,
+   "other_theft": 7,
+   "vandalism": 6,
+   "car_theft": 4,
+   "level": "low"
+  },
+  "crime_radius_m": 250,
+  "summary": "Freshly renovated top-floor full flat in the Central Richmond with white walls, plenty of windows plus skylights, and a crisp white shaker kitchen with marble-look stone and new stainless appliances. Photos were taken mid-renovation (windows papered, bath still taped in plastic), and the plank floors read as laminate despite the listing saying hardwood.",
+  "pros": "Top floor, bright, newly renovated 3BR/2BA with a new kitchen, in-unit W/D, and a half-block walk to Clement/Geary.",
+  "cons": "Street parking only, no outdoor space, unfinished bath shown, laminate-looking floors, broker fee, and a longer commute to Emeryville from the Richmond.",
+  "scores": {
+   "light": 7,
+   "condition": 7,
+   "character": 5,
+   "kitchen": 8,
+   "bath": 5
+  },
+  "red_flags": [
+   "vinyl or laminate floors"
+  ],
+  "washer_dryer": "in_unit",
+  "parking": "street",
+  "outdoor": "none",
+  "staged": "none",
+  "furniture_in_photos": false,
+  "email": null,
+  "furnished": false,
+  "outside": false,
+  "description": "Top, 3rd Floor 3BR/2BA Full Flat\n* $6,495/month annual lease\n* Washer and dryer\n* Skylights\n* Available: Now\nOPEN HOUSE: Sunday (12/20) 12:50pm-1:20pm\nADDRESS: 340 22nd Avenue\nTop, third floor full flat in the Central Richmond. Floors are hardwood except in baths, heat is via forced air, and flat is with bright with many windows. Open living room is near the back of the flat with the galley kitchen at the back. Washer and dryer will be provided. Kitchen's all stainless appliances include gas stove, dishwasher and microwave. Master bedroom has its own bath, which has shower-over-tub with sliding glass doors, and a skylight. It needs an armoire to hang clothing. Second bedroom has two standard closets, and third bedroom has a wall closet with sliding doors. Shared bath has shower-over-tub with sliding glass doors and a skylight as well.\nBuilding is on 22nd Avenue between Clement Street and Geary Boulevard in Little Russia. It's just half-a-block to the middle of the shopping and dining districts on Clement and Geary. Walk Score is 97, Transit Score is 70. 1 California and 38 Geary bus lines are half-a-block away as well, and line 29, which connects to the N-Judah MUNI, is only 3.5 blocks away.\nTenant pays a one-time broker's fee.\nEverest Mwamba\nDRE# 01717299\nKenney & Everest Real Estate, Inc.\nDRE# 01984640\nshow contact info\noffice\nApply at KenneyandEverest.com\nLeasing and Real Estate: Our Family Business for Over 100 Years.\nThis unit is a rental unit subject to the San Francisco Rent Ordinance, which limits evictions without just cause, and which states that any waiver by a tenant of their rights under the Rent Ordinance is void as contrary to public policy.",
+  "tags": [
+   "3BR / 2Ba",
+   "available now",
+   "open house: sunday 2026-12-20",
+   "open house:",
+   "sunday 2026-12-20",
+   "rent period: monthly",
+   "rent period:",
+   "monthly",
+   "apartment",
+   "apartment",
+   "w/d in unit",
+   "w/d in unit",
+   "street parking",
+   "street parking",
+   "no smoking",
+   "no smoking"
+  ],
+  "photos": [],
+  "first_seen": "2026-12-20T04:30Z",
+  "also_on": [
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-open-sun-1250pm-120pmtop/t95Xu4LJL6XiC6As42pNyx"
+   }
+  ],
+  "pack": "p/f684ea9ca6.json",
+  "photo_count": 17
  }
 }

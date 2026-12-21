@@ -767,84 +767,6 @@
   "pack": "p/20b6579d19.json",
   "photo_count": 13
  },
- "b63b96614e": {
-  "id": "b63b96614e",
-  "url": "https://www.zillow.com/apartments/san-francisco-ca/2000-post/5XjRNn/",
-  "source": "Zillow",
-  "run": "2026-11-30",
-  "where": "San Francisco",
-  "tier": "similar",
-  "price": 6598,
-  "beds": 2.0,
-  "baths": 2.0,
-  "sqft": null,
-  "title": "Apartment for rent",
-  "address": "2000 Post St, San Francisco, CA 94115",
-  "maps": "https://www.google.com/maps/search/?api=1&query=37.785238,-122.435444",
-  "lat": 37.785238,
-  "lon": -122.435444,
-  "commute": "https://www.google.com/maps?saddr=37.785238%2C-122.435444&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/01/2026&time=9%3A45am",
-  "commute_to": "1650 65th St, Emeryville",
-  "arrive_by": "9:45am",
-  "posted": null,
-  "overall": 5,
-  "trip": {
-   "minutes": 60,
-   "leave": "8:27am",
-   "route": "bus 38R \u2192 BART Red-N \u2192 bus 36",
-   "transfers": 2
-  },
-  "drive": {
-   "minutes": 26,
-   "no_traffic": 23,
-   "miles": 12.5,
-   "leave": "9:19am"
-  },
-  "photo_score": 6,
-  "crime": {
-   "total": 128,
-   "burglary": 13,
-   "other_theft": 53,
-   "car_breakins": 26,
-   "vandalism": 18,
-   "car_theft": 14,
-   "robbery": 4,
-   "level": "high"
-  },
-  "crime_radius_m": 250,
-  "summary": "Loft-style renovated unit with exposed concrete ceiling, ducts and a sleek white and gray kitchen. Only two room photos; the rest are the pool, courtyard, clubroom and an aerial.",
-  "pros": "Fresh modern kitchen, garage parking, pool and courtyard in the building.",
-  "cons": "Laundry not stated, only a few interior photos, ground-floor unit at street level, gray vinyl plank, building marketing photos not a specific unit.",
-  "scores": {
-   "light": 6,
-   "condition": 8,
-   "character": 5,
-   "kitchen": 8,
-   "bath": null
-  },
-  "red_flags": [
-   "vinyl or laminate floors"
-  ],
-  "washer_dryer": "unknown",
-  "parking": "garage",
-  "outdoor": "shared",
-  "staged": "none",
-  "furniture_in_photos": true,
-  "email": null,
-  "furnished": false,
-  "outside": false,
-  "description": "2000 Post features stylish studio, one, and two bedroom apartments with sophisticated amenities in desirable Lower Pacific Heights.\n\n2000 Post boasts remarkable amenities and well-appointed apartments in San Francisco's Pacific Heights neighborhood. Enjoy 9-ft ceilings, walk-in closets, and expansive bay windows. This San Francisco apartment community features world-class amenities including a swimming pool, sauna, and fitness center. 2000 Post's lower Pacific Heights location provides proximity to bus transit and the 101 and 80 Freeways, as well as several prestigious schools and bustling Fillmore Street and Japan Town. Visit 2000 Post today and experience the best of luxury living in San Francisco. These units are rental units subject to the San Francisco Rent Ordinance, which limits evictions without just cause, and which states that any waiver by a tenant of their rights under the Rent Ordinance is void as contrary to public policy.\n\nCooling: Ceiling Fan\nFlooring: Wood Plank Flooring\nBlack Appliances\nCharcoal On White Finish Package\nFireplace\nFurnished: Furnished Apartments Available\nGranite Countertops\nMaple On Coffee Finish Package\nPremium Bathroom Fixtures\nQuartz Countertops\nShort Term Lease Available\nSmart Home + Internet Package\nStainless Steel Appliances\nStreaming TV Delivered By Directv (one Month Free)\nTile Backsplash\nUpdated Interior\nWhite On Grey Finish Package\nCommunity Rooms: Fitness Center\nCommunity Rooms: Resident Lounge\nSwimming Pool\nOutdoor common areas: Barbecue: Resident Grilling Area\nOutdoor common areas: Zen Garden\nSecurity: Controlled Access\nServices & facilities: Elevator\nServices & facilities: Guest Suite: Guest Room\nServices & facilities: Package Service: 24-Hour Package Lockers\nServices & facilities: Storage Space: On-Site Storage\nView description: Garden View\nView description: Pacific Heights View\nView description: Park View\nParking: Covered Parking: Parking Garage\nParking: Garage Lot\nAirbnb-Friendly\nBay Windows\nBi-Weekly Payment Program\nBuild Credit Score With Rent Track\nCloset: Large Closet\nDeposit Free With Rhino\nElectric Vehicle Charging Stations\nHome Purchase Plan\nLifestyle Services Powered By Amenify\nMoving Services With Move Matcher\nOn-Site Zip Cars Available\nPet Friendly\nResident App\nSeveral Finish Package Options\nShort Term Leases Available\nVaulted Ceilings: Vaulted Ceiling\nWhirlpool Spa",
-  "tags": [
-   "304 units",
-   "built in 1987",
-   "parking: covered parking: parking garage",
-   "parking: garage lot"
-  ],
-  "photos": [],
-  "first_seen": "2026-11-28T06:07Z",
-  "pack": "p/b63b96614e.json",
-  "photo_count": 42
- },
  "63f6211312": {
   "id": "63f6211312",
   "url": "https://www.craigslist.org/view/d/san-francisco-charming-remodeled/o22y7Hof1HuiXZRJfZAWXU",
@@ -4414,5 +4336,91 @@
   ],
   "pack": "p/a1e88c2288.json",
   "photo_count": 9
+ },
+ "26c982f0b9": {
+  "id": "26c982f0b9",
+  "url": "https://www.rent.com/apartment/2000-post-san-francisco-ca-lc5915972",
+  "source": "Rent.com",
+  "run": "2026-12-21",
+  "where": "San Francisco",
+  "tier": "similar",
+  "price": 6252,
+  "beds": 2.0,
+  "baths": 1.0,
+  "sqft": null,
+  "title": "2000 Post",
+  "address": "2000 Post St, San Francisco, CA 94115",
+  "maps": "https://www.google.com/maps/search/?api=1&query=37.7852721,-122.4355848",
+  "lat": 37.7852721,
+  "lon": -122.4355848,
+  "commute": "https://www.google.com/maps?saddr=37.7852721%2C-122.4355848&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/22/2026&time=9%3A45am",
+  "commute_to": "1650 65th St, Emeryville",
+  "arrive_by": "9:45am",
+  "posted": null,
+  "overall": 6,
+  "trip": {
+   "minutes": 60,
+   "leave": "8:27am",
+   "route": "bus 38R \u2192 BART Red-N \u2192 bus 36",
+   "transfers": 2
+  },
+  "drive": {
+   "minutes": 27,
+   "no_traffic": 24,
+   "miles": 12.5,
+   "leave": "9:18am"
+  },
+  "photo_score": 6,
+  "crime": {
+   "total": 60,
+   "burglary": 11,
+   "other_theft": 22,
+   "car_breakins": 17,
+   "vandalism": 5,
+   "car_theft": 5,
+   "level": "medium"
+  },
+  "crime_radius_m": 250,
+  "summary": "Modern loft-style unit in a large Lower Pac Heights complex, with exposed ductwork, gray plank floors and a sleek white-and-charcoal kitchen. It feels clean and new but generic, and the living room photo shows a street-level window.",
+  "pros": "Updated kitchen with quartz and stainless steel, garage parking ($360/mo), pool, BBQ courtyard and gym.",
+  "cons": "In-unit W/D not confirmed, no bath photo, large corporate complex not a house, LVP floors, possible ground-floor unit, $6,252 for 2br/1ba.",
+  "scores": {
+   "light": 6,
+   "condition": 8,
+   "character": 4,
+   "kitchen": 8,
+   "bath": null
+  },
+  "red_flags": [
+   "vinyl or laminate floors"
+  ],
+  "washer_dryer": "unknown",
+  "parking": "garage",
+  "outdoor": "shared",
+  "staged": "none",
+  "furniture_in_photos": true,
+  "email": null,
+  "furnished": false,
+  "outside": false,
+  "description": "2000 Post features stylish studio, one, and two bedroom apartments with sophisticated amenities in desirable Lower Pacific Heights.\n\n2000 Post boasts remarkable amenities and well-appointed apartments in San Francisco's Pacific Heights neighborhood. Enjoy 9-ft ceilings, walk-in closets, and expansive bay windows. This San Francisco apartment community features world-class amenities including a swimming pool, sauna, and fitness center. 2000 Post's lower Pacific Heights location provides proximity to bus transit and the 101 and 80 Freeways, as well as several prestigious schools and bustling Fillmore Street and Japan Town. Visit 2000 Post today and experience the best of luxury living in San Francisco. These units are rental units subject to the San Francisco Rent Ordinance, which limits evictions without just cause, and which states that any waiver by a tenant of their rights under the Rent Ordinance is void as contrary to public policy.\n\nAdditional Storage\nAirbnb-friendly\nBarbecue Area\nBay windows\nBi-weekly payment program\nBuild credit score with RentTrack\nCeiling Fan\nCharcoal on white finish package\nCloset built-ins\nControlled Access\nDeposit free with Rhino\nEV Charging Stations\nElevator\nFireplace\nFitness Center\nFlooring: Wood\nFurnished\nGarage Detached\nGarden\nGranite countertops\nGuest Room\nHome purchase plan\nLarge Closets\nLaundry\nLifestyle services powered by Amenify\nMaple on coffee finish package\nMoving services with Move Matcher\nOn-site ZipCars available\nPackage Receiving\nPark view\nPet Friendly\nPet friendly\nPool\nPremium bathroom fixtures\nQuartz countertops\nResident App\nSeveral finish package options\nShort term lease available\nSmart Home + Internet package\nSpa\nStainless Steel Appliances\nStreamingTV delivered by DIRECTV (One Month Free)\nTV Lounge\nTile backsplash\nUpdated interior\nVaulted Ceiling\nWhite on grey finish package\nWood plank flooring\nParking: Garage Lot, fee $360\nFloor plan Steiner (B2A) - Short Term: Additional Storage, Ceiling Fan, Controlled Access, Fireplace, Furnished, Large Closets, Vaulted Ceiling\nFloor plan Steiner (B2A): Additional Storage, Ceiling Fan, Controlled Access, Fireplace, Furnished, Large Closets, Vaulted Ceiling",
+  "tags": [
+   "Studio\u20132 Beds",
+   "1\u20132 Baths",
+   "475\u2013925 Sqft",
+   "pet friendly",
+   "fitness center",
+   "controlled access",
+   "elevator"
+  ],
+  "photos": [],
+  "first_seen": "2026-11-28T06:07Z",
+  "also_on": [
+   {
+    "source": "Zillow",
+    "url": "https://www.zillow.com/apartments/san-francisco-ca/2000-post/5XjRNn/"
+   }
+  ],
+  "pack": "p/26c982f0b9.json",
+  "photo_count": 65
  }
 }

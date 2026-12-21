@@ -4595,9 +4595,9 @@
   "pack": "p/eb4afd5dfe.json",
   "photo_count": 10
  },
- "e61069ab92": {
-  "id": "e61069ab92",
-  "url": "https://www.craigslist.org/view/d/san-francisco-wonderful-1600-sqft-bed/hnbwKTJNLKusaKNLt9vj5J",
+ "a1e88c2288": {
+  "id": "a1e88c2288",
+  "url": "https://www.craigslist.org/view/d/san-francisco-beautiful-and-spacious/v9dkcgo7eU7umumUtz8LgJ",
   "source": "Craigslist",
   "run": "2026-12-21",
   "where": "Inner Sunset",
@@ -4606,7 +4606,7 @@
   "beds": 3.0,
   "baths": 2.0,
   "sqft": 1600,
-  "title": "Wonderful 1600 Sqft, 3 bed 2 bath home in SF",
+  "title": "Beautiful and Spacious full length 3 bedroom / 2 bath",
   "address": "",
   "maps": "https://www.google.com/maps/search/?api=1&query=37.7637,-122.4598",
   "lat": 37.7637,
@@ -4615,7 +4615,7 @@
   "commute_to": "1650 65th St, Emeryville",
   "arrive_by": "9:45am",
   "posted": "2026-12-20",
-  "overall": 7,
+  "overall": 8,
   "trip": {
    "minutes": 66,
    "leave": "7:51am",
@@ -4628,7 +4628,7 @@
    "miles": 13.5,
    "leave": "9:16am"
   },
-  "photo_score": 7,
+  "photo_score": 8,
   "crime": {
    "total": 25,
    "burglary": 2,
@@ -4640,15 +4640,15 @@
    "level": "low"
   },
   "crime_radius_m": 250,
-  "summary": "Freshly renovated, empty Inner Sunset flat with light plank floors, white walls, and a bright tree-view living room opening onto a private balcony. The rest is plain and somewhat dim, with a white-cabinet black-granite kitchen, modern white baths, and an open living/kitchen layout with a gas fireplace.",
-  "pros": "Updated and clean, big bright living room with balcony, attached garage, in-unit W/D (in garage), 3br/2ba 1600 sqft in preferred Inner Sunset.",
-  "cons": "Floors look like laminate/LVP despite 'hardwood' claim, bedrooms are dim and face a lightwell, little period character, and the W/D sits in the garage.",
+  "summary": "Freshly renovated, empty Inner Sunset full-floor flat with light wood-look floors, white walls and an open living/kitchen layout around a gas fireplace. The rear living room has big windows and a slider to a balcony facing tall trees, and the front bedrooms get good sun.",
+  "pros": "Inner Sunset (preferred), 3br/2ba 1600 sq ft, bright open living room with balcony, updated second bath, attached garage with dedicated stacked W/D, shared yard.",
+  "cons": "Floors look like LVP rather than hardwood, plain boxy character, kitchen is serviceable painted cabinets and black granite, one bath dated, one bedroom faces a lightwell; duplicate of e301b94a9b.",
   "scores": {
-   "light": 7,
-   "condition": 7,
-   "character": 4,
+   "light": 8,
+   "condition": 8,
+   "character": 5,
    "kitchen": 6,
-   "bath": 7
+   "bath": 6
   },
   "red_flags": [
    "vinyl or laminate floors"
@@ -4661,7 +4661,7 @@
   "email": null,
   "furnished": false,
   "outside": false,
-  "description": "This is a Beautiful and spacious 3-bedroom, 2-bath flat located on a quiet, tree-lined street in San Francisco\u2019s Inner Sunset on 1347 3rd Ave. Features include a large eat-in kitchen with stainless-steel appliances, spacious living and dining areas, private balcony, hardwood floors, generous closet space, and in-unit laundry facilities in the garage. Enjoy shared outdoor space with upcoming backyard and patio upgrades, plus parking.\nConveniently located near Golden Gate Park, UCSF Parnassus, Irving Street shops and restaurants, and N-Judah Muni transit, offering a great blend of comfort, space, and convenience.\nFor more information\nshow contact info\nFlexible lease chance\nEqual housing opportunity",
+  "description": "This is a Beautiful and spacious 3-bedroom, 2-bath flat located on a quiet, tree-lined street in San Francisco\u2019s Inner Sunset on 1347 3rd Ave. Features include a large eat-in kitchen with stainless-steel appliances, spacious living and dining areas, private balcony, hardwood floors, generous closet space, and in-unit laundry facilities in the garage. Enjoy shared outdoor space with upcoming backyard and patio upgrades, plus parking.\nConveniently located near Golden Gate Park, UCSF Parnassus, Irving Street shops and restaurants, and N-Judah Muni transit, offering a great blend of comfort, space, and convenience.\nFor more information\nshow contact info\nEqual housing opportunity\nFlexible lease chance",
   "tags": [
    "3BR / 2Ba",
    "1600ft 2",
@@ -4682,7 +4682,13 @@
   ],
   "photos": [],
   "first_seen": "2026-12-21T00:29Z",
-  "pack": "p/e61069ab92.json",
+  "also_on": [
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-wonderful-1600-sqft-bed/hnbwKTJNLKusaKNLt9vj5J"
+   }
+  ],
+  "pack": "p/a1e88c2288.json",
   "photo_count": 9
  }
 }

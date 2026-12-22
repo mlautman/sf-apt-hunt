@@ -2361,150 +2361,6 @@
   "pack": "p/f82e8b8fac.json",
   "photo_count": 19
  },
- "602098db25": {
-  "id": "602098db25",
-  "url": "https://www.craigslist.org/view/d/san-francisco-1040-ashburydowney-2ba-wd/qZ6vqB1EhXejoYXD8cEQ9q",
-  "source": "Craigslist",
-  "run": "2026-12-17",
-  "where": "Ashbury Heights",
-  "tier": "similar",
-  "price": 6300,
-  "beds": 2.0,
-  "baths": 2.0,
-  "sqft": 900,
-  "title": "1040 Ashbury@Downey/2BA/W+D In Unit/Very Spacious Layout/Backyard View",
-  "address": "1040 Ashbury St. near Downey",
-  "maps": "https://www.google.com/maps/search/?api=1&query=37.763992,-122.44625",
-  "lat": 37.763992,
-  "lon": -122.44625,
-  "commute": "https://www.google.com/maps?saddr=37.763992%2C-122.44625&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/18/2026&time=9%3A45am",
-  "commute_to": "1650 65th St, Emeryville",
-  "arrive_by": "9:45am",
-  "posted": "2026-12-16",
-  "overall": 8,
-  "trip": {
-   "minutes": 61,
-   "leave": "8:26am",
-   "route": "bus 37 \u2192 Muni L \u2192 BART Red-N \u2192 bus 36",
-   "transfers": 3
-  },
-  "drive": {
-   "minutes": 26,
-   "no_traffic": 25,
-   "miles": 12.8,
-   "leave": "9:18am"
-  },
-  "photo_score": 7,
-  "crime": {
-   "total": 46,
-   "burglary": 10,
-   "other_theft": 12,
-   "car_breakins": 14,
-   "vandalism": 4,
-   "car_theft": 6,
-   "level": "low"
-  },
-  "crime_radius_m": 250,
-  "summary": "Bright mid-century flat in Ashbury Heights with big picture windows, view of rooftops and hills, fresh light oak floors and a white-brick corner fireplace. The renovated kitchen has white shaker cabinets, marble hex backsplash and stainless appliances, giving a clean, open, airy feel.",
-  "pros": "Very bright and open with large windows, refreshed floors and kitchen, 2 full baths, rent controlled.",
-  "cons": "Street parking only, no private outdoor space, washer is a compact combo unit in the kitchen, no bath photos, Haight-area crime Mike has flagged; he called this unit 'nice' then 'mid' in earlier rounds.",
-  "scores": {
-   "light": 9,
-   "condition": 8,
-   "character": 6,
-   "kitchen": 7,
-   "bath": null
-  },
-  "red_flags": [],
-  "washer_dryer": "in_unit",
-  "parking": "street",
-  "outdoor": "none",
-  "staged": "none",
-  "furniture_in_photos": false,
-  "email": null,
-  "furnished": false,
-  "outside": false,
-  "description": "Text me for fastest response:\nshow contact info\nDetails\n- Building: 1040 Ashbury St. #1\n- Neighborhood: Ashbury Heights\n- Rent Controlled\n- 12 Month Lease\n- $1,000 deposit with approved credit\n-Ask about our other listings\nVIRTUAL TOUR: https://my.matterport.com/show/?m=tYihex59NGz\n*** No garage parking available; Street parking only. ***\nAmenities\n* Cable Ready\n* Efficient Appliances\n* Range\n* Refrigerator\n* Washer/Dryer: In Unit\n* Window Covering\n* Dishwasher\nCheck out the website for more units:\nhttps://www.brickandtimber.com/\nContact me directly to view any of our available units!\nThis unit is a rental unit subject to the San Francisco Rent Ordinance, which limits evictions without just cause, and which states that any waiver by a tenant of their rights under the Rent Ordinance is void as contrary to public policy.\nBrick+Timber\nKyla Karch\nBRE 01436033",
-  "tags": [
-   "2BR / 2Ba",
-   "900ft 2",
-   "rent period: monthly",
-   "rent period:",
-   "monthly",
-   "cats are OK - purrr",
-   "cats are OK - purrr",
-   "apartment",
-   "apartment",
-   "dogs are OK - wooof",
-   "dogs are OK - wooof",
-   "w/d in unit",
-   "w/d in unit",
-   "no parking",
-   "no parking"
-  ],
-  "photos": [],
-  "first_seen": "2026-11-28T20:30Z",
-  "also_on": [
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/oDFA5WYDbKB6U1bv2dHyUC"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/gBpJNpRKnrTJ7CxfQgkBY2"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/sUSbR8Nh7nx3UbqPfGj7vn"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/qzTpej1L2R5uiwycUcN12Q"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-1040-ashburydowney-2ba-wd/mZea4AmGt22itbT6m7vGMg"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/7rjHszyYqoL27BLRJMT4y7"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/4Sc2zodkNhwkQHmp34HhYf"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/pTE7sTKd9oNKtpjJp9NgtA"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/tNusa9RvQLbchnDjS1w73L"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-1040-ashbury-gorgeous-2x2/qFDLTka8zSv9KpkQN5x7pU"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-1040-ashburydowney-2ba-wd/3TXfBs7YVrJdnJExcdGTLp"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/j4CcRDjzZkUigVPBvmVP4X"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-bright-2br/gWNX89dur3744a6sYy32DK"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-1040-ashburydowney-2ba-wd/a3GYph5PzhC41MwiZrXq8a"
-   }
-  ],
-  "pack": "p/602098db25.json",
-  "photo_count": 21
- },
  "01ba70966d": {
   "id": "01ba70966d",
   "url": "https://www.craigslist.org/view/d/san-francisco-78-buchananhermann/dzpANxbr8sLkSoUYiBMa2T",
@@ -4232,5 +4088,96 @@
   "first_seen": "2026-12-22T08:29Z",
   "pack": "p/6a4ed2b865.json",
   "photo_count": 15
+ },
+ "5399cbb800": {
+  "id": "5399cbb800",
+  "url": "https://www.craigslist.org/view/d/san-francisco-1040-ashburydowney-2ba-wd/oR1nZTFBnjDnWHcE1h8fzE",
+  "source": "Craigslist",
+  "run": "2026-12-22",
+  "where": "Ashbury Heights",
+  "tier": "similar",
+  "price": 6300,
+  "beds": 2.0,
+  "baths": 2.0,
+  "sqft": 900,
+  "title": "1040 Ashbury@Downey/2BA/W+D In Unit/Very Spacious Layout/Backyard View",
+  "address": "1040 Ashbury St. near Downey",
+  "maps": "https://www.google.com/maps/search/?api=1&query=37.763992,-122.44625",
+  "lat": 37.763992,
+  "lon": -122.44625,
+  "commute": "https://www.google.com/maps?saddr=37.763992%2C-122.44625&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/23/2026&time=9%3A45am",
+  "commute_to": "1650 65th St, Emeryville",
+  "arrive_by": "9:45am",
+  "posted": "2026-12-22",
+  "overall": 8,
+  "trip": {
+   "minutes": 61,
+   "leave": "8:26am",
+   "route": "bus 37 \u2192 Muni L \u2192 BART Red-N \u2192 bus 36",
+   "transfers": 3
+  },
+  "drive": {
+   "minutes": 26,
+   "no_traffic": 25,
+   "miles": 12.8,
+   "leave": "9:18am"
+  },
+  "photo_score": 7,
+  "crime": {
+   "total": 44,
+   "burglary": 9,
+   "other_theft": 11,
+   "car_breakins": 14,
+   "vandalism": 4,
+   "car_theft": 6,
+   "level": "low"
+  },
+  "crime_radius_m": 250,
+  "summary": "Bright, open mid-century flat with wide picture windows, glossy oak floors and a white brick corner fireplace. The kitchen is freshly redone with white shaker cabinets, marble-look hex tile and stainless appliances, though the rooms are otherwise plain.",
+  "pros": "In-unit washer/dryer, big view windows, real hardwood, renovated kitchen, 2 baths; Mike called an earlier 1040 Ashbury #1 listing \"nice\".",
+  "cons": "No garage (street parking only), no confirmed outdoor space beyond a backyard view, plain boxy rooms; Mike later called a 1040 Ashbury listing \"mid\".",
+  "scores": {
+   "light": 8,
+   "condition": 8,
+   "character": 6,
+   "kitchen": 8,
+   "bath": null
+  },
+  "red_flags": [
+   "wide-angle 3D-tour stills exaggerate room size",
+   "surface-mounted wiring conduit on living room walls and ceiling",
+   "high, short bedroom window facing a hillside",
+   "no bathroom photos in the scored set"
+  ],
+  "washer_dryer": "in_unit",
+  "parking": "street",
+  "outdoor": "unknown",
+  "staged": "none",
+  "furniture_in_photos": false,
+  "email": null,
+  "furnished": false,
+  "outside": false,
+  "description": "Text me for fastest response:\nshow contact info\nDetails\n- Building: 1040 Ashbury St. #1\n- Neighborhood: Ashbury Heights\n- Rent Controlled\n- 12 Month Lease\n- $1,000 deposit with approved credit\n-Ask about our other listings\nVIRTUAL TOUR: https://my.matterport.com/show/?m=tYihex59NGz\n*** No garage parking available; Street parking only. ***\nAmenities\n* Cable Ready\n* Efficient Appliances\n* Range\n* Refrigerator\n* Washer/Dryer: In Unit\n* Window Covering\n* Dishwasher\nCheck out the website for more units:\nhttps://www.brickandtimber.com/\nContact me directly to view any of our available units!\nThis unit is a rental unit subject to the San Francisco Rent Ordinance, which limits evictions without just cause, and which states that any waiver by a tenant of their rights under the Rent Ordinance is void as contrary to public policy.\nBrick+Timber\nKyla Karch\nBRE 01436033",
+  "tags": [
+   "2BR / 2Ba",
+   "900ft 2",
+   "rent period: monthly",
+   "rent period:",
+   "monthly",
+   "cats are OK - purrr",
+   "cats are OK - purrr",
+   "apartment",
+   "apartment",
+   "dogs are OK - wooof",
+   "dogs are OK - wooof",
+   "w/d in unit",
+   "w/d in unit",
+   "no parking",
+   "no parking"
+  ],
+  "photos": [],
+  "first_seen": "2026-12-22T10:29Z",
+  "pack": "p/5399cbb800.json",
+  "photo_count": 21
  }
 }

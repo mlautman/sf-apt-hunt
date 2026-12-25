@@ -3473,5 +3473,93 @@
   "first_seen": "2026-12-25T02:29Z",
   "pack": "p/52c6349f97.json",
   "photo_count": 21
+ },
+ "35f0a1d2b3": {
+  "id": "35f0a1d2b3",
+  "url": "https://www.craigslist.org/view/d/san-francisco-new-renovated-bd-ba/ub6qk2nLFLWEYUAYgLL2dB",
+  "source": "Craigslist",
+  "run": "2026-12-25",
+  "where": "Noe Valley",
+  "tier": "core",
+  "price": 3497,
+  "beds": 2.0,
+  "baths": 2.0,
+  "sqft": 924,
+  "title": "New Renovated | 2-BD + 2-BA | Street Parking",
+  "address": "225 Valley St",
+  "maps": "https://www.google.com/maps/search/?api=1&query=37.744464,-122.427288",
+  "lat": 37.744464,
+  "lon": -122.427288,
+  "commute": "https://www.google.com/maps?saddr=37.744464%2C-122.427288&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/28/2026&time=9%3A45am",
+  "commute_to": "1650 65th St, Emeryville",
+  "arrive_by": "9:45am",
+  "posted": "2026-12-24",
+  "overall": 6,
+  "trip": {
+   "minutes": 64,
+   "leave": "8:23am",
+   "route": "Muni J \u2192 BART Red-N \u2192 bus 36",
+   "transfers": 2
+  },
+  "drive": {
+   "minutes": 27,
+   "no_traffic": 23,
+   "miles": 13.1,
+   "leave": "9:17am"
+  },
+  "photo_score": 5,
+  "crime": {
+   "total": 29,
+   "burglary": 9,
+   "car_breakins": 4,
+   "other_theft": 5,
+   "vandalism": 3,
+   "car_theft": 7,
+   "robbery": 1,
+   "level": "low"
+  },
+  "crime_radius_m": 250,
+  "summary": "Tidy, homey living and dining area with hardwood floors, picture rail and cream walls, though the interior shots are dim and lamp-lit. The bedroom is plain and carpeted, and the renovated facade and planted garden look nicer than the rooms shown.",
+  "pros": "In-unit washer/dryer, hardwood in the living area, garden shown in photos, low price with utilities listed as included.",
+  "cons": "Likely scam: text contradicts itself (2BR vs three bedrooms, street parking vs garage, Noe Valley vs Glen Park); no kitchen or bath photos; carpeted bedroom.",
+  "scores": {
+   "light": 5,
+   "condition": 6,
+   "character": 6,
+   "kitchen": null,
+   "bath": null
+  },
+  "red_flags": [
+   "wall-to-wall carpet",
+   "possible scam: price far below market, copied sale-listing text and SFARMLS-watermarked photos"
+  ],
+  "washer_dryer": "in_unit",
+  "parking": "street",
+  "outdoor": "unknown",
+  "staged": "none",
+  "furniture_in_photos": true,
+  "email": null,
+  "furnished": false,
+  "outside": false,
+  "description": "New Renovated | 2-BD + 2-BA | Street Parking\n225 Valley St, San Francisco, CA 94131\n3497.00 / Month\n2 BEDROOMS | 2 BATHROOMS\nProperty Description:\nThis renovated condo features a spacious, single-family home ambiance with ample natural light and eucalyptus tree views. Highlights include refinished hardwood floors, recessed lighting, a fireplace, and a high-end remodeled kitchen. The upper level has a large primary suite with a new bathroom and walk-in closet, as well as two additional bedrooms and a remodeled hall bathroom. The property also includes an attached garage and owned solar panels, situated in Glen Park with easy access to outdoor spaces and trails. Open house on Saturday and Sunday from 2-4:30 PM. To schedule a viewing, please reply with the room you're interested in, your preferred move-in date, and how long you plan to stay.\nProperty Type\n: Single Family\nPets\n: No Pets Allowed\nSmoking\n: NO\nLease Term\n:\n3497.00 / Month\n3497.00 Deposit\nLease Length: Contact For Details\nAvailable: 12/25/2026\nOccupancy Limit: No Limit\nUtilities Included\n:\nElectricity\nGarbage\nInternet\nGas\nWater\nRecycling\nAppliances\n:\nDishwasher\nDryer\nFreezer\nRange Oven\nMicrowave\nWasher\nRefrigerator\nAmenities\n:\nFurnished\nSecurity Cameras\nWired For Internet\nHeating & Cooling\n:\nOther\nNone\nInterested?\nPlease send an email if interested!",
+  "tags": [
+   "2BR / 2Ba",
+   "924ft 2",
+   "rent period: monthly",
+   "rent period:",
+   "monthly",
+   "apartment",
+   "apartment",
+   "w/d in unit",
+   "w/d in unit",
+   "street parking",
+   "street parking",
+   "no smoking",
+   "no smoking"
+  ],
+  "photos": [],
+  "first_seen": "2026-12-25T08:29Z",
+  "pack": "p/35f0a1d2b3.json",
+  "photo_count": 5
  }
 }

@@ -2447,104 +2447,6 @@
   "pack": "p/26c982f0b9.json",
   "photo_count": 65
  },
- "d15fda8113": {
-  "id": "d15fda8113",
-  "url": "https://www.craigslist.org/view/d/san-francisco-bedroom-office-2-decks/2UnxgYGbwUEu1XG4LV6WMa",
-  "source": "Craigslist",
-  "run": "2026-12-21",
-  "where": "Castro",
-  "tier": "similar",
-  "price": 7000,
-  "beds": 2.0,
-  "baths": 2.0,
-  "sqft": null,
-  "title": "2 bedroom + office w/ 2 decks and yard  ~ J.Wavro",
-  "address": "19th Street near Hartford Street",
-  "maps": "https://www.google.com/maps/search/?api=1&query=37.759356,-122.433745",
-  "lat": 37.759356,
-  "lon": -122.433745,
-  "commute": "https://www.google.com/maps?saddr=37.759356%2C-122.433745&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/22/2026&time=9%3A45am",
-  "commute_to": "1650 65th St, Emeryville",
-  "arrive_by": "9:45am",
-  "posted": "2026-12-21",
-  "overall": 6,
-  "trip": {
-   "minutes": 54,
-   "leave": "8:33am",
-   "route": "bus 24 \u2192 Muni L \u2192 BART Red-N \u2192 bus 36",
-   "transfers": 3
-  },
-  "drive": {
-   "minutes": 23,
-   "no_traffic": 23,
-   "miles": 12.0,
-   "leave": "9:21am"
-  },
-  "photo_score": 7,
-  "crime": {
-   "total": 144,
-   "burglary": 16,
-   "car_breakins": 9,
-   "other_theft": 83,
-   "vandalism": 21,
-   "car_theft": 5,
-   "robbery": 10,
-   "level": "high"
-  },
-  "crime_radius_m": 250,
-  "summary": "A well-kept Castro flat with light oak floors with inlaid borders, crown and picture molding, a wood-burning fireplace and good window light in mostly empty rooms. The kitchen has Viking range and granite with maple cabinets, one bath is crisp subway tile, and the other has a large steam shower but dated red-and-green 1990s tile.",
-  "pros": "In-unit W/D, two private decks plus shared garden, office, 2 baths, bright rooms with nice hardwood detail.",
-  "cons": "No parking, $7,000, kitchen and second bath feel early-2000s/1990s rather than fresh.",
-  "scores": {
-   "light": 7,
-   "condition": 7,
-   "character": 7,
-   "kitchen": 7,
-   "bath": 6
-  },
-  "red_flags": [],
-  "washer_dryer": "in_unit",
-  "parking": "none",
-  "outdoor": "private",
-  "staged": "none",
-  "furniture_in_photos": false,
-  "email": null,
-  "furnished": false,
-  "outside": false,
-  "description": "San Francisco - Castro - Flat for rent\n2 bedroom + office w/ 2 decks and yard\nLink to mobile layout: \u00a0 http://www.jwavro.com/rental_details.php?id=3309147-0\nSummary:\nRent: $7000\nBed / Bath: 2 / 2\nType: Flat\nTerm: 1 Year\nPlease contact:\nJames Wavro \u00a0 |\nshow contact info\n| \u00a0 \u00a0 www.jwavro.com\nDescription:\nTwo private decks and a built-in office give this 2 bedroom, 2 bathroom home room to unwind and work. Hardwood floors with contrasting inlaid borders, picture molding, and a wood-burning fireplace complement a kitchen with granite counters and stainless steel appliances.\n- 2 bedrooms and 2 bathrooms, plus an office with built-in desk and cabinetry\n- Kitchen with granite counters, task lighting, Viking cooking appliances, Bosch dishwasher, and Amana refrigerator\n- Hardwood floors with contrasting inlaid borders\n- Wood-burning fireplace with granite surround\n- Living room with TV mount above the fireplace and wiring for 7.1-channel surround sound\n- Lutron dimming light switches, Hunter Douglas window shades, and solid wood doors\n- Steam shower in the downstairs bathroom\n- In-unit LG washer and dryer\n- Tankless water heater\n- Baseboards and picture molding throughout\n- Two private decks\n- Shared garden maintained by a gardener\n- Hall, bedroom, and pantry closets, plus a large locking storage room accessible from the yard\nThe Castro location is convenient to the shops and restaurants along Castro and 18th Streets, with neighborhood cafes and everyday errands close at hand.This is a non-smoking unit.\nService or support animals which are necessary due to disability will be allowed.\nDetails:\nFloors: Hardwood\nKitchen: Upgraded\nLaundry: In Unit\nOutside area: Deck\nParking: No\nParking Fee: $0\nPets:   Cat    OK\nView: Hillside\nLocation:\n19th Street & Hartford Street, San Francisco, California\nMeet the J.Wavro Team:\nhttp://www.jwavro.com/us.php\nPlease contact:\nJames Wavro \u00a0 |\nshow contact info\n| \u00a0 \u00a0 www.jwavro.com\nPreview more properties at www.jwavro.com\nThis unit is a rental unit subject to the San Francisco Rent Ordinance, which limits evictions without just cause, and which states that any waiver by a tenant of their rights under the Rent Ordinance is void as contrary to public policy.\nContent and Images \u00a9 2003 - 2023 J.Wavro \u00a0 | \u00a0 BRE # 01810008 \u00a0 | \u00a0 cl388179209737-0",
-  "tags": [
-   "2BR / 2Ba",
-   "rent period: monthly",
-   "rent period:",
-   "monthly",
-   "cats are OK - purrr",
-   "cats are OK - purrr",
-   "flat",
-   "flat",
-   "w/d in unit",
-   "w/d in unit",
-   "no parking",
-   "no parking"
-  ],
-  "photos": [],
-  "first_seen": "2026-12-08T18:30Z",
-  "also_on": [
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-bedroom-office-2-decks/t3o9AwyK6grNFydgFX45mU"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-bedroom-office-2-decks/8Ak2JeDLpfFKPiguvPo8E1"
-   },
-   {
-    "source": "Craigslist",
-    "url": "https://www.craigslist.org/view/d/san-francisco-bedroom-office-2-decks/gmGvtB2pok4sufM3vt9dbs"
-   }
-  ],
-  "pack": "p/d15fda8113.json",
-  "photo_count": 10
- },
  "02541a0adb": {
   "id": "02541a0adb",
   "url": "https://www.craigslist.org/view/d/san-francisco-two-weeks-free-couldnt-be/18w7ZGg5Dtyd1U6EjHTmNx",
@@ -2817,98 +2719,6 @@
   "first_seen": "2026-12-22T10:29Z",
   "pack": "p/5399cbb800.json",
   "photo_count": 21
- },
- "0eb54f2ce9": {
-  "id": "0eb54f2ce9",
-  "url": "https://www.craigslist.org/view/d/san-francisco-bright-bed-bath-apartment/q7SbUbUeAgcDosT84rd6fr",
-  "source": "Craigslist",
-  "run": "2026-12-23",
-  "where": "San Francisco",
-  "tier": "similar",
-  "price": 3680,
-  "beds": 2.0,
-  "baths": 2.0,
-  "sqft": 877,
-  "title": "Bright 2 Bed/ 2 Bath Apartment in Pacific Heights",
-  "address": "3042 Sacramento St",
-  "maps": "https://www.google.com/maps/search/?api=1&query=37.788691,-122.443001",
-  "lat": 37.788691,
-  "lon": -122.443001,
-  "commute": "https://www.google.com/maps?saddr=37.788691%2C-122.443001&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/24/2026&time=9%3A45am",
-  "commute_to": "1650 65th St, Emeryville",
-  "arrive_by": "9:45am",
-  "posted": "2026-12-22",
-  "overall": 4,
-  "trip": {
-   "minutes": 67,
-   "leave": "8:20am",
-   "route": "bus 1 \u2192 bus 38R \u2192 BART Red-N \u2192 bus 36",
-   "transfers": 3
-  },
-  "drive": {
-   "minutes": 30,
-   "no_traffic": 26,
-   "miles": 13.1,
-   "leave": "9:15am"
-  },
-  "photo_score": 5,
-  "crime": {
-   "total": 60,
-   "burglary": 15,
-   "car_breakins": 8,
-   "other_theft": 23,
-   "vandalism": 5,
-   "car_theft": 8,
-   "robbery": 1,
-   "level": "medium"
-  },
-  "crime_radius_m": 250,
-  "summary": "Sunny older flat with refinished-looking knotty wood floors, French doors, picture rails and big windows. The narrow galley kitchen with orange oak cabinets and tile counters is plainly dated, and the clawfoot-tub bath is basic.",
-  "pros": "Good light, wood floors and period trim, in-unit W/D and off-street parking listed, brick patio out back.",
-  "cons": "Dated kitchen and bath; W/D and second bath not shown; text says photos are of a model unit, reads like a sale listing, and the exterior photo shows 3010 rather than 3042, so verify it is real.",
-  "scores": {
-   "light": 7,
-   "condition": 5,
-   "character": 7,
-   "kitchen": 3,
-   "bath": 5
-  },
-  "red_flags": [
-   "fisheye or heavily edited photos",
-   "possible scam: photos may not match unit"
-  ],
-  "washer_dryer": "in_unit",
-  "parking": "other",
-  "outdoor": "shared",
-  "staged": "none",
-  "furniture_in_photos": false,
-  "email": null,
-  "furnished": false,
-  "outside": false,
-  "description": "Bright 2 Bed/ 2 Bath Apartment in Pacific Heights\nAvailable: 23/12/2026  |   Fee: No Fee\nDescription\nThis three-unit multifamily property in San Francisco's Pacific Heights dates to 1906 and offers an appealing investment opportunity. It has 877 square feet, bay windows, hardwood floors, and a new roof from 2024. Water heaters were replaced in 2022 and 2023. In-unit laundry is useful, while nearby boutiques, restaurants and parks add appeal.\nApartment Details\nBedrooms:\n2\nBath:\n2\nLocation:\n3042 Sacramento St, San Francisco, CA 94115\nAvailable:\nDecember 23, 2027\nFee:\nNo Fee\nContact Information\nText:\nEMAIL for appointment\n!\n* Availability, fee and monthly rent are subject to change.  Please text to verify details.\n** Pictures are of model unit, and furnished appliances may vary.\nHUD:\nEqual Housing Opportunity",
-  "tags": [
-   "2BR / 2Ba",
-   "877ft 2",
-   "rent period: monthly",
-   "rent period:",
-   "monthly",
-   "cats are OK - purrr",
-   "cats are OK - purrr",
-   "apartment",
-   "apartment",
-   "dogs are OK - wooof",
-   "dogs are OK - wooof",
-   "w/d in unit",
-   "w/d in unit",
-   "off-street parking",
-   "off-street parking",
-   "no smoking",
-   "no smoking"
-  ],
-  "photos": [],
-  "first_seen": "2026-12-23T06:29Z",
-  "pack": "p/0eb54f2ce9.json",
-  "photo_count": 7
  },
  "4e99427342": {
   "id": "4e99427342",
@@ -3653,5 +3463,109 @@
   ],
   "pack": "p/a77e744131.json",
   "photo_count": 18
+ },
+ "b5f73c5a91": {
+  "id": "b5f73c5a91",
+  "url": "https://www.craigslist.org/view/d/san-francisco-bedroom-office-2-decks/qzr1WaiBv8SezSLBDh875e",
+  "source": "Craigslist",
+  "run": "2026-12-26",
+  "where": "Castro",
+  "tier": "similar",
+  "price": 7000,
+  "beds": 2.0,
+  "baths": 2.0,
+  "sqft": null,
+  "title": "2 bedroom + office w/ 2 decks and yard  ~ J.Wavro",
+  "address": "19th Street near Hartford Street",
+  "maps": "https://www.google.com/maps/search/?api=1&query=37.759356,-122.433745",
+  "lat": 37.759356,
+  "lon": -122.433745,
+  "commute": "https://www.google.com/maps?saddr=37.759356%2C-122.433745&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/28/2026&time=9%3A45am",
+  "commute_to": "1650 65th St, Emeryville",
+  "arrive_by": "9:45am",
+  "posted": "2026-12-26",
+  "overall": 6,
+  "trip": {
+   "minutes": 54,
+   "leave": "8:33am",
+   "route": "bus 24 \u2192 Muni L \u2192 BART Red-N \u2192 bus 36",
+   "transfers": 3
+  },
+  "drive": {
+   "minutes": 23,
+   "no_traffic": 23,
+   "miles": 12.0,
+   "leave": "9:21am"
+  },
+  "photo_score": 7,
+  "crime": {
+   "total": 143,
+   "burglary": 16,
+   "car_breakins": 9,
+   "other_theft": 82,
+   "vandalism": 21,
+   "car_theft": 5,
+   "robbery": 10,
+   "level": "high"
+  },
+  "crime_radius_m": 250,
+  "summary": "Well-kept two-level Castro flat with inlaid hardwood floors, picture molding and a wood-burning fireplace, painted in light neutrals. The maple-and-granite kitchen and the red-and-green tiled downstairs bath look dated, and several windows face neighboring walls.",
+  "pros": "In-unit LG washer/dryer, two private decks plus shared garden, built-in office, Viking range, real hardwood",
+  "cons": "No parking, dated downstairs bath and kitchen finishes, modest light in side rooms, heavily processed photos",
+  "scores": {
+   "light": 6,
+   "condition": 6,
+   "character": 7,
+   "kitchen": 6,
+   "bath": 5
+  },
+  "red_flags": [
+   "heavily edited photos"
+  ],
+  "washer_dryer": "in_unit",
+  "parking": "none",
+  "outdoor": "private",
+  "staged": "none",
+  "furniture_in_photos": false,
+  "email": null,
+  "furnished": false,
+  "outside": false,
+  "description": "San Francisco - Castro - Flat for rent\n2 bedroom + office w/ 2 decks and yard\nLink to mobile layout: \u00a0 http://www.jwavro.com/rental_details.php?id=3309147-0\nSummary:\nRent: $7000\nBed / Bath: 2 / 2\nType: Flat\nTerm: 1 Year\nPlease contact:\nJames Wavro \u00a0 |\nshow contact info\n| \u00a0 \u00a0 www.jwavro.com\nDescription:\nTwo private decks and a built-in office give this 2 bedroom, 2 bathroom home room to unwind and work. Hardwood floors with contrasting inlaid borders, picture molding, and a wood-burning fireplace complement a kitchen with granite counters and stainless steel appliances.\n- 2 bedrooms and 2 bathrooms, plus an office with built-in desk and cabinetry\n- Kitchen with granite counters, task lighting, Viking cooking appliances, Bosch dishwasher, and Amana refrigerator\n- Hardwood floors with contrasting inlaid borders\n- Wood-burning fireplace with granite surround\n- Living room with TV mount above the fireplace and wiring for 7.1-channel surround sound\n- Lutron dimming light switches, Hunter Douglas window shades, and solid wood doors\n- Steam shower in the downstairs bathroom\n- In-unit LG washer and dryer\n- Tankless water heater\n- Baseboards and picture molding throughout\n- Two private decks\n- Shared garden maintained by a gardener\n- Hall, bedroom, and pantry closets, plus a large locking storage room accessible from the yard\nThe Castro location is convenient to the shops and restaurants along Castro and 18th Streets, with neighborhood cafes and everyday errands close at hand.This is a non-smoking unit.\nService or support animals which are necessary due to disability will be allowed.\nDetails:\nFloors: Hardwood\nKitchen: Upgraded\nLaundry: In Unit\nOutside area: Deck\nParking: No\nParking Fee: $0\nPets:   Cat    OK\nView: Hillside\nLocation:\n19th Street & Hartford Street, San Francisco, California\nMeet the J.Wavro Team:\nhttp://www.jwavro.com/us.php\nPlease contact:\nJames Wavro \u00a0 |\nshow contact info\n| \u00a0 \u00a0 www.jwavro.com\nPreview more properties at www.jwavro.com\nThis unit is a rental unit subject to the San Francisco Rent Ordinance, which limits evictions without just cause, and which states that any waiver by a tenant of their rights under the Rent Ordinance is void as contrary to public policy.\nContent and Images \u00a9 2003 - 2023 J.Wavro \u00a0 | \u00a0 BRE # 01810008 \u00a0 | \u00a0 cl388179209737-0",
+  "tags": [
+   "2BR / 2Ba",
+   "rent period: monthly",
+   "rent period:",
+   "monthly",
+   "cats are OK - purrr",
+   "cats are OK - purrr",
+   "flat",
+   "flat",
+   "w/d in unit",
+   "w/d in unit",
+   "no parking",
+   "no parking"
+  ],
+  "photos": [],
+  "first_seen": "2026-12-08T18:30Z",
+  "also_on": [
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-bedroom-office-2-decks/2UnxgYGbwUEu1XG4LV6WMa"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-bedroom-office-2-decks/t3o9AwyK6grNFydgFX45mU"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-bedroom-office-2-decks/8Ak2JeDLpfFKPiguvPo8E1"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-bedroom-office-2-decks/gmGvtB2pok4sufM3vt9dbs"
+   }
+  ],
+  "pack": "p/b5f73c5a91.json",
+  "photo_count": 10
  }
 }

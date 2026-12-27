@@ -2739,102 +2739,6 @@
   "pack": "p/b2b84c03e8.json",
   "photo_count": 15
  },
- "52c6349f97": {
-  "id": "52c6349f97",
-  "url": "https://www.craigslist.org/view/d/san-francisco-coming-soonupdated/tem7fTwPHuB9fdRwQL4MnB",
-  "source": "Craigslist",
-  "run": "2026-12-25",
-  "where": "San Francisco",
-  "tier": "similar",
-  "price": 5195,
-  "beds": 2.0,
-  "baths": 1.0,
-  "sqft": 905,
-  "title": "COMING SOON~UPDATED MISSION 2BD 1BA ~ OFFICE/STUDY~PRIVATE PATIO~W/D IN UNIT",
-  "address": "3440 20th St near Mission",
-  "maps": "https://www.google.com/maps/search/?api=1&query=37.7587,-122.4178",
-  "lat": 37.7587,
-  "lon": -122.4178,
-  "commute": "https://www.google.com/maps?saddr=37.7587%2C-122.4178&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=12/28/2026&time=9%3A45am",
-  "commute_to": "1650 65th St, Emeryville",
-  "arrive_by": "9:45am",
-  "posted": "2026-12-24",
-  "overall": 3,
-  "trip": {
-   "minutes": 55,
-   "leave": "8:32am",
-   "route": "bus 14R \u2192 BART Red-N \u2192 bus 36",
-   "transfers": 2
-  },
-  "drive": {
-   "minutes": 21,
-   "no_traffic": 20,
-   "miles": 11.0,
-   "leave": "9:24am"
-  },
-  "photo_score": 3,
-  "crime": {
-   "total": 173,
-   "burglary": 37,
-   "car_breakins": 16,
-   "other_theft": 63,
-   "vandalism": 23,
-   "car_theft": 17,
-   "robbery": 17,
-   "level": "high"
-  },
-  "crime_radius_m": 250,
-  "summary": "Freshly renovated ground-floor Mission flat with a long open living/kitchen space, recessed lights, white quartz counters and wood-look floors. It is clean and modern but generic, and the large windows and glass doors face a close wooden fence.",
-  "pros": "Updated kitchen with dishwasher, in-unit W/D per the listing, private patio, extra office/den, pets OK, rent controlled.",
-  "cons": "In the Mission, which Mike has ruled out; ground-floor fence views, virtual staging, no bath photo, no garage, and price given as both $5,195 and $5,295.",
-  "scores": {
-   "light": 5,
-   "condition": 8,
-   "character": 4,
-   "kitchen": 7,
-   "bath": null
-  },
-  "red_flags": [
-   "garden-level feel",
-   "vinyl or laminate floors",
-   "heavily edited photos"
-  ],
-  "washer_dryer": "in_unit",
-  "parking": "street",
-  "outdoor": "private",
-  "staged": "virtual",
-  "furniture_in_photos": true,
-  "email": null,
-  "furnished": false,
-  "outside": false,
-  "description": "Applications accepted in advance to be first in line for this apartment ~ please inquire if interested in this option.\nFor best response:\nshow contact info\n~ 3440 20TH #1\n~ MISSION\n~ 2BD 1BA\n~ EXTRA OFFICE SPACE/DEN OR 3RD SMALL BEDROOM\n~ PRIVATE PATIO AREA GOOD FOR BICYCLE STORAGE\n~ WALK TO BART, EASY ACCESS TO FREEWAY SOUTH AND MISSION SHUTTLES\n~ DISHWASHER\n~ W/D IN UNIT\n~ PET FRIENDLY\n~ WOOD FLOORS\n~ WINDOW COVERINGS\n~ RENT CONTROLLED\n~ $5295\n~ GARAGE PARKING NOT AVAILABLE, STREET PARKING ONLY\nMORE INFORMATION ~ REQUEST A VIDEO PREVIEW ~ SCHEDULE A TOUR ~ APPLY IN ADVANCE ~ CALL KEALANI:\nshow contact info\nhttps://www.rentsfnow.com/building/3440-20th-street/\nLeasing Agent\nSuzy O\u2019Brien\nDRE #02115485\nhttps://www.rentsfnow.com/meet-our-agents/suzy-obrien/\nI'm happy to show you any/all RentSFNow properties. Search all of my best listings by using keyword: SuzyOrents\nhttps://www.rentsfnow.com/\nThis unit is a rental unit subject to the San Francisco Rent Ordinance, which limits evictions without just cause, and which states that any waiver by a tenant of their rights under the Rent Ordinance is void as contrary to public policy. We are an Equal Opportunity Housing Provider and follow all fair housing laws (U.S.\nHousing and Urban Development, www.hud.gov)",
-  "tags": [
-   "2BR / 1Ba",
-   "905ft 2",
-   "application fee details: $35 Application Fee",
-   "application fee details:",
-   "$35 Application Fee",
-   "rent period: monthly",
-   "rent period:",
-   "monthly",
-   "cats are OK - purrr",
-   "cats are OK - purrr",
-   "apartment",
-   "apartment",
-   "dogs are OK - wooof",
-   "dogs are OK - wooof",
-   "w/d in unit",
-   "w/d in unit",
-   "no parking",
-   "no parking",
-   "no smoking",
-   "no smoking"
-  ],
-  "photos": [],
-  "first_seen": "2026-12-25T02:29Z",
-  "pack": "p/52c6349f97.json",
-  "photo_count": 21
- },
  "35f0a1d2b3": {
   "id": "35f0a1d2b3",
   "url": "https://www.craigslist.org/view/d/san-francisco-new-renovated-bd-ba/ub6qk2nLFLWEYUAYgLL2dB",
@@ -3655,9 +3559,9 @@
   "pack": "p/281ddc298c.json",
   "photo_count": 10
  },
- "94c46e331c": {
-  "id": "94c46e331c",
-  "url": "https://www.craigslist.org/view/d/san-francisco-central-richmond-br-1ba/vyqh97hYLowJxv7ArCwEcM",
+ "592b26c5a2": {
+  "id": "592b26c5a2",
+  "url": "https://www.craigslist.org/view/d/san-francisco-central-richmond-br-1ba/iRBRNXcwfKKnivgWBMDySM",
   "source": "Craigslist",
   "run": "2026-12-27",
   "where": "Central Richmond",
@@ -3665,7 +3569,7 @@
   "price": 1460,
   "beds": 2.0,
   "baths": 1.0,
-  "sqft": null,
+  "sqft": 1200,
   "title": "Central Richmond, 2-BR/1BA, 1.200SF flat for rent",
   "address": "24th Ave between Anza",
   "maps": "https://www.google.com/maps/search/?api=1&query=37.7786,-122.4892",
@@ -3675,7 +3579,7 @@
   "commute_to": "1650 65th St, Emeryville",
   "arrive_by": "9:45am",
   "posted": "2026-12-27",
-  "overall": 2,
+  "overall": 3,
   "trip": {
    "minutes": 78,
    "leave": "7:39am",
@@ -3688,7 +3592,7 @@
    "miles": 15.2,
    "leave": "9:08am"
   },
-  "photo_score": 3,
+  "photo_score": 4,
   "crime": {
    "total": 21,
    "burglary": 7,
@@ -3700,14 +3604,14 @@
    "level": "low"
   },
   "crime_radius_m": 250,
-  "summary": "Plain older lower flat with shiny oak floors, corner living room windows and a decorative fireplace. The kitchen has orange-toned cabinets and white appliances, and the tan and pink tiled bath is dated.",
-  "pros": "Real hardwood floors, good-sized rooms, decent light in the living room and back bedroom",
-  "cons": "Likely scam: $1,460 is far below market for a 1,200 sq ft 2br, asks you to send your cell number, and the text includes unrelated room-share and Yuma RV-space ads; tagged in-unit W/D and garage, but the description says shared laundry and street parking only; dated bath",
+  "summary": "Plain, empty lower flat with shiny real hardwood, corner living-room windows and a decorative fireplace. The kitchen is serviceable with older white appliances, and the tan-and-pink tile bath is clearly dated.",
+  "pros": "Real hardwood throughout, decent-size rooms, corner windows in the main room, separate tub and shower per the text.",
+  "cons": "Likely scam: $1,460 is far below market and the text is spliced with an unrelated room and a Yuma RV-space ad. Laundry is shared in the garage and parking is street only per the description, despite in-unit W/D and garage tags; dated bath, barred kitchen window.",
   "scores": {
    "light": 6,
    "condition": 5,
    "character": 5,
-   "kitchen": 4,
+   "kitchen": 5,
    "bath": 3
   },
   "red_flags": [
@@ -3724,6 +3628,7 @@
   "description": "Lower flat of a duplex building. The unit consists of two bedrooms, a potential third living space (the dining space may be converted to a third living quarter with a folding screen), a formal living room with a decorative fireplace, a good-sized kitchen, and one bathroom (with a separate dedicated soaking tub and a standalone stall shower), which complete the floor plan. Premises square footage is approximately 1,200. The condition is clean and ready to move in. Shared laundry facilities inside the garage. Street parking only.\nIf interested just send me your cell phone number!!\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\nWell-maintained furnished room available in a clean and welcoming shared home with plenty of natural sunlight and comfortable common areas. Rent covers utilities, fast internet, gated parking, and community amenities including a gym, heated pool, and BBQ area. Convenient location near stores, restaurants, and transportation options. Looking for a respectful housemate with a stable and busy lifestyle who appreciates peaceful living. I also live in the home and value a calm environment. Please text your contact number if interested.\nPlease enjoy the attached photos to appreciate the quality of this property. *\nRENTAL RV SPACE - 50 amp RV space with full hookups for rent in the highly desirable Phase I of El Rancho Encantado. The 7040 square foot property is located on a cul-de-sac and features an energy-efficient casita (called La Casita Encantada), plus an Arctic Spas unheated exercise pool / swim spa (14' x 7') and a small (10' x 14') storage garage. All this on a spacious, pet-friendly lot with mature tropical landscaping located on a very quiet street with no thru-traffic.\nTHE RV SPACE (El Espacio Encantado) -\nEL ESPACIO ENCANTADO (The Enchanted Space) is a 50 amp rental RV space capable of accommodating Class A, B and C motorhomes up to 40' and fifth wheels and travel trailers up to 36'. A 12' wide hard-surfaced patio runs the length of the RV space, with mature palm trees providing abundant shade, comfortable patio furniture offering a cozy spot to read or entertain guests and plenty of room to set up your BBQ grill. This lovely patio conveniently extends the space in your RV just outside its door, and the unheated exercise / swim spa is just a few steps away. The 50amp pedestal is at the rear of the RV space on the driver's side of a backed-in RV, making utility hookups close and convenient. Water and sewer as well as recycling and trash collection are provided at owner's expense, while electricity to the rental RV space is metered separately from the rest of the property and is payable at $0.20 / kWh.\nPLEASE NOTE: Reservation has been taken for Dec 2026 through Mar 2027, the Prime Winter Season.\nAT CHECK-IN ON DECEMBER 1ST, AN ADDITIONAL $500 DEPOSIT IS PAYABLE, and is held as security against damage to the property as well as payment of the final month's electricity bill. Typically, there is no damage requiring compensation, so the final month's electricity bill is calculated upon disconnection from the pedestal on the last day of the reservation, the calculated amount is deducted from the $500 security deposit and the balance is returned to the renter in cash prior to departure.\nPRIME WINTER SEASON RV SPACE RENTERS may wish to have friends or family join them for a short period of time during their stay. La Casita Encantada is no longer available as a B&B, but exceptions can be made for family and friends of the winter guests in the rental RV space. The nightly rate for the casita is $95, but friends and family of RV space renters will receive a 20% discount, reducing the nightly rate to $76. There is a three-night minimum, and a two-week maximum period of time for rental of the casita. If casita guests fully take advantage of all the casita has to offer, the economics of staying in the casita quickly become obvious. By using the full kitchen in the casita, and not dining out, as well as never having to haul laundry to a local laundromat, the daily cost of staying for a short period of time in Yuma can be easily managed. A typical local hotel or motel room is, to my knowledge, seldom less than $69 / night and it will not have a kitchen and laundry in the room.\nA $500 DEPOSIT IS PAYABLE AT CHECK-IN, and is held as security against damage to the property as well as payment of the final month's electricity bill. Typically, there is no damage requiring compensation, so the final month's electricity bill is calculated upon disconnection from the pedestal on the last day of the reservation, the amount is deducted from the $500 security deposit and the balance is returned to the renter in cash prior to departure.\nSUMMER SEASON RENTAL of El Espacio Encantado (June 1 - September 30). This is Yuma's quieter, less-crowded season. During this four-month summertime period, El Espacio Encantado is available for short-term rental on a daily ($39 / night, three-night minimum), weekly ($195 / week) or monthly basis ($500/month). In addition, electricity is charged at $0.20 / kWh and optional internet access is available at $1 / day.\nContact me and provide us with your dates and your email contact so I can reach you directly.\nWARNING: Once you experience \"camping\" on a private lot with all these amenities, you'll never be satisfied staying in a typical crowded RV park again!",
   "tags": [
    "2BR / 1Ba",
+   "1200ft 2",
    "rent period: monthly",
    "rent period:",
    "monthly",
@@ -3735,14 +3640,14 @@
    "dogs are OK - wooof",
    "w/d in unit",
    "w/d in unit",
-   "detached garage",
-   "detached garage",
+   "attached garage",
+   "attached garage",
    "air conditioning",
    "air conditioning"
   ],
   "photos": [],
-  "first_seen": "2026-12-27T20:30Z",
-  "pack": "p/94c46e331c.json",
-  "photo_count": 8
+  "first_seen": "2026-12-27T22:30Z",
+  "pack": "p/592b26c5a2.json",
+  "photo_count": 7
  }
 }

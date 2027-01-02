@@ -3930,6 +3930,10 @@
    {
     "source": "Craigslist",
     "url": "https://www.craigslist.org/view/d/san-francisco-fresh-modern-bedroom/3tHdB9MdTJ8tnZCetiBXU3"
+   },
+   {
+    "source": "Craigslist",
+    "url": "https://www.craigslist.org/view/d/san-francisco-fresh-modern-bedroom/9RtrT6fRDC3Ur4JRryjgz9"
    }
   ],
   "pack": "p/d65e41553f.json",
@@ -4205,5 +4209,96 @@
   "first_seen": "2027-01-02T10:30Z",
   "pack": "p/ea650f2889.json",
   "photo_count": 1
+ },
+ "d0cfaf0796": {
+  "id": "d0cfaf0796",
+  "url": "https://www.craigslist.org/view/d/san-francisco-extremely-clean-apartment/42M2wzjGkHxemU9QgbPaML",
+  "source": "Craigslist",
+  "run": "2027-01-02",
+  "where": "San Francisco",
+  "tier": "similar",
+  "price": 800,
+  "beds": 2.0,
+  "baths": 1.0,
+  "sqft": null,
+  "title": "Extremely clean apartment unit with assigned parking space included.",
+  "address": "158 Day St, APT 1",
+  "maps": "https://www.google.com/maps/search/?api=1&query=37.742953,-122.425661",
+  "lat": 37.742953,
+  "lon": -122.425661,
+  "commute": "https://www.google.com/maps?saddr=37.742953%2C-122.425661&daddr=1650+65th+St%2C+Emeryville&dirflg=r&ttype=arr&date=01/04/2027&time=9%3A45am",
+  "commute_to": "1650 65th St, Emeryville",
+  "arrive_by": "9:45am",
+  "posted": "2027-01-02",
+  "overall": 7,
+  "trip": {
+   "minutes": 62,
+   "leave": "8:25am",
+   "route": "Muni J \u2192 BART Red-N \u2192 bus 36",
+   "transfers": 2
+  },
+  "drive": {
+   "minutes": 27,
+   "no_traffic": 23,
+   "miles": 15.1,
+   "leave": "9:17am"
+  },
+  "photo_score": 6,
+  "crime": {
+   "total": 29,
+   "burglary": 9,
+   "car_breakins": 3,
+   "other_theft": 7,
+   "vandalism": 2,
+   "car_theft": 6,
+   "robbery": 2,
+   "level": "low"
+  },
+  "crime_radius_m": 250,
+  "summary": "Clean, empty 1960s-style flat with a renovated gray shaker kitchen that opens to a long living room. The big front window brings in decent light, but the rooms are plain, with laminate-looking floors and carpeted bedrooms.",
+  "pros": "Renovated open kitchen, in-unit laundry, large living room and an assigned off-street parking space.",
+  "cons": "Carpeted bedrooms, little character, no bath photo; $800 for a 2br is far below market, so a likely scam or pricing error.",
+  "scores": {
+   "light": 6,
+   "condition": 7,
+   "character": 4,
+   "kitchen": 8,
+   "bath": null
+  },
+  "red_flags": [
+   "wall-to-wall carpet",
+   "vinyl or laminate floors"
+  ],
+  "washer_dryer": "in_unit",
+  "parking": "other",
+  "outdoor": "unknown",
+  "staged": "none",
+  "furniture_in_photos": false,
+  "email": null,
+  "furnished": false,
+  "outside": false,
+  "description": "Extremely clean apartment unit with assigned parking space included. Newly renovated kitchen with granite counters and stainless steel appliances. Hardwood floors and carpeted bedrooms. Plenty of natural lighting in living room and front bedroom. If you are interested please provide us your phone number.",
+  "tags": [
+   "2BR / 1Ba",
+   "rent period: monthly",
+   "rent period:",
+   "monthly",
+   "cats are OK - purrr",
+   "cats are OK - purrr",
+   "apartment",
+   "apartment",
+   "dogs are OK - wooof",
+   "dogs are OK - wooof",
+   "w/d in unit",
+   "w/d in unit",
+   "off-street parking",
+   "off-street parking",
+   "air conditioning",
+   "air conditioning"
+  ],
+  "photos": [],
+  "first_seen": "2027-01-02T12:30Z",
+  "pack": "p/d0cfaf0796.json",
+  "photo_count": 10
  }
 }
